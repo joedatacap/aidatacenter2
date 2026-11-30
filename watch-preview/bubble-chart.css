@@ -1,0 +1,100 @@
+#bubble-chart {
+  margin: 0 0 26px;
+  border: 1px solid #c8d4c9;
+  border-radius: 9px;
+  background: #fffefa;
+  color: var(--ink);
+  min-width: 0;
+}
+.bubble-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding: 15px 20px 13px;
+  border-bottom: 1px solid #dce3d8;
+}
+.bubble-head h2 { margin: 0; font: normal 30px/1.15 Georgia, serif; letter-spacing: -.5px; }
+#bubble-count { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.bubble-controls { display: flex; align-items: end; flex-wrap: wrap; gap: 7px; }
+.bubble-controls label { display: block; min-width: 0; font-weight: 600; font-size: 13px; color: #415a54; }
+.bubble-controls select { display: block; width: 100%; max-width: 245px; min-height: 35px; margin-top: 3px; padding: 5px 22px 5px 9px; font-size: 14px; }
+.bubble-controls button { font-size: 20px; min-height: 35px; height: 35px; padding: 1px 8px; }
+.bubble-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(218px, 26%); }
+.bubble-chart-area { min-width: 0; padding: 9px 14px 10px 6px; }
+.bubble-plot { display: block; width: 100%; height: auto; color: var(--ink); overflow: visible; }
+.bubble-gridlines line { stroke: #e0e5dc; stroke-width: 1; }
+.bubble-gridlines .bubble-zero { stroke: #8a9b90; stroke-dasharray: 4 3; }
+.bubble-gridlines text { fill: #52645d; font: 11px Arial, sans-serif; font-variant-numeric: tabular-nums; }
+.bubble-axis-title[data-axis=y][font-size="11"] { font-size: 11px; }
+.bubble-axis-title { fill: #365449; font: 600 13px Arial, sans-serif; }
+.bubble-mark { fill: #67978a; fill-opacity: .55; stroke: #3c7062; stroke-width: 1; }
+.bubble-mark.gain { fill: #36895f; stroke: #246846; }
+.bubble-mark.loss { fill: #bb675c; stroke: #8b453b; }
+.bubble-plot [data-bubble-ticker], .bubble-plot [data-bubble-label] { cursor: pointer; }
+.bubble-hit { fill: transparent; stroke: none; }
+.bubble-plot [data-bubble-ticker]:focus-visible { outline: none; }
+.bubble-plot [data-bubble-ticker]:focus-visible .bubble-hit { stroke: #9e7426; stroke-width: 2; stroke-dasharray: 3 2; }
+.bubble-label { fill: #264e46; font: 600 12px Arial, sans-serif; stroke: #fffefa; stroke-width: 3.5; paint-order: stroke; }
+.bubble-leader { stroke: #93a89e; stroke-width: .8; pointer-events: none; }
+.bubble-plot [data-bubble-label].is-selected .bubble-label { fill: #123a31; text-decoration: underline; }
+.bubble-plot [aria-pressed=true] .bubble-mark { fill-opacity: .70; stroke: #234e3e; }
+.bubble-key { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 12px; min-height: 29px; margin-top: 8px; color: #485e53; font-size: 12px; }
+.bubble-key span { display: inline-flex; align-items: center; gap: 5px; }
+.bubble-key strong { font-weight: 600; }
+.bubble-key .bubble-mark { fill-opacity: .35; }
+#bubble-detail { background: #f1f4eb; padding: 14px 16px; border-left: 1px solid #dce3d8; min-width: 0; overflow-wrap: anywhere; }
+.bubble-firm { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 8px; }
+.bubble-firm strong { font: normal 23px/1 Georgia, serif; }
+.bubble-firm a { font-size: 13px; }
+#bubble-detail dl { margin: 10px 0 6px; }
+.bubble-readout { margin: 0; border-top: 1px solid #d9e1d5; padding: 7px 0 4px; }
+.bubble-readout dt { font-size: 12px; font-weight: 600; color: #53675c; }
+.bubble-readout dd { margin: 2px 0; font-variant-numeric: tabular-nums; }
+.bubble-readout dd strong { display: block; font-weight: 600; font-size: 16px; }
+.bubble-readout dd span { display: block; margin-top: 3px; font-size: 12px; line-height: 1.4; color: #4f6359; }
+#bubble-chart summary { width: fit-content; cursor: pointer; color: var(--accent); font-size: 13px; line-height: 1.5; }
+.bubble-notes p, .bubble-deferred, .bubble-empty { font-size: 13px; line-height: 1.5; color: #52625c; }
+.bubble-notes p { margin: 6px 0; }
+.bubble-foot { border-top: 1px solid #dce3d8; padding: 8px 20px; display: flex; align-items: flex-start; gap: 6px 20px; flex-wrap: wrap; }
+.bubble-foot details { min-width: 0; max-width: 100%; }
+.bubble-foot details[open] { flex: 1 1 100%; }
+.bubble-foot ul { font-size: 13px; padding-left: 18px; line-height: 1.6; }
+.bubble-table-inner { overflow-x: auto; width: 100%; }
+.bubble-table table { width: 100%; border-collapse: collapse; min-width: 0; margin-top: 5px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.bubble-table :is(td,th) { padding: 6px; text-align: right; border-block-end: 1px solid #dce3d8; }
+.bubble-table th:first-child { text-align: left; }
+.bubble-table small { display: block; font-size: 12px; color: var(--muted); }
+.bubble-table button { min-height: 31px; padding: 4px 6px; }
+#bubble-chart .bubble-deferred { margin: 0; padding: 0 20px 9px; }
+.bubble-empty { margin: 25px 20px; }
+@media (max-width: 760px) {
+  .bubble-grid { grid-template-columns: minmax(0,1fr); }
+  #bubble-detail { border-left: 0; border-top: 1px solid #dce3d8; padding: 10px 14px; }
+  #bubble-detail dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin: 8px 0 4px; }
+  .bubble-readout dd strong { font-size: 14px; }
+  .bubble-head { padding: 12px 14px; }
+  .bubble-chart-area { padding: 5px 8px 8px 3px; }
+  .bubble-foot { padding: 7px 14px; }
+  #bubble-chart .bubble-deferred { padding: 0 14px 8px; }
+}
+@media (max-width: 535px) {
+  .bubble-head h2 { font-size: 26px; }
+  .bubble-head { gap: 7px; }
+  .bubble-controls { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); width: 100%; }
+  .bubble-controls select { padding-right: 1px; font-size: 13px; }
+  #bubble-detail dl { display: block; }
+  .bubble-readout { display: grid; grid-template-columns: 38% minmax(0,1fr); gap: 8px; align-items: baseline; padding: 6px 0; }
+  .bubble-readout dd { margin: 0; }
+  .bubble-readout dd strong { white-space: nowrap; }
+  .bubble-readout dd span { margin-top: 1px; }
+  .bubble-firm strong { font-size: 20px; }
+  #bubble-chart { margin-bottom: 18px; }
+}
+
+@media (max-width: 389px) {
+  .bubble-controls { grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto; }
+  .bubble-controls button { grid-column: 3; grid-row: 1; }
+  .bubble-controls select { font-size: 12px; }
+}
