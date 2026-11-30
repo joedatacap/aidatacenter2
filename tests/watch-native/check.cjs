@@ -442,20 +442,24 @@ async function main() {
         const catalog = JSON.parse(await page.locator('#bubble-data').textContent());
         const sourceCatalog = acceptedHtml.match(/<script id="bubble-data" type="application\/json">([\s\S]*?)<\/script>/);
         assert.deepEqual(catalog, JSON.parse(sourceCatalog[1]), 'Served chart inputs match the accepted filing observations');
-        const expectedTickers = SYMBOLS.map(symbol => symbol.split(':')[1]).filter(ticker =>
-          ['revenue','growth'].every(metric => Number.isFinite(catalog.companies[ticker]?.[metric]?.value)));
-        assert.equal(await chart.locator('#bubble-x').inputValue(), 'revenue');
-        assert.equal(await chart.locator('#bubble-y').inputValue(), 'growth');
-        assert.deepEqual((await chart.locator('[data-bubble-ticker]').evaluateAll(nodes => nodes.map(n => n.dataset.bubbleTicker))).sort(), expectedTickers.sort());
+        const tickersFor = (x,y) => SYMBOLS.map(symbol => symbol.split(':')[1]).filter(ticker =>
+          [x,y].every(metric => Number.isFinite(catalog.companies[ticker]?.[metric]?.value)));
+        const defaults = tickersFor('return1m','return1w').length >= 3 ? ['return1m','return1w'] : ['revenue','growth'];
+        assert.equal(await chart.locator('#bubble-x').inputValue(), defaults[0]);
+        assert.equal(await chart.locator('#bubble-y').inputValue(), defaults[1]);
+        const renderedTickers = () => chart.locator('[data-bubble-ticker]').evaluateAll(nodes => nodes.map(n => n.dataset.bubbleTicker).sort());
+        assert.deepEqual(await renderedTickers(), tickersFor(...defaults).sort());
         await chart.locator('.bubble-plot').waitFor();
         await chart.screenshot({path:path.join(OUTPUT,device.name+'-bubble-chart.png')});
+        await chart.locator('#bubble-x').selectOption('revenue');
         await chart.locator('#bubble-y').selectOption('cash');
         assert.equal(new URL(page.url()).searchParams.get('y'),'cash');
+        await page.reload();
+        assert.equal(await chart.locator('#bubble-x').inputValue(), 'revenue');
+        assert.deepEqual(await renderedTickers(), tickersFor('revenue','cash').sort());
         const axeLabel = chart.locator('[data-bubble-label="AGPU"] text');
-        if (await axeLabel.count()) {
-          if (device.touch) await axeLabel.tap(); else await axeLabel.click();
-          assert((await chart.locator('#bubble-detail').innerText()).includes('share basis unresolved'));
-        }
+        if (device.touch) await axeLabel.tap(); else await axeLabel.click();
+        assert((await chart.locator('#bubble-detail').innerText()).includes('share basis unresolved'));
         await page.goto(origin+'/');
         const cap_chart=await capChartChecks(page,acceptedData,SYMBOLS.map(symbol=>symbol.split(':')[1].toLowerCase()));
         await page.locator('#market-cap-chart').screenshot({path:path.join(OUTPUT,device.name+'-market-cap-chart.png')});

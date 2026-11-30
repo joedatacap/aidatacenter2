@@ -7,9 +7,14 @@ function bubbleData() {
   return bubbleReviewed;
 }
 function bubbleAxisPair(x, y) {
-  const keys = Object.keys(bubbleData().metrics);
-  const first = keys.includes(x) ? x : keys.includes('revenue') ? 'revenue' : keys[0];
-  const second = keys.includes(y) && y !== first ? y : keys.includes('growth') && first !== 'growth' ? 'growth' : keys.find(key => key !== first);
+  const data = bubbleData(), keys = Object.keys(data.metrics);
+  const defaultPair = data.default_axes || {x:'revenue', y:'growth'};
+  const validX = keys.includes(x), validY = keys.includes(y);
+  if (!validX && !validY) return defaultPair;
+  // Older shared links omit the original revenue or growth default.
+  const first = validX ? x : (y === 'revenue' ? 'growth' : 'revenue');
+  const second = validY && y !== first ? y :
+    ['growth', defaultPair.y, ...keys].find(key => keys.includes(key) && key !== first);
   return {x:first, y:second};
 }
 function bubbleRows() {
@@ -75,7 +80,8 @@ function bubbleChart() {
     return `<label for="bubble-${id}">${id.toUpperCase()}-axis<select id="bubble-${id}">${options}</select></label>`;
   }
   const count = rows.plotted.length;
-  const title = [metrics[rows.x], metrics[rows.y]].some(metric => metric.kind === 'return') ? 'Peer scatterplot' : 'Peer fundamentals scatterplot';
+  const returnAxis = [metrics[rows.x], metrics[rows.y]].find(metric => metric.kind === 'return');
+  const title = returnAxis ? 'Peer scatterplot' : 'Peer fundamentals scatterplot';
   const exclusions = rows.excluded.length ? `<details id="bubble-exclusions">
     <summary>Excluded companies (${rows.excluded.length})</summary>
     <ul>${rows.excluded.map(row => `<li><b>${esc(row.ticker)}</b> · ${esc(row.reason)}</li>`).join('')}</ul>
@@ -86,14 +92,13 @@ function bubbleChart() {
     '<p class="bubble-empty">No companies to plot for this pair and peer selection. Check the missing fields below or broaden the peer filters.</p>';
   return `<section id="bubble-chart" aria-labelledby="bubble-heading">
     <div class="bubble-head"><div><h2 id="bubble-heading">${title}</h2>
-      <p id="bubble-count">${count} of 9 companies plotted</p></div>
+      <p id="bubble-count">${count} of 9 companies plotted</p>${returnAxis ? `<p class="bubble-period">Historical price returns through <strong>${esc(returnAxis.as_of)}</strong> · US close · <a data-app href="${esc(href('markets'))}">Latest TradingView comparison</a></p>` : ''}</div>
       <div class="bubble-controls">${selector('x', rows.x, rows.y)}
         <button id="bubble-swap" type="button" title="Swap axes" aria-label="Swap axes">⇄</button>
         ${selector('y', rows.y, rows.x)}
       </div>
     </div>
-    ${plot}<div class="bubble-foot">${exclusions}${bubbleTable(rows, metrics)}</div>
-    ${inputs.deferred ? `<p class="bubble-deferred">${esc(inputs.deferred)}</p>` : ''}
+    ${plot}<div class="bubble-foot">${exclusions}${bubbleTable(rows, metrics)}${bubbleBacklog()}</div>
   </section>`;
 }
 function bubbleScale(values, ticks) {
@@ -116,7 +121,7 @@ function bubbleLegend(rows) {
     const r = bubbleRadius(value, rows.maxCap), size = Math.ceil(2*r+2);
     return '<span><svg aria-hidden="true" width="' + size + '" height="' + size + '"><circle class="bubble-mark" cx="' + size/2 + '" cy="' + size/2 + '" r="' + r + '"/></svg>' + esc(money(value)) + '</span>';
   }).join('');
-  return '<strong>Market cap · bubble area</strong>' + circles + (returnMetric ? '<span class="bubble-sign-key">Color by ' + esc(returnMetric.label) + ': gain / loss / flat</span>' : '');
+  return '<strong>Market cap · bubble area</strong>' + circles + (returnMetric ? '<span class="bubble-sign-key">Color by ' + esc(returnMetric.label) + ': <i class="gain"></i>gain / <i class="loss"></i>loss / flat</span>'  : '');
 }
 // Place each ticker in its own box. Crowded or coincident points can use a leader.
 function bubbleLabelPositions(points, bounds) {
@@ -177,6 +182,9 @@ function bubbleDetails(row, rows) {
   const link = (url, label) => '<a href="' + esc(safeURL(url) || '') + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
   function observation(axis, key, obs) {
     const metric = metrics[key];
+    if (metric.kind === 'return') {
+      return `<div class="bubble-readout"><dt>${axis} · ${esc(metric.label)}</dt><dd><strong>${esc(bubbleFormat(metric,obs.value,true))}</strong><span>${link(obs.start_source_url,obs.prior_as_of)} to ${link(obs.source_url,obs.as_of)} · US closes</span></dd></div>`;
+    }
     return '<div class="bubble-readout"><dt>' + axis + ' · ' + esc(metric.label) + '</dt><dd><strong>' + esc(bubbleFormat(metric,obs.value,true)) + '</strong><span>' + esc(obs.period_label || '') + (obs.period_label ? ' · ' : '') + esc(obs.as_of) + ' · ' + link(obs.source_url, 'Source ' + obs.published_at) + '</span></dd></div>';
   }
   const cap = row.cap;
@@ -239,4 +247,24 @@ function mountBubbleChart() {
       select(getTicker(e.target));
     }
   });
+}
+
+function bubbleBacklog() {
+  const selected = tradingViewCompanies();
+  if (!selected.length) return '';
+  const input = bubbleData();
+  const rpoCount = selected.filter(company => Number.isFinite(input.companies[company.ticker]?.rpo?.value)).length;
+  const coreweave = selected.find(company => company.ticker === 'CRWV');
+  const backlog = coreweave && context(coreweave, 'contracts').find(fact =>
+    fact.label === 'Revenue backlog' && fact.status === 'reported' && fact.as_of === '2026-09-30');
+  const source = sourceIds(backlog).map(id => sources.get(id)).find(item => item?.published_at && safeURL(item.url));
+  const rpo = input.companies.CRWV?.rpo;
+  const includesRpo = backlog && rpo?.as_of === backlog.as_of && Number.isFinite(rpo.value)
+    ? ' That includes ' + esc(money(rpo.value)) + ' in remaining performance obligations (RPO).' : '';
+  const disclosure = backlog && source
+    ? `<p>CoreWeave reported approximately <strong>${esc(backlog.display)}</strong> in revenue backlog on ${day(backlog.as_of)}.${includesRpo} The balance also includes estimated revenue from committed contracts. Recognition depends on delivery and service availability. <a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">CoreWeave release · ${day(source.published_at)}</a></p>`
+    : '<p>No comparable issuer-defined backlog has been verified for the selected peers.</p>';
+  const compare = rpoCount > 0 && input.metrics.rpo && input.metrics.revenue
+    ? `<p><a data-app href="${esc(href('overview',{x:'revenue', y:'rpo'}))}">Plot revenue versus RPO</a> · ${rpoCount} of ${selected.length} selected companies report comparable RPO.</p>` : '';
+  return `<details class="bubble-notes" id="bubble-backlog"><summary>Reported backlog &amp; RPO</summary>${disclosure}${compare}</details>`;
 }

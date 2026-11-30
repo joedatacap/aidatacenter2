@@ -24,6 +24,8 @@ async function plotted(page) {
     hit: Number(group.querySelector('.bubble-hit').getAttribute('r')),
     cx: Number(group.querySelector('.bubble-mark').getAttribute('cx')),
     cy: Number(group.querySelector('.bubble-mark').getAttribute('cy')),
+    gain: group.querySelector('.bubble-mark').classList.contains('gain'),
+    loss: group.querySelector('.bubble-mark').classList.contains('loss'),
     caption: group.closest('svg').querySelector('[data-bubble-label="' + group.dataset.bubbleTicker + '"] .bubble-label').textContent
   })));
 }
@@ -45,10 +47,14 @@ function fixture(page, transform, id = 'bubble-data') {
   });
 }
 
-test('fundamentals default, cohort count, native comparison and chart screenshots', async ({page}, info) => {
+test('best supported default, cohort count, native comparison and chart screenshots', async ({page}, info) => {
   await page.goto('/');
-  await expect(xAxis(page)).toHaveValue('revenue');
-  await expect(yAxis(page)).toHaveValue('growth');
+  const catalog = await stored(page, 'bubble-data');
+  const pairedReturns = Object.values(catalog.companies).filter(row =>
+    Number.isFinite(row.return1m?.value) && Number.isFinite(row.return1w?.value));
+  const defaults = pairedReturns.length >= 3 ? ['return1m','return1w'] : ['revenue','growth'];
+  await expect(xAxis(page)).toHaveValue(defaults[0]);
+  await expect(yAxis(page)).toHaveValue(defaults[1]);
   const points = await plotted(page);
   expect(points.length).toBeGreaterThanOrEqual(3);
   await expect(chart(page).locator('#bubble-count')).toContainText(points.length + ' of 9 companies plotted');
@@ -69,7 +75,11 @@ test('all supported axis pairs preserve proportional area and individually acces
   expect(axisIds).not.toContain('cap');
   const facts = await stored(page, 'bubble-data');
   const initialRadius = new Map();
-  test.setTimeout(60_000);
+  for (const axis of axisIds) {
+    const coverage = Object.values(facts.companies).filter(row => Number.isFinite(row[axis]?.value));
+    expect(coverage.length, axis + ' coverage').toBeGreaterThanOrEqual(3);
+  }
+  test.setTimeout(Math.max(60_000, 4_000 * axisIds.length * (axisIds.length - 1)));
   for (const x of axisIds) {
     for (const y of axisIds.filter(id => id !== x)) {
       await page.goto('/overview/?x=' + x + '&y=' + y);
@@ -80,12 +90,15 @@ test('all supported axis pairs preserve proportional area and individually acces
         expect(enabled.sort()).toEqual(axisIds.filter(id => id !== disallowed).sort());
       }
       const points = await plotted(page);
-      expect(points.length).toBeGreaterThanOrEqual(3);
       const expectedTickers = Object.keys(facts.companies).filter(ticker =>
         Number.isFinite(facts.companies[ticker][x]?.value) &&
         Number.isFinite(facts.companies[ticker][y]?.value) &&
         Number(capByTicker.get(ticker)?.value_usd) > 0);
       expect(points.map(p => p.ticker).sort()).toEqual(expectedTickers.sort());
+      if (!points.length) {
+        await expect(chart(page)).toContainText(/no companies to plot/i);
+        continue;
+      }
       const xZero = Number(await chart(page).locator('.bubble-zero[data-axis=x]').getAttribute('x1'));
       const yZero = Number(await chart(page).locator('.bubble-zero[data-axis=y]').getAttribute('y1'));
       for (const [direction, key] of [['x',x],['y',y]]) {
@@ -112,15 +125,30 @@ test('all supported axis pairs preserve proportional area and individually acces
         if (initialRadius.has(point.ticker)) expect(point.radius).toBeCloseTo(initialRadius.get(point.ticker), 4);
         initialRadius.set(point.ticker, point.radius);
       }
-      expect(await chart(page).locator('.bubble-mark.gain, .bubble-mark.loss').count()).toBe(0);
+      const returnKey = [x,y].find(key => facts.metrics[key].kind === 'return');
+      const signedLegend = chart(page).locator('.bubble-sign-key');
+      if (returnKey) await expect(signedLegend).toContainText(facts.metrics[returnKey].label);
+      else await expect(signedLegend).toHaveCount(0);
+      for (const point of points) {
+        const signed = returnKey ? facts.companies[point.ticker][returnKey].value : 0;
+        expect(point.gain).toBe(signed > 0);
+        expect(point.loss).toBe(signed < 0);
+      }
       const first = points[0].ticker;
       await chart(page).locator('[data-bubble-ticker="' + first + '"]').focus();
       const detail = chart(page).locator('#bubble-detail');
       for (const key of [x,y]) {
         const obs = facts.companies[first][key];
         await expect(detail).toContainText(obs.as_of);
-        await expect(detail).toContainText(obs.published_at);
-        await expect(detail.getByRole('link', {name:'Source ' + obs.published_at}).and(detail.locator('a[href="' + obs.source_url + '"]')).first()).toBeVisible();
+        if (facts.metrics[key].kind === 'return') {
+          for (const [date,url] of [[obs.prior_as_of,obs.start_source_url], [obs.as_of,obs.source_url]]) {
+            await expect(detail.getByRole('link', {name:date, exact:true}).and(detail.locator('a[href="' + url + '"]')).first()).toBeVisible();
+          }
+          await expect(chart(page).locator('.bubble-period')).toContainText(obs.as_of);
+        } else {
+          await expect(detail).toContainText(obs.published_at);
+          await expect(detail.getByRole('link', {name:'Source ' + obs.published_at}).and(detail.locator('a[href="' + obs.source_url + '"]')).first()).toBeVisible();
+        }
         if (key === 'rpo') {
           expect(obs.caveat).toBeTruthy();
           await expect(detail).toContainText(obs.caveat);
@@ -171,6 +199,11 @@ test('details work with a pointer, touch, keyboard and company links', async ({p
 });
 
 test('shareable axis and peer choices survive navigation, reload and invalid pairs', async ({page}) => {
+  // This exact link was published in V1, where revenue was the implicit X axis.
+  await page.goto('/overview/?y=cash');
+  await expect(xAxis(page)).toHaveValue('revenue');
+  await expect(yAxis(page)).toHaveValue('cash');
+  await expect(marks(page)).toHaveCount(9);
   await page.goto('/overview/?peers=crwv,nbis&x=growth&y=cash');
   const axisIds = await supportedAxes(page);
   const before = await plotted(page);
@@ -247,7 +280,7 @@ test('missing fields, genuine zero and negative growth, and coincident points', 
     }
     data.companies.IREN.growth = null;
   });
-  await page.goto('/overview/?peers=crwv,nbis,iren');
+  await page.goto('/overview/?x=revenue&y=growth&peers=crwv,nbis,iren');
   const points = await plotted(page);
   expect(points.map(p => p.ticker).sort()).toEqual(['CRWV','NBIS']);
   expect(points[0].cx).toBe(points[1].cx);
@@ -267,6 +300,26 @@ test('missing fields, genuine zero and negative growth, and coincident points', 
   const [a,b] = captions;
   expect(a.x+a.width <= b.x+0.5 || b.x+b.width <= a.x+0.5 ||
          a.y+a.height <= b.y+0.5 || b.y+b.height <= a.y+0.5).toBe(true);
+});
+
+test('return colors use the first return axis, including gains, declines and zero', async ({page}) => {
+  // Deliberately opposing signs expose an accidental use of the other return axis.
+  await fixture(page, catalog => {
+    for (const key of ['return1m','return1w']) {
+      catalog.metrics[key] = {label:key, unit:'%', kind:'return', definition:'Test-only return'};
+    }
+    for (const [ticker, month, week] of [['CRWV',10,-5], ['NBIS',-8,6], ['IREN',0,0]]) {
+      const row = catalog.companies[ticker];
+      row.return1m = {...row.growth, value:month};
+      row.return1w = {...row.growth, value:week};
+    }
+  });
+  await page.goto('/overview/?x=return1m&y=return1w&peers=crwv,nbis,iren');
+  const tones = async () => Object.fromEntries((await plotted(page)).map(p =>
+    [p.ticker, p.gain ? 'gain' : p.loss ? 'loss' : 'flat']));
+  expect(await tones()).toEqual({CRWV:'gain', NBIS:'loss', IREN:'flat'});
+  await xAxis(page).selectOption('revenue');
+  expect(await tones()).toEqual({CRWV:'loss', NBIS:'gain', IREN:'flat'});
 });
 
 test('a missing dated cap is excluded even when another historical cap exists', async ({page}) => {
