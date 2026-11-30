@@ -67,7 +67,7 @@ function bubbleChart() {
   const inputs = bubbleData(), metrics = inputs.metrics;
   if (Object.keys(metrics).length < 2) return '';
   const rows = bubbleRows();
-  const optionLabels = {growth:'Revenue growth YoY', cash:'Cash & equivalents', rpo:'RPO', revenue:'Quarterly revenue'};
+  const optionLabels = {growth:'YoY growth', cash:'Cash & equivalents', rpo:'RPO', revenue:'Revenue'};
   function selector(id, value, other) {
     const options = Object.entries(metrics).map(([key, metric]) =>
       `<option value="${esc(key)}" ${key === value ? 'selected' : ''} ${key === other ? 'disabled' : ''}>${esc(optionLabels[key] || metric.label)}</option>`
@@ -147,7 +147,7 @@ function bubbleLabelPositions(points, bounds) {
 function bubbleDraw(canvas, rows) {
   const width = Math.max(180, Math.floor(canvas.getBoundingClientRect().width)), compact = width < 520;
   const height = compact ? 272 : 286;
-  const left = compact ? 54 : 76, right = width - (compact ? 10 : 24), top = 10, bottom = height-51;
+  const left = compact ? 68 : 76, right = width - (compact ? 10 : 24), top = 10, bottom = height-51;
   const xRange = bubbleScale(rows.plotted.map(row => row.x.value), compact ? 3 : 5);
   const yRange = bubbleScale(rows.plotted.map(row => row.y.value), 4);
   const metrics = bubbleData().metrics, xMetric = metrics[rows.x], yMetric = metrics[rows.y];

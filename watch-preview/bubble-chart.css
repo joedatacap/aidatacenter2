@@ -83,14 +83,16 @@
   .bubble-head h2 { font-size: 26px; }
   .bubble-head { gap: 7px; }
   .bubble-controls { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); width: 100%; }
-  .bubble-controls select { padding-right: 1px; }
+  .bubble-controls select { padding-right: 1px; font-size: 13px; }
+  #bubble-detail dl { display: block; }
+  .bubble-readout { display: grid; grid-template-columns: 38% minmax(0,1fr); gap: 8px; align-items: baseline; padding: 6px 0; }
+  .bubble-readout dd { margin: 0; }
+  .bubble-readout dd strong { white-space: nowrap; }
+  .bubble-readout dd span { margin-top: 1px; }
   .bubble-firm strong { font-size: 20px; }
   #bubble-chart { margin-bottom: 18px; }
 }
 
-@media (max-width: 535px) {
-  .bubble-controls select { font-size: 13px; }
-}
 @media (max-width: 389px) {
   .bubble-controls { grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto; }
   .bubble-controls button { grid-column: 3; grid-row: 1; }
