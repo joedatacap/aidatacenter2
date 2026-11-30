@@ -8,6 +8,8 @@ The November 30 update adds 1W, 1M, 3M and YTD from the October SEC snapshot to 
 
 For a refresh, use the latest published SEC archives, identify matching USD closes at the common window endpoints, and verify splits and security identity. Run the chart tests, check the historical date, both endpoint links and the public peer/RPO view. The public research download excludes these market records.
 
+**Production receipt.** Published November 30, 2026 at 11:59 Singapore time. [PR #38](https://github.com/joedatacap/aidatacenter2/pull/38) merged as `f850670ef404e95f003273f023dcb37f6c264278`. Sites deployment 20 uses source `438a0efe4c4f62bee80bceee4c8ea3ea8b204aae` and deployment `appgdep_6b0cf49cd6888191bd89be93e90b8ae7`. [Release CI](https://github.com/joedatacap/aidatacenter2/actions/runs/46350025492) and the [production desktop and mobile checks](https://github.com/joedatacap/aidatacenter2/actions/runs/46350434625) passed. [Live chart screenshots and verification](https://github.com/joedatacap/aidatacenter2/actions/runs/46350434625/artifacts/15345818168).
+
 ## Peer fundamentals chart V1
 
 Reconciled against public Sites version 18 (Sites commit `830fd1e20bebd394212b19e6d5f708fe435bcde4`, application commit `526ce125537edd7c389518eddc3bcf29fd823686`). A clean build from the November 30 main matched the public site except for the generated research age and build-date fields. This chart is an independent homepage increment in the product roadmap.
