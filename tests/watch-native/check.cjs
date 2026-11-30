@@ -438,6 +438,25 @@ async function main() {
         assert.deepEqual(configured.flatMap(section=>section.symbols),SYMBOLS,'Native component receives exactly the nine public focus listings');
         assert.equal(await widget.getAttribute('view'),'performance');
         assert.equal(hash(await page.locator('#watch-data').textContent()),hash(embedded[1]),'Served embedded research matches the accepted build');
+        const chart = page.locator('#bubble-chart');
+        const catalog = JSON.parse(await page.locator('#bubble-data').textContent());
+        const sourceCatalog = acceptedHtml.match(/<script id="bubble-data" type="application\/json">([\s\S]*?)<\/script>/);
+        assert.deepEqual(catalog, JSON.parse(sourceCatalog[1]), 'Served chart inputs match the accepted filing observations');
+        const expectedTickers = SYMBOLS.map(symbol => symbol.split(':')[1]).filter(ticker =>
+          ['revenue','growth'].every(metric => Number.isFinite(catalog.companies[ticker]?.[metric]?.value)));
+        assert.equal(await chart.locator('#bubble-x').inputValue(), 'revenue');
+        assert.equal(await chart.locator('#bubble-y').inputValue(), 'growth');
+        assert.deepEqual((await chart.locator('[data-bubble-ticker]').evaluateAll(nodes => nodes.map(n => n.dataset.bubbleTicker))).sort(), expectedTickers.sort());
+        await chart.locator('.bubble-plot').waitFor();
+        await chart.screenshot({path:path.join(OUTPUT,device.name+'-bubble-chart.png')});
+        await chart.locator('#bubble-y').selectOption('cash');
+        assert.equal(new URL(page.url()).searchParams.get('y'),'cash');
+        const axeLabel = chart.locator('[data-bubble-label="AGPU"] text');
+        if (await axeLabel.count()) {
+          if (device.touch) await axeLabel.tap(); else await axeLabel.click();
+          assert((await chart.locator('#bubble-detail').innerText()).includes('share basis unresolved'));
+        }
+        await page.goto(origin+'/');
         const cap_chart=await capChartChecks(page,acceptedData,SYMBOLS.map(symbol=>symbol.split(':')[1].toLowerCase()));
         await page.locator('#market-cap-chart').screenshot({path:path.join(OUTPUT,device.name+'-market-cap-chart.png')});
         const sizeTable=await sizeTableChecks(page,acceptedData,SYMBOLS.map(symbol=>symbol.split(':')[1].toLowerCase()));

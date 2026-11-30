@@ -1,0 +1,239 @@
+// Chart inputs are reviewed public observations embedded separately from research exports.
+let bubbleObserver;
+let bubbleSelected = '';
+let bubbleReviewed;
+function bubbleData() {
+  if (!bubbleReviewed) bubbleReviewed = JSON.parse($('bubble-data')?.textContent || '{"metrics":{},"companies":{}}');
+  return bubbleReviewed;
+}
+function bubbleAxisPair(x, y) {
+  const keys = Object.keys(bubbleData().metrics);
+  const first = keys.includes(x) ? x : keys.includes('revenue') ? 'revenue' : keys[0];
+  const second = keys.includes(y) && y !== first ? y : keys.includes('growth') && first !== 'growth' ? 'growth' : keys.find(key => key !== first);
+  return {x:first, y:second};
+}
+function bubbleRows() {
+  const inputs = bubbleData();
+  const {x, y} = bubbleAxisPair(state.x, state.y);
+  const selected = new Set(tradingViewCompanies().map(c => c.ticker));
+  const plotted = [], excluded = [];
+  let maxCap = 0;
+  for (const ticker of tradingViewFocus) {
+    const company = data.companies.find(c => c.ticker === ticker);
+    const cap = company && displaySizeObservation(company);
+    const capProblem = company ? capPlotOmission(company, cap) : 'No company record';
+    if (!capProblem) maxCap = Math.max(maxCap, cap.value);
+    const fields = inputs.companies[ticker] || {};
+    const reasons = [];
+    if (capProblem) reasons.push('market cap: ' + capProblem);
+    for (const metric of [x, y]) {
+      if (!Number.isFinite(fields[metric]?.value)) {
+        reasons.push(inputs.metrics[metric].label + (fields.missing?.[metric] ? ': ' + fields.missing[metric] : ' unavailable'));
+      }
+    }
+    if (!selected.has(ticker)) reasons.push('outside the selected peers or filters');
+    if (reasons.length) excluded.push({ticker, reason:reasons.join(' · ')});
+    else plotted.push({company, cap, x:fields[x], y:fields[y]});
+  }
+  plotted.sort((a,b) => b.cap.value - a.cap.value);
+  return {x, y, plotted, excluded, maxCap};
+}
+function bubbleFormat(metric, value, exact=false) {
+  if (metric.unit === 'USD') return money(value, exact);
+  return value.toLocaleString('en-US', {maximumFractionDigits:exact ? 2 : 1}) + '%';
+}
+function bubbleAxisLabel(metric) {
+  return metric.label + ' (' + metric.unit + ')';
+}
+function bubbleTable(rows, metrics) {
+  if (!rows.plotted.length) return '';
+  function cell(metric, obs) {
+    return `<td>${esc(bubbleFormat(metric, obs.value, true))}<small>${esc(obs.as_of)}</small></td>`;
+  }
+  const body = rows.plotted.map(({company, cap, x, y}) => `<tr>
+    <th scope="row"><button type="button" data-bubble-select="${esc(company.ticker)}">${esc(company.ticker)}</button></th>
+    ${cell(metrics[rows.x], x)}${cell(metrics[rows.y], y)}
+    <td>${esc(money(cap.value, true))}<small>${esc(cap.as_of)}</small></td>
+  </tr>`).join('');
+  return `<details class="bubble-table" data-bubble-table><summary>View data table</summary>
+    <div class="bubble-table-inner" role="region" aria-label="Plotted observations" tabindex="0">
+      <table aria-label="Plotted companies, values and observation dates"><thead><tr>
+        <th scope="col">Company</th><th scope="col">${esc(bubbleAxisLabel(metrics[rows.x]))}</th>
+        <th scope="col">${esc(bubbleAxisLabel(metrics[rows.y]))}</th><th scope="col">Market cap (USD)</th>
+      </tr></thead><tbody>${body}</tbody></table>
+    </div></details>`;
+}
+function bubbleChart() {
+  const inputs = bubbleData(), metrics = inputs.metrics;
+  if (Object.keys(metrics).length < 2) return '';
+  const rows = bubbleRows();
+  const optionLabels = {growth:'Revenue growth YoY', cash:'Cash & equivalents', rpo:'RPO', revenue:'Quarterly revenue'};
+  function selector(id, value, other) {
+    const options = Object.entries(metrics).map(([key, metric]) =>
+      `<option value="${esc(key)}" ${key === value ? 'selected' : ''} ${key === other ? 'disabled' : ''}>${esc(optionLabels[key] || metric.label)}</option>`
+    ).join('');
+    return `<label for="bubble-${id}">${id.toUpperCase()}-axis<select id="bubble-${id}">${options}</select></label>`;
+  }
+  const count = rows.plotted.length;
+  const title = [metrics[rows.x], metrics[rows.y]].some(metric => metric.kind === 'return') ? 'Peer scatterplot' : 'Peer fundamentals scatterplot';
+  const exclusions = rows.excluded.length ? `<details id="bubble-exclusions">
+    <summary>Excluded companies (${rows.excluded.length})</summary>
+    <ul>${rows.excluded.map(row => `<li><b>${esc(row.ticker)}</b> · ${esc(row.reason)}</li>`).join('')}</ul>
+  </details>` : '';
+  const plot = count ? `<div class="bubble-grid"><div class="bubble-chart-area">
+      <div class="bubble-canvas"></div><div class="bubble-key"></div>
+    </div><aside id="bubble-detail" aria-label="Selected company details"></aside></div>` :
+    '<p class="bubble-empty">No companies to plot for this pair and peer selection. Check the missing fields below or broaden the peer filters.</p>';
+  return `<section id="bubble-chart" aria-labelledby="bubble-heading">
+    <div class="bubble-head"><div><h2 id="bubble-heading">${title}</h2>
+      <p id="bubble-count">${count} of 9 companies plotted</p></div>
+      <div class="bubble-controls">${selector('x', rows.x, rows.y)}
+        <button id="bubble-swap" type="button" title="Swap axes" aria-label="Swap axes">⇄</button>
+        ${selector('y', rows.y, rows.x)}
+      </div>
+    </div>
+    ${plot}<div class="bubble-foot">${exclusions}${bubbleTable(rows, metrics)}</div>
+    ${inputs.deferred ? `<p class="bubble-deferred">${esc(inputs.deferred)}</p>` : ''}
+  </section>`;
+}
+function bubbleScale(values, ticks) {
+  const low = Math.min(0, ...values), high = Math.max(0, ...values);
+  const target = (high - low || 1) / ticks;
+  const power = 10 ** Math.floor(Math.log10(target));
+  const step = [1,2,2.5,5,10].find(v => v * power >= target) * power;
+  const from = Math.floor(low / step), to = Math.max(from + 1, Math.ceil(high / step));
+  const start = from * step, end = to * step;
+  return {start, end, ticks:Array.from({length:to-from+1}, (_,i) => (from+i)*step)};
+}
+function bubbleRadius(value, maximum) {
+  return 25 * Math.sqrt(value / maximum);
+}
+function bubbleLegend(rows) {
+  const metrics = bubbleData().metrics;
+  const returnMetric = [metrics[rows.x], metrics[rows.y]].find(metric => metric.kind === 'return');
+  const magnitudes = [1e8, 1e9, 1e10].filter(value => value <= rows.maxCap);
+  const circles = magnitudes.map(value => {
+    const r = bubbleRadius(value, rows.maxCap), size = Math.ceil(2*r+2);
+    return '<span><svg aria-hidden="true" width="' + size + '" height="' + size + '"><circle class="bubble-mark" cx="' + size/2 + '" cy="' + size/2 + '" r="' + r + '"/></svg>' + esc(money(value)) + '</span>';
+  }).join('');
+  return '<strong>Market cap · bubble area</strong>' + circles + (returnMetric ? '<span class="bubble-sign-key">Color by ' + esc(returnMetric.label) + ': gain / loss / flat</span>' : '');
+}
+// Place each ticker in its own box. Crowded or coincident points can use a leader.
+function bubbleLabelPositions(points, bounds) {
+  const occupied = [];
+  return points.map(point => {
+    const width = point.ticker.length * 8 + 8, height = 19;
+    const candidates = [];
+    for (let cy = bounds.top + height/2; cy <= bounds.bottom - height/2; cy += height+2) {
+      for (let left = bounds.left; left <= bounds.right-width; left += 6) {
+        const rect = {left, right:left+width, top:cy-height/2, bottom:cy+height/2};
+        if (occupied.some(a => rect.left < a.right+3 && rect.right > a.left-3 && rect.top < a.bottom+2 && rect.bottom > a.top-2)) continue;
+        const x = left + width/2, dx = x - point.cx, dy = cy - point.cy;
+        // Prefer above/right of the mark and avoid obscuring any bubble centers.
+        let score = Math.hypot(dx,dy) + (dy > 0 ? 2 : 0) + (dx < 0 ? 1 : 0);
+        for (const peer of points) {
+          const gap = Math.hypot(Math.max(rect.left-peer.cx,0,peer.cx-rect.right), Math.max(rect.top-peer.cy,0,peer.cy-rect.bottom));
+          score += Math.max(0,peer.r+3-gap)*4;
+        }
+        candidates.push({x,cy,rect,score});
+      }
+    }
+    const best = candidates.reduce((min, current) => !min || current.score < min.score ? current : min, null);
+    if (!best) return {x:point.cx, y:point.cy};
+    occupied.push(best.rect);
+    return {x:best.x, y:best.cy};
+  });
+}
+function bubbleDraw(canvas, rows) {
+  const width = Math.max(180, Math.floor(canvas.getBoundingClientRect().width)), compact = width < 520;
+  const height = compact ? 272 : 286;
+  const left = compact ? 54 : 76, right = width - (compact ? 10 : 24), top = 10, bottom = height-51;
+  const xRange = bubbleScale(rows.plotted.map(row => row.x.value), compact ? 3 : 5);
+  const yRange = bubbleScale(rows.plotted.map(row => row.y.value), 4);
+  const metrics = bubbleData().metrics, xMetric = metrics[rows.x], yMetric = metrics[rows.y];
+  const pad = 27;
+  const X = v => left + pad + (v-xRange.start)/(xRange.end-xRange.start)*(right-left-2*pad);
+  const Y = v => bottom - pad - (v-yRange.start)/(yRange.end-yRange.start)*(bottom-top-2*pad);
+  const line = (x1,y1,x2,y2,attrs='') => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" ' + attrs + '/>';
+  const txt = (x,y,value,attrs='') => '<text x="' + x + '" y="' + y + '" ' + attrs + '>' + esc(value) + '</text>';
+  const grid = xRange.ticks.map(v => line(X(v),top,X(v),bottom,v === 0 ? 'class="bubble-zero" data-axis="x"' : '') + txt(X(v),bottom+16,bubbleFormat(xMetric,v),'text-anchor="middle"')).join('') +
+    yRange.ticks.map(v => line(left,Y(v),right,Y(v),v === 0 ? 'class="bubble-zero" data-axis="y"' : '') + txt(left-5,Y(v)+4,bubbleFormat(yMetric,v),'text-anchor="end"')).join('');
+  const points = rows.plotted.map(row => ({ticker:row.company.ticker, cx:X(row.x.value), cy:Y(row.y.value), r:bubbleRadius(row.cap.value,rows.maxCap), row}));
+  const placements = bubbleLabelPositions(points,{left,right,top,bottom});
+  let labels = '';
+  const marks = points.map((p,i) => {
+    const {x,y} = placements[i];
+    const signed = xMetric.kind === 'return' ? p.row.x.value : yMetric.kind === 'return' ? p.row.y.value : 0;
+    const tone = signed > 0 ? ' gain' : signed < 0 ? ' loss' : '';
+    const attr = 'data-bubble-ticker="' + esc(p.ticker) + '"';
+    labels += '<g data-bubble-label="' + esc(p.ticker) + '" aria-hidden="true">' + line(p.cx,p.cy,x,y,'class="bubble-leader"') + txt(x,y+4,p.ticker,'class="bubble-label" text-anchor="middle"') + '</g>';
+    return '<g ' + attr + ' tabindex="0" role="button" aria-label="Show ' + esc(p.row.company.name) + ' (' + esc(p.ticker) + ') details" aria-pressed="' + (p.ticker === bubbleSelected) + '"><circle class="bubble-mark' + tone + '" cx="' + p.cx + '" cy="' + p.cy + '" r="' + p.r + '"/><circle class="bubble-hit" cx="' + p.cx + '" cy="' + p.cy + '" r="' + Math.max(p.r,15) + '"/></g>';
+  }).join('');
+  const axisTitles = txt((left+right)/2,height-4,bubbleAxisLabel(xMetric),'class="bubble-axis-title" data-axis="x" text-anchor="middle"') + '<text class="bubble-axis-title" data-axis="y" font-size="' + (bubbleAxisLabel(yMetric).length > 33 ? 11 : 13) + '" transform="translate(12,' + (bottom+top)/2 + ') rotate(-90)" text-anchor="middle">' + esc(bubbleAxisLabel(yMetric)) + '</text>';
+  canvas.innerHTML = '<svg class="bubble-plot" role="group" aria-label="' + esc(xMetric.label + ' versus ' + yMetric.label + ', bubble area represents market cap') + '" viewBox="0 0 ' + width + ' ' + height + '"><g class="bubble-gridlines">' + grid + '</g>' + axisTitles + marks + labels + '</svg>';
+}
+function bubbleDetails(row, rows) {
+  const metrics = bubbleData().metrics;
+  const link = (url, label) => '<a href="' + esc(safeURL(url) || '') + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
+  function observation(axis, key, obs) {
+    const metric = metrics[key];
+    return '<div class="bubble-readout"><dt>' + axis + ' · ' + esc(metric.label) + '</dt><dd><strong>' + esc(bubbleFormat(metric,obs.value,true)) + '</strong><span>' + esc(obs.period_label || '') + (obs.period_label ? ' · ' : '') + esc(obs.as_of) + ' · ' + link(obs.source_url, 'Source ' + obs.published_at) + '</span></dd></div>';
+  }
+  const cap = row.cap;
+  const notes = [[metrics[rows.x].label,row.x.definition || metrics[rows.x].definition,row.x.caveat],[metrics[rows.y].label,row.y.definition || metrics[rows.y].definition,row.y.caveat],['Market cap',[cap.source_excerpt,cap.share_basis].filter(Boolean).join(' '),cap.caveat]];
+  return '<div class="bubble-firm"><strong>' + esc(row.company.ticker) + '</strong><a href="' + esc(profile(row.company)) + '">' + esc(row.company.name) + '</a></div><dl>' + observation('X',rows.x,row.x) + observation('Y',rows.y,row.y) +
+    '<div class="bubble-readout"><dt>Area · Market cap</dt><dd><strong>' + esc(money(cap.value,true)) + '</strong><span>' + sizeObservationDate(cap) + ' · ' + link(cap.source_url, (new URL(cap.source_url).hostname === 'stockanalysis.com' ? 'Stock Analysis ' : 'Source ') + cap.source_date) + '</span>' + (sizeQualification(cap) ? '<span>' + esc(sizeQualification(cap)) + '</span>' : '') + '</dd></div></dl><details class="bubble-notes"><summary>Definitions &amp; caveats</summary>' + notes.map(([label,definition,caveat]) => '<p><b>' + esc(label) + '.</b> ' + esc([definition,caveat].filter(Boolean).join(' ')) + '</p>').join('') + '</details>';
+}
+function mountBubbleChart() {
+  bubbleObserver?.disconnect();
+  const root = $('bubble-chart');
+  if (!root) return;
+  const rows = bubbleRows();
+  function change(x,y,focus) {
+    navigate('overview',{x,y});
+    $(focus)?.focus({preventScroll:true});
+  }
+  $('bubble-x').addEventListener('change', e => change(e.target.value,rows.y,'bubble-x'));
+  $('bubble-y').addEventListener('change', e => change(rows.x,e.target.value,'bubble-y'));
+  $('bubble-swap').addEventListener('click', () => change(rows.y,rows.x,'bubble-swap'));
+  if (!rows.plotted.length) return;
+  function select(ticker, force=false) {
+    const row = rows.plotted.find(r => r.company.ticker === ticker);
+    if (!row || (ticker === bubbleSelected && !force)) return;
+    bubbleSelected = ticker;
+    $('bubble-detail').innerHTML = bubbleDetails(row,rows);
+    root.querySelectorAll('[data-bubble-ticker]').forEach(mark => mark.setAttribute('aria-pressed', String(mark.dataset.bubbleTicker === ticker)));
+    root.querySelectorAll('[data-bubble-label]').forEach(label => label.classList.toggle('is-selected', label.dataset.bubbleLabel === ticker));
+  }
+  const canvas = root.querySelector('.bubble-canvas');
+  select(rows.plotted.find(r => r.company.ticker === bubbleSelected)?.company.ticker || rows.plotted[0].company.ticker,true);
+  let previousWidth = 0;
+  function draw() {
+    const width = Math.floor(canvas.getBoundingClientRect().width);
+    if (width === previousWidth) return;
+    previousWidth = width;
+    const focusedTicker = canvas.contains(document.activeElement) ? document.activeElement.dataset.bubbleTicker : null;
+    bubbleDraw(canvas,rows);
+    canvas.querySelector('[data-bubble-label="'+bubbleSelected+'"]')?.classList.add('is-selected');
+    if (focusedTicker) canvas.querySelector('[data-bubble-ticker="'+focusedTicker+'"]')?.focus({preventScroll:true});
+  }
+  draw();
+  if (typeof ResizeObserver === 'function') {
+    bubbleObserver = new ResizeObserver(draw);
+    bubbleObserver.observe(canvas);
+  }
+  root.querySelector('.bubble-key').innerHTML = bubbleLegend(rows);
+  const getTicker = el => {
+    const target = el.closest?.('[data-bubble-ticker],[data-bubble-label],[data-bubble-select]');
+    return target?.dataset.bubbleTicker || target?.dataset.bubbleLabel || target?.dataset.bubbleSelect;
+  };
+  root.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') select(getTicker(e.target)); });
+  root.addEventListener('focusin', e => select(getTicker(e.target)));
+  root.addEventListener('click', e => select(getTicker(e.target)));
+  root.addEventListener('keydown', e => {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-bubble-ticker]')) {
+      e.preventDefault();
+      select(getTicker(e.target));
+    }
+  });
+}

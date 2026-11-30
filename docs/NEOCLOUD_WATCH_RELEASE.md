@@ -2,6 +2,14 @@
 
 The public site is [Neocloud Watch](https://neocloud-watch.gpuchips.chatgpt.site/). GitHub `joedatacap/aidatacenter2` on `main` is the application source. ChatGPT Sites stores the generated static publication in its own source repository on `main`. A GitHub merge runs tests and packaging dry runs. Publication is a separate operation.
 
+## Peer fundamentals chart V1
+
+Reconciled against public Sites version 18 (Sites commit `830fd1e20bebd394212b19e6d5f708fe435bcde4`, application commit `526ce125537edd7c389518eddc3bcf29fd823686`). A clean build from the November 30 main matched the public site except for the generated research age and build-date fields. This chart is an independent homepage increment in the product roadmap.
+
+- Read the [metric coverage and sources](BUBBLE_DATA_REVIEW.md) before changing observations. Use the accepted display-only cap records. Stage the issuer data in the page-only chart payload. Check the public research exports against the baseline.
+- Check all enabled axis pairs, filters and exclusion reasons. The default is consolidated quarterly revenue against quarterly revenue growth YoY. Eight issuers have a usable prior-year comparison. The cash-versus-revenue view covers all nine. RPO covers six. The size scale uses the entire accepted focus cohort.
+- Candidate and live runs of **Watch native browser proof** capture `desktop-bubble-chart.png` and `mobile-bubble-chart.png` with the existing widget and research checks. Compare source records and asset hashes to the merged revision. Record the public deployment receipt below.
+
 ## November 24, 2026 · public version 11
 
 [Public homepage](https://neocloud-watch.gpuchips.chatgpt.site/) · [Company-by-company review and refresh procedure](#incremental-disclosure-refresh--november-24-2026)
