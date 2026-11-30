@@ -17,7 +17,7 @@ const { chromium } = require('playwright-core');
         assert(response.ok());
         const r=(await response.json()).data;
         assert.equal((await row.locator('[data-credit-status]').getAttribute('data-credit-status')),r.projection.status);
-        const borrower=await row.locator('[data-credit-term="borrower"] [data-credit-value]').textContent();
+        const borrower=await row.locator('section[data-credit-term="borrower"] > [data-credit-value]').textContent();
         assert.equal(borrower, r.terms.borrower.value ?? 'Not verified');
         const jsonLink=await row.getByRole('link',{name:'Instrument JSON',exact:true}).evaluate(e=>e.href);
         assert.equal(jsonLink,base+'api/v1/credit/instruments/'+id+'.json');
