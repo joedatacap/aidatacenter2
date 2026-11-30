@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "id": "agpu-georgia",
+  "issuer": "AGPU",
+  "name": "Georgia cluster secured seller financing",
+  "review_date": "2026-11-30",
+  "terms": {
+    "borrower": {
+      "value": "Axe Compute Inc. is the disclosed purchaser/payment obligor; acquired SPV is Axe Compute Acquisition Co. I, LLC (formerly Duos Edge AI – GPUaaS, LLC).",
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-georgia-epa",
+        "agpu-q3-dpp"
+      ],
+      "note": "The agreement permits a designated wholly owned acquisition subsidiary as Buyer. Do not substitute the operating facility owner Duos for Axe’s seller-credit obligation."
+    },
+    "seller_creditor": {
+      "value": "Duos Technologies Group, Inc.",
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-q3-dpp"
+      ]
+    },
+    "collateral": {
+      "value": "Duos holds a security interest in the Georgia GPU Cluster until the deferred purchase price is paid in full.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Cluster comprises 288 Supermicro NVIDIA B300 NVL8 servers with 2,304 GPUs. The reviewed description does not establish a first-priority lien or a lien on Duos-owned land/facility."
+    },
+    "offtaker_support": {
+      "value": "Current Georgia counterparty is Duos Edge AI, Inc., which resells capacity to Meta 1 Network Group Limited; no direct Axe recourse against Meta 1 after direct MSA termination.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Duos group combines reseller, facility/power provider and secured-creditor roles. Meta 1 Network Group Limited is not identified as Meta Platforms. No hyperscaler guarantee or independently rated offtaker support is established."
+    },
+    "parent_recourse": {
+      "value": "Direct Axe payment obligation; no nonrecourse limitation established. Separately, Axe unconditionally guarantees unpaid amounts of certain Duos Edge customers under agreements Axe approves in writing.",
+      "source_ids": [
+        "agpu-georgia-epa",
+        "agpu-q3-dpp"
+      ],
+      "note": "Note 8 values the Guarantee Side Letter at approximately $1.2M at inception under ASC 460. This accounting liability is not a $1.2M contractual guarantee cap; maximum exposure and triggers require full supporting agreements."
+    },
+    "pricing": {
+      "value": "No stated interest on seller face amount; 17.71% is an accounting imputed discount over an expected twelve-month term, not an executed replacement borrowing rate.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ]
+    },
+    "pricing_stated_coupon": {
+      "value": "No stated interest.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Do not present this as an economically costless facility or a whole-company average borrowing rate."
+    },
+    "pricing_accounting_discount": {
+      "value": "17.71% imputed interest rate; approximately $6.3M discount accreted using the effective-interest method over the expected twelve-month term.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Management selected a rate it believed available for similar GPU-secured financing, using collateral, term and credit judgment. This is an issuer accounting estimate, not a market yield, lender quote or verified current executable rate."
+    },
+    "pricing_replacement_rate": {
+      "value": null,
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Unknown: no current authenticated lender quote, executed replacement facility rate or traded instrument yield was established in the bounded November 30 primary/source search. Do not substitute the 17.71% imputed rate, the separate insurance-note APR or operating-lease discount rate."
+    },
+    "pricing_fees": {
+      "value": null,
+      "source_ids": [
+        "agpu-georgia-epa",
+        "agpu-q3-dpp"
+      ],
+      "note": "A complete replacement-facility fee/OID, lender economics, advance-rate and covenant package is not established. Acquisition closing fees are not automatically seller-loan fees."
+    },
+    "face_amount": {
+      "value": "$42.9M contractual deferred purchase price at September 30, 2026.",
+      "source_ids": [
+        "agpu-q3-dpp",
+        "agpu-georgia-8k"
+      ],
+      "note": "Noncash seller consideration created in the acquisition; not proceeds received, an unused commitment or a second loan draw."
+    },
+    "carrying_amount": {
+      "value": "$36,597,577 at September 30, 2026, net of discount.",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "Historical carrying value from balance sheet; not current principal or payoff. Existing terminal fact ID agpu-georgia-dpp-carrying."
+    },
+    "repayment": {
+      "value": "$715,000 monthly installments over an initial sixty-month schedule, with all remaining unpaid amounts mandatorily due by September 30, 2027 or earlier cluster-secured financing by Axe or an affiliate.",
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-georgia-epa",
+        "agpu-q3-dpp"
+      ],
+      "note": "The early mandatory date overrides treating this as a five-year loan. Note 8 schedules approximately $2.1M remaining 2026 and $40.8M in 2027 at September 30, subject to acceleration; these are historical scheduled amounts, not confirmed payments."
+    },
+    "legacy_payoff": {
+      "value": "Approximately $87.8M cash paid at September 30 closing to retire SPV pre-existing borrowings and related closing obligations.",
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-q3-dpp"
+      ],
+      "note": "Debt retirement/cash use, not a new Georgia facility draw or unrestricted liquidity. Do not add the retired facility to the remaining $42.9M seller face balance."
+    },
+    "funded_cash": {
+      "value": null,
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-q3-dpp"
+      ],
+      "note": "No new seller-financing cash disbursement or replacement-loan draw is verified. Seller consideration is noncash; group cash includes customer prepayments with associated deployment obligations and cannot be labeled freely available project proceeds."
+    },
+    "original_counterparty_description": {
+      "value": "April 22 announcement: unnamed enterprise customer; approximately $260M for thirty-six months, 2,304 B300 GPUs, Q3 2026 target, take-or-pay with deposit/prepayment/monthly advance payments.",
+      "source_ids": [
+        "agpu-original-contract"
+      ],
+      "note": "This was a signed customer-contract announcement, not a financing draw or actual accepted deployment. The Q3 filing later discloses termination of the prior direct Meta 1 MSA in October; it does not supply the exact day or validate every earlier marketing characterization."
+    },
+    "amended_counterparty_description": {
+      "value": "October 5 announcement of September 30 transaction: customer term extended to five years through 2031; issuer expects $364.6M lifetime revenue. November 17 filing identifies Duos reseller and October termination of direct Meta 1 MSA.",
+      "source_ids": [
+        "agpu-georgia-acquisition",
+        "agpu-q3-dpp"
+      ],
+      "note": "Keep announcement date October 5 separate from acquisition effective date September 30 and October MSA termination (day undisclosed). Lifetime revenue expectation is not GAAP revenue, collected cash, guaranteed credit support or a level annual billing schedule."
+    },
+    "facility_support": {
+      "value": "Duos continues to own and operate Columbus, Georgia facility and agrees to bear colocation and energy costs for the five-year customer term.",
+      "source_ids": [
+        "agpu-georgia-acquisition",
+        "agpu-q3-dpp"
+      ],
+      "note": "This is concentrated contractual performance/cost support, not evidence of a third-party parent guarantee, fixed numerical margin or cash posted as collateral."
+    },
+    "acceptance_status": {
+      "value": "November 17 disclosure: energized and provisioned, with customer acceptance underway; revised roadmap Q4 2026/Q1 2027 for acceptance and service entry.",
+      "source_ids": [
+        "agpu-q3-georgia"
+      ],
+      "note": "Not accepted/billable or verified operating Build revenue merely because the GPUs are owned or energized. No subsequent acceptance completion was located during this bounded review."
+    },
+    "rating": {
+      "value": null,
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "note": "No named public credit rating for this seller obligation was verified. The issuer states it has limited borrowing history and no rated debt; do not infer a rating from a customer description."
+    },
+    "existing_record_ids": {
+      "value": "agpu-georgia; terminal facts agpu-georgia-dpp-carrying, agpu-dpp-face and agpu-dpp-rate; existing sources agpu-q3-dpp / agpu-georgia-acquisition.",
+      "source_ids": [
+        "agpu-q3-dpp",
+        "agpu-georgia-acquisition"
+      ],
+      "note": "Preserves the existing Georgia instrument and evidence identity rather than creating a second exposure. The separate WATCH-AGPU-INSURANCE instrument does not describe Georgia pricing."
+    }
+  },
+  "events": [
+    {
+      "id": "agpu-georgia-seller-face-20260930",
+      "kind": "seller_claim",
+      "date": "2026-09-30",
+      "amount_usd_m": 42.9,
+      "source_ids": [
+        "agpu-georgia-8k",
+        "agpu-georgia-acquisition",
+        "agpu-q3-dpp"
+      ],
+      "description": "Acquisition closed September 30; first announced October 5. Axe assumed a $42.9M deferred purchase-price claim payable to Duos, secured by the GPU cluster. This is noncash seller consideration, recorded at $36.597577M after discount, not a cash draw or unrestricted funded facility. The separate approximately $87.8M closing payment retired legacy debt; any future cluster-secured refinancing accelerates the remaining seller balance."
+    }
+  ],
+  "sources": {
+    "agpu-original-contract": {
+      "title": "Axe Compute announces original three-year 2,304-GPU enterprise contract",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326002636/exh_991.htm",
+      "published": "2026-04-22",
+      "locator": "Contract Highlights: approximately $260M over 36 months; Q3 2026 targeted deployment; deposit, prepayment and monthly in-advance take-or-pay structure. Customer described as enterprise customer, not named."
+    },
+    "agpu-georgia-acquisition": {
+      "title": "Axe Compute acquires Georgia cluster SPV and extends customer term",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+      "published": "2026-10-05",
+      "locator": "September 30 acquisition; approximately $87.8M loan payoff; $42.9M deferred consideration; $715,000 installments and accelerated final balance; expected $364.6M five-year customer agreement through 2031; Duos facility/power obligations."
+    },
+    "agpu-georgia-8k": {
+      "title": "Axe Compute Form 8-K: September 30 Georgia acquisition",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/f8k_100526.htm",
+      "published": "2026-10-05",
+      "locator": "Item 1.01: Axe Compute acquires 100% SPV interests; repays approximately $87.8M pre-existing debt; sixty $715,000 installments subject to earlier twelve-month or Company/affiliate cluster-financing repayment."
+    },
+    "agpu-q3-dpp": {
+      "title": "Axe Compute Q3 2026 Form 10-Q: Georgia secured deferred purchase financing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+      "published": "2026-11-17",
+      "locator": "Note 1 Acquisition of Axe Compute Acquisition Co. I, LLC; Note 8 Deferred Purchase Price and Guarantee Side Letter; MD&A Deferred Purchase Price and Critical Accounting Estimates; Item 1A Georgia reseller/secured-creditor concentration. September 30 carrying value $36,597,577; face $42.9M; 17.71% imputed discount; no stated interest."
+    },
+    "agpu-georgia-epa": {
+      "title": "September 30 Equity Purchase Agreement, filed with Q3 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
+      "published": "2026-11-17",
+      "locator": "Preamble identifies Axe Compute (or designated wholly owned acquisition subsidiary) as Buyer and Duos Technologies Group as Seller; Deferred Purchase Price definition and section 2.3(f) payment acceleration. Agreement effective September 30, 2026."
+    },
+    "agpu-q3-georgia": {
+      "title": "Axe Compute Q3 2026 results and revised Georgia deployment roadmap",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+      "published": "2026-11-17",
+      "locator": "Acquired Georgia Cluster; 288 servers / 2,304 B300 GPUs at Duos-operated facility; energized/provisioned with customer acceptance underway. Roadmap Q4 2026/Q1 2027 acceptance and service entry; all Q3 revenue delivered through Access."
+    },
+    "agpu-sec-review": {
+      "title": "SEC daily master index for November 27, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+      "published": "2026-11-27",
+      "locator": "Entire daily index filtered for issuer CIK 1446159: no matching filing. Review occurred November 30 03:29 UTC, before that day’s ordinary SEC acceptance window."
+    }
+  },
+  "review": {
+    "checked": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "finding": "Direct public SEC retrieval succeeded November 30. Verified obligor, security, face/carrying distinction, no stated interest, imputed rate, acceleration and Guarantee Side Letter; disclosed current Duos reseller/Meta 1 recourse chain."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/f8k_100526.htm",
+        "finding": "Direct SEC retrieval succeeded. October 5 filing describes September 30 closing, legacy debt repayment and accelerated seller installment obligation."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
+        "finding": "Direct SEC exhibit retrieval succeeded. Verified dated buyer/seller agreement and deferred consideration definition; contract effective date differs from November 17 filing publication."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326002636/exh_991.htm",
+        "finding": "Direct SEC retrieval succeeded. Historical contract announcement gives original unnamed enterprise description and thirty-six-month scope; not a signed financing commitment."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "finding": "Direct SEC retrieval succeeded. Verified five-year amended lifetime expectation and Duos power/colocation terms without treating projected margin improvements as realized results."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+        "finding": "Entire November 27 SEC master index retrieved successfully and filtered for CIK 1446159; no issuer filing found. Review at 2026-11-30 03:29 UTC precedes November 30 normal filing/trading session; not a real-time no-filing certificate."
+      },
+      {
+        "url": "https://investors.axecompute.com/press-releases",
+        "finding": "Issuer index opened successfully through the search/browser retrieval service on November 30; latest displayed release November 17 Q3 results. Direct shell request was denied once. Bounded searches for Georgia refinancing/pricing found the same acquisition/Q3 disclosures, without a later executable replacement-rate quote or completed draw."
+      }
+    ],
+    "gap": "No current executed refinancing terms, third-party loan quote, new funded cash/draw, post-September repayment roll-forward, completed customer acceptance or public seller-obligation rating verified. Exact October MSA termination day, complete guarantee exposure/conditions, lien priority and a current payoff statement remain unresolved. The review is bounded to publicly accessible issuer/SEC evidence as of November 30 03:29 UTC and cannot establish private lender terms or later-in-day updates."
+  },
+  "pricing_observations": [
+    {
+      "kind": "stated_cash_interest",
+      "as_of": "2026-09-30",
+      "low": 0,
+      "high": 0,
+      "unit": "percent",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "description": "No stated interest on the seller obligation; zero contractual cash interest."
+    },
+    {
+      "kind": "accounting_discount",
+      "as_of": "2026-09-30",
+      "low": 17.71,
+      "high": 17.71,
+      "unit": "percent",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "description": "Accounting estimate used to discount the seller obligation at acquisition."
+    },
+    {
+      "kind": "replacement_rate",
+      "as_of": "2026-11-30",
+      "low": null,
+      "high": null,
+      "unit": "percent",
+      "source_ids": [
+        "agpu-q3-dpp",
+        "agpu-sec-review"
+      ],
+      "description": "No signed replacement facility or executable lender rate was identified."
+    },
+    {
+      "kind": "floating_spread",
+      "as_of": "2026-11-30",
+      "low": null,
+      "high": null,
+      "unit": "bp",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "description": "No benchmark spread established for a replacement facility."
+    },
+    {
+      "kind": "market_yield",
+      "as_of": "2026-11-30",
+      "low": null,
+      "high": null,
+      "unit": "percent",
+      "source_ids": [
+        "agpu-q3-dpp"
+      ],
+      "description": "No timestamped trade yield for this seller claim was identified."
+    }
+  ]
+}
