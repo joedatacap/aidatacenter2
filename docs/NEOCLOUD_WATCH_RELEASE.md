@@ -2,6 +2,12 @@
 
 The public site is [Neocloud Watch](https://neocloud-watch.gpuchips.chatgpt.site/). GitHub `joedatacap/aidatacenter2` on `main` is the application source. ChatGPT Sites stores the generated static publication in its own source repository on `main`. A GitHub merge runs tests and packaging dry runs. Publication is a separate operation.
 
+## Historical price returns and reported backlog
+
+The November 30 update adds 1W, 1M, 3M and YTD from the October SEC snapshot to the existing chart. The historical default covers NBIS, WULF and WYFI through October 28. Readers can also open CoreWeave’s backlog disclosure or switch to comparable RPO for six companies. [Metric definitions and dates](BUBBLE_DATA_REVIEW.md#price-return-snapshot)
+
+For a refresh, use the latest published SEC archives, identify matching USD closes at the common window endpoints, and verify splits and security identity. Run the chart tests, check the historical date, both endpoint links and the public peer/RPO view. The public research download excludes these market records.
+
 ## Peer fundamentals chart V1
 
 Reconciled against public Sites version 18 (Sites commit `830fd1e20bebd394212b19e6d5f708fe435bcde4`, application commit `526ce125537edd7c389518eddc3bcf29fd823686`). A clean build from the November 30 main matched the public site except for the generated research age and build-date fields. This chart is an independent homepage increment in the product roadmap.
