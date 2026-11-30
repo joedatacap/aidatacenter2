@@ -14,6 +14,8 @@ Target dates are in Singapore time. A **candidate** is a reviewable PR or previe
 | **v19** | Scoped; build in increments | Dec 4 integrated preview, Dec 7 launch review | From one issuer page, follow a disclosure to its impact on financing, dilution, per-share value and Justin's holder/new-money decision. | Nine dated equity statuses, three end-to-end examples (GPU operator, landlord and emerging operator), replayable prior calls, and one case with value withheld. Verify desktop, mobile and public JSON. [#31](https://github.com/joedatacap/aidatacenter2/issues/31) |
 | **v20** | Proposed scope | Dec 11 candidate, Dec 14 launch review | Across the cohort, see who changed, why, what is stale and which catalyst to watch next. Compare prospective calls on matched dates where price rights allow. | Nine named equities with prior/current evidence, a reviewed change queue and scorecard; one rerun that changes a decision and one that leaves it intact. [#34](https://github.com/joedatacap/aidatacenter2/issues/34) |
 
+**Homepage release, November 30.** The [peer fundamentals scatterplot](NEOCLOUD_WATCH_RELEASE.md#november-30-production-receipt) shipped in Sites deployment 19. The product v19 milestone above tracks the issuer decision workflow.
+
 ## Lane ownership
 
 | Lane | Owns | Current assignment | Returns |

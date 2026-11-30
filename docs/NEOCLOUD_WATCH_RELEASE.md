@@ -10,6 +10,17 @@ Reconciled against public Sites version 18 (Sites commit `830fd1e20bebd394212b19
 - Check all enabled axis pairs, filters and exclusion reasons. The default is consolidated quarterly revenue against quarterly revenue growth YoY. Eight issuers have a usable prior-year comparison. The cash-versus-revenue view covers all nine. RPO covers six. The size scale uses the entire accepted focus cohort.
 - Candidate and live runs of **Watch native browser proof** capture `desktop-bubble-chart.png` and `mobile-bubble-chart.png` with the existing widget and research checks. Compare source records and asset hashes to the merged revision. Record the public deployment receipt below.
 
+### November 30 production receipt
+
+Published November 30, 2026 at 11:35 Singapore time. The [homepage](https://neocloud-watch.gpuchips.chatgpt.site/) opens with eight issuers in the chart. The shared [revenue versus cash view](https://neocloud-watch.gpuchips.chatgpt.site/overview/?y=cash) includes all nine.
+
+| Release record | Verified value |
+| --- | --- |
+| Application | [PR #36](https://github.com/joedatacap/aidatacenter2/pull/36), merged as [`80aefb617c7fb980c6b3602b9d02c535d82d5032`](https://github.com/joedatacap/aidatacenter2/commit/80aefb617c7fb980c6b3602b9d02c535d82d5032). |
+| Public deployment | Sites version 19, source `96268bb45382313e8c33c94c54d62d9c8fd18358`, deployment `appgdep_6b0ceefb91d08191814e5dbb3ede5eef`. Saved version `appgprj_6afb8d8562c0819183402d9c41093312~appgver_b87b262fad2c8191a4f636ab0290be0b`. |
+| Regression | All 12 ordered axis pairs covered. 512 Python tests and 274 browser tests passed. [CI](https://github.com/joedatacap/aidatacenter2/actions/runs/46347483139) · [Candidate browser checks](https://github.com/joedatacap/aidatacenter2/actions/runs/46347486550) |
+| Public verification | Desktop and touch-emulated mobile passed with zero page errors and no horizontal overflow. Public research JSON SHA-256 `1547050e7c1f45cd45727e825f3d714ca47bab64350344de4940da54e0f19bf5`. [Live checks and full artifact](https://github.com/joedatacap/aidatacenter2/actions/runs/46348050258) · [Desktop screenshot](releases/peer-bubble-v1/desktop.png) · [Mobile screenshot](releases/peer-bubble-v1/mobile.png) |
+
 ## November 24, 2026 · public version 11
 
 [Public homepage](https://neocloud-watch.gpuchips.chatgpt.site/) · [Company-by-company review and refresh procedure](#incremental-disclosure-refresh--november-24-2026)
