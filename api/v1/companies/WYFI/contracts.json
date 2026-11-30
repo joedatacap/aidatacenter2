@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WYFI",
+    "as_of": "2026-11-26",
+    "register": [
+      {
+        "customer": "Nscale",
+        "description": "NC-1 40 MW initial colocation service order",
+        "stage": "40 MW operational at filing; initial 20 MW billing since Aug 15.",
+        "original_timing": "20 MW then second 20 MW",
+        "current_timing": "Full 40 MW operational by Nov 10 filing; funding still has acceptance conditions.",
+        "recognition": "10-year TCV includes escalators and installation. Electricity and some expenses pass through. Actual invoices differ from average.",
+        "sources": [
+          "q",
+          "facility"
+        ],
+        "capacity_mw": 40,
+        "value_usd_m": 865,
+        "duration_years": 10
+      },
+      {
+        "customer": "Cerebras",
+        "description": "MTL-3 colocation services",
+        "stage": "Billing since November 1, 2025",
+        "original_timing": "November 2025",
+        "current_timing": "Operational per quarterly filing.",
+        "recognition": "CAD 1.4m monthly for five years, approximately US$0.979m at filing conversion. USD outcomes change with exchange rates.",
+        "sources": [
+          "q"
+        ],
+        "duration_years": 5
+      },
+      {
+        "customer": "Undisclosed technology customer",
+        "description": "Sydney 1,200 B300 GPU service order",
+        "stage": "Contracted; equipment delivery and acceptance outstanding",
+        "original_timing": "Q1 CY2027",
+        "current_timing": "Q1 CY2027 per November filing.",
+        "recognition": "59 months from commencement. Twelve months prepaid; refundable if the long-stop date is missed.",
+        "sources": [
+          "q"
+        ],
+        "duration_months": 59
+      },
+      {
+        "customer": "Undisclosed global technology customer",
+        "description": "October 2026 five-year GPU service agreement",
+        "stage": "Contracted; deployment outstanding",
+        "original_timing": "Q2 CY2027",
+        "current_timing": "Q2 CY2027 subject to equipment and acceptance.",
+        "recognition": "Nine-month prepayment in escrow for deployment costs. No recognized quarterly schedule until acceptance.",
+        "sources": [
+          "q"
+        ],
+        "duration_years": 5
+      }
+    ],
+    "previously_reviewed": [
+      {
+        "id": "wyfi-nscale",
+        "label": "NC-1 customer",
+        "display": "Nscale long-term colocation",
+        "status": "reported",
+        "as_of": "2026-11-10",
+        "scope": "NC-1",
+        "note": "Customer hardware and issuer cloud GPUs are separate. No company-wide guarantee inferred.",
+        "source_ids": [
+          "watch-wyfi-q1-2026",
+          "watch-wyfi-q3-2026"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "wyfi-nc1-full-billing",
+        "label": "NC-1 full 40 MW IT billing",
+        "project": "NC-1",
+        "status": "missed",
+        "original_target": {
+          "as_of": "2026-08-12",
+          "expected_by": "2026-08-31",
+          "description": "Full contracted run-rate billing by end-August",
+          "source_ids": [
+            "watch-wyfi-q2-2026"
+          ]
+        },
+        "revisions": [],
+        "outcome": {
+          "as_of": "2026-11-10",
+          "status": "reported_operating",
+          "description": "All 40 MW operating and full billing begun; source acknowledges August delay. Exact final acceptance date not established.",
+          "source_ids": [
+            "watch-wyfi-q3-release"
+          ]
+        },
+        "source_ids": [
+          "watch-wyfi-q2-2026",
+          "watch-wyfi-q3-release"
+        ],
+        "note": "A documented delay followed by delivery; not an assertion that all capacity was operating at September 30."
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "WhiteFiber fiscal Q3 Form 10-Q, capital, contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "facility": {
+        "title": "NC-1 term loan Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-11-09",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wyfi-q3-2026-20261117": {
+        "id": "call-wyfi-q3-2026-20261117",
+        "title": "WhiteFiber — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/wyfi/transcripts/731436-q3-2026/",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wyfi",
+        "quarter_id": "wyfi-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-wyfi-q1-2026": {
+        "id": "watch-wyfi-q1-2026",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-first-quarter-2026-results-302771681.html",
+        "title": "WhiteFiber first quarter 2026 issuer release",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q2-2026": {
+        "id": "watch-wyfi-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+        "title": "WhiteFiber June 2026 Form 10-Q",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-2026": {
+        "id": "watch-wyfi-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "title": "WhiteFiber September 2026 Form 10-Q",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-release": {
+        "id": "watch-wyfi-q3-release",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+        "title": "WhiteFiber third quarter 2026 issuer release",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q4-2025": {
+        "id": "watch-wyfi-q4-2025",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-fourth-quarter-and-full-year-2025-results-302725537.html",
+        "title": "WhiteFiber fourth quarter 2025 issuer release",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

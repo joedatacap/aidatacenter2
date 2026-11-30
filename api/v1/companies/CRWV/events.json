@@ -1,0 +1,2292 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "CRWV",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "crwv-q3-change",
+        "label": "Revenue and financing demand",
+        "display": "Q3 revenue $3.661B; FY2026 capex range $37B–$39B",
+        "scope": "Consolidated; capex outlook differs from recognized revenue",
+        "as_of": "2026-11-10",
+        "source_ids": [
+          "watch-crwv-2026q3"
+        ],
+        "status": "reported",
+        "note": "Quarterly operating cash flow $1.975B and cash capex $9.441B are distinct; this is not a financing-gap forecast."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "partial",
+      "ticker": "CRWV",
+      "status": "updated",
+      "checked_at": "2026-11-24T05:39:21.965245+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+          "result": "SEC submissions read 2026-11-24T05:39:21 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-2026-UBS-Global-Technology-and-AI-Conference/default.aspx",
+          "result": "November 23 announcement confirms a conference appearance. No quarterly results or financing terms in this release."
+        },
+        {
+          "url": "https://investors.coreweave.com/events-and-presentations/",
+          "result": "The dynamic event list did not render in the review client."
+        }
+      ],
+      "events": [
+        {
+          "title": "CoreWeave schedules a CFO conference appearance",
+          "publication_date": "2026-11-23",
+          "observation_date": "2026-11-23",
+          "source_url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-2026-UBS-Global-Technology-and-AI-Conference/default.aspx",
+          "detail": "CFO Nitin Agrawal is scheduled to speak on December 1 at 11:35 a.m. US Eastern at the UBS Global Technology and AI Conference. This is an investor presentation. The next earnings date remains unconfirmed.",
+          "category": "investor_conference",
+          "supporting_passages": [
+            "The discussion will begin at 11:35 a.m. Eastern Time on December 1st."
+          ]
+        }
+      ],
+      "gaps": [
+        "The dynamic issuer index did not expose a complete list. No next earnings date was verified."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "CRWV",
+          "status": "no_material_update",
+          "checked_at": "2026-11-23T05:19:39.774872+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. Post-cutoff forms: 2026-11-20 144 (×7). Form 144 notices describe proposed holder sales. They do not establish completed sales or a new company issuance."
+            },
+            {
+              "url": "https://investors.coreweave.com/news/",
+              "result": "Reviewed issuer announcements, including the November 19 industry survey. No new financial results or material financing or delivery milestone identified."
+            },
+            {
+              "url": "https://investors.coreweave.com/events-and-presentations/",
+              "result": "Checked the issuer event calendar for an announced earnings date."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "A Buy case needs confirmed collection of the approximately $9 billion deposits expected by roughly February 2027, sufficient closed project financing to replace the hypothetical debt draws, and a credible replacement-capex burden. Failure to obtain that funding or cash conversion invalidates the base rather than creating an automatic equity rescue."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011418/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011418",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011418/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "aa92ed5eba5ea9971b36b60b5927eb0a20d2c16bce410221c35e6dfaff0c196b"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011418/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "911e0e762529c2335e0eae55d97a24d09c04ff0ebe2a7edf0d5d5ac5c02e5bcc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011417/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011417",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011417/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "455ac52a980c1804906ff88835075ef24bb0b6e9e062e5630cf5ee2cf680478f"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011417/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bf4282f2d3a401e8a3bb13feca2fe7b38e07a6cb436533741b7b082c1e8a9532"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011410/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011410",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011410/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3bee46d10c9972575cbb894784d26b02365383c8548116f2324b071bc229fa21"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011410/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "79fa95e11b1e07f49cbe1d2c36d354a4d8df1b100f159b3cb4d2abe2f1a8b582"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011403/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011403",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011403/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0cc9f5d3f5694ac7772ffbe1c8cd87cea21ec98fd1a3abb1a951f150a164db4b"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011403/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bfca773e488d58944a523bf4848b4f5176bdb3c35e86e5731bb11f9bc8a126b4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011402/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011402",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011402/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fadcb9c40a75aaea05943b69179ec58c3e1796a579301e2a3d14810f1d785ede"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011402/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "50a7c893d7b13e01d9fdf5073a679041e8e76e82ee43cf4aea3f2dbcee3cda4c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011401/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011401",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011401/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "804e3a4a24877eb6f35ac2fa4240e1eeeb4c1fb83489754646700618c886b183"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011401/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5414c09ee540bec61e486918c88f6447741206159b52602056631495edbe8a3b"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-20",
+              "title": "144 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011397/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011397",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011397/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9f936537659be93e610ae2c69a7b61a796fe78fcecd41d5e8006a4d6db366a96"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-20",
+                  "title": "144 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011397/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0bdf6be6686ec190039cdfd9717a44d6ee2b53fbdcd0ee32738d66607d1b94c5"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000482/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000482",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000482/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e2e54c7a21b80fc6f12df6820994656d2ef6f028547f4b9f5f72b13c46c7d4a7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000482/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2a76ff354dfc9919877bd1960d769aa9d072dbf6829425a199219c75f410729f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000480/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000480",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000480/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "69b0d006767918085e9e6a0e49a241fa22f495a43a7cf7f2dadb6a2383d5e189"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000480/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e44ca1e813b5a6c37a7892f8552310e2382166a534fd9295ab387e1489b33f1e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000478/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000478",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000478/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a0033d2eab648d4dd29c1fea281c04541ebbdede33bf5521ffaa73c58185c902"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000478/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d96781e365b8823160c0465701f3d7ed66c8231fcd40308bc9522159c59faf73"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000476/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000476",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000476/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c584c55b55ef50252826a685fe98877dd108e6ee691cf0becb178d867ec4d84c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000476/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4c04502cc075be986221f0ebe1300866dfe97fbdcdfb73bdf55d8ddd6d16eb20"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000474/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000474",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000474/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3a853a5cb18a3d4e4ada5bbfee5bfa691a7acfc779fb82a86ef2ee9317ce7285"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000474/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4adc727f6ea0c22b70e4744c81eedaab8f83dccd007d354c7dfc950d5227e740"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000472/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000472",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000472/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9d2d2a903b6bc192251f98b47fc31f45b6e799b3e03b81acf285f7d945323228"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000472/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8a137057b0ac513b37e7a85554b3e47b6e0fa219c00a973c05bb7a22f0097b1d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000470/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000470",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000470/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e07037ef5f621ce5344c907a8d18ead7ea26eb0c208f727a5bf8c4a49fa8a4fe"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000470/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5175aabc0a5a5d694ea53d81a3b676c0f8274493f9a11d8077426df5a6feaf90"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-24",
+              "title": "4 filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000468/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000468",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000468/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3308c39a5252a19f06bfba544748e0bb97a5ab26a3fa989aad55de15b2d141c0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-24",
+                  "title": "4 filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000468/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f5aa0d177b55a4ebf5a235af602c456ec4014d7b5916e7474568d0563818e726"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-13",
+              "title": "4 filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000466/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000466",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000466/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5ccea406386091b7fc6816f2134fb4aead484e9660a7cb001fcc355fda3ea2e2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000466/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9099930028a0c150ddbd6156b69ac6f3601a73e2d6528d5e06480453ba04d42c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "CRWV"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "10-Q",
+              "published": "2026-11-12",
+              "title": "10-Q filed 2026-11-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000176962826000465",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How much of the expected $9B arrived, and how much can fund builds?",
+              "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+            },
+            {
+              "input": "What will the next round of borrowing cost per share?",
+              "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+            },
+            "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+            "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+          ],
+          "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "10-Q",
+                  "published": "2026-11-12",
+                  "title": "10-Q filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "ef27ca95f8fcc8a2ed719d042808236b071659823e17b6bcf74b4350c568cb50"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                }
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "b3cd8df2be9c8cd97f70e1b87242f91dbcaa80f8eede0f5721b9d19798a29e37"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "10-Q",
+                  "published": "2026-11-12",
+                  "title": "10-Q filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+                "e8306d8f1d40f61cf032e19f98f020df082cd2b977d396c35499f2b37a994788"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How much of the expected $9B arrived, and how much can fund builds?",
+                  "source": "Check the UBS webcast and reconcile disclosed receipts to the next cash-flow statement."
+                },
+                {
+                  "input": "What will the next round of borrowing cost per share?",
+                  "source": "Use the executed credit agreement and next filing to update interest, maturities and fully diluted shares."
+                },
+                "Site/cohort replacement and utilization data: obtain issuer deployment/renewal economics and capex split in earnings disclosures.",
+                "Current fully diluted capitalization and cash restrictions: reconcile next10-Q/8-K, ATM usage, conversion settlements and project covenants."
+              ],
+              "report_hash": "faeeb2107de0e5ca58dffbe7fb0c59431af41e9ded4bced8449a8599f437477d",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "4108ac306b29dbf36e2d792d8c093c7769709563881aae77cdcb64714798bea2"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "CRWV"
+        }
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "CoreWeave Q3 2026 results and non-GAAP reconciliation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "published": "2026-11-10",
+        "period": "Quarter and nine months ended September 30, 2026; FY2026 outlook",
+        "last_verified_at": "2026-11-26"
+      },
+      "10q": {
+        "title": "CoreWeave Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "period": "September 30 balance sheet; October 30 cover shares",
+        "last_verified_at": "2026-11-26"
+      },
+      "q425": {
+        "title": "CoreWeave 2025 fourth-quarter results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+        "published": "2026-02-26",
+        "period": "Quarter ended December 31, 2025",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "CRWV daily historical prices",
+        "url": "https://stockanalysis.com/stocks/crwv/history/",
+        "published": "2026-11-25",
+        "period": "November 25 completed session, 16:00 EST; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "pricing": {
+        "title": "New compute contracts at higher prices",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx",
+        "published": "2026-09-17",
+        "period": "Selected three-to-six-month Q3 contracts, not whole fleet",
+        "last_verified_at": "2026-11-26"
+      },
+      "loan55": {
+        "title": "DDTL 5.5 financing closed",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/",
+        "published": "2026-08-10",
+        "period": "Facility launch; September 30 draws in 10-Q",
+        "last_verified_at": "2026-11-26"
+      },
+      "conference": {
+        "title": "CFO UBS conference participation",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-2026-UBS-Global-Technology-and-AI-Conference/default.aspx",
+        "published": "2026-11-23",
+        "period": "December 1, 2026, 11:35 Eastern",
+        "last_verified_at": "2026-11-26"
+      },
+      "index": {
+        "title": "SEC submissions index",
+        "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+        "published": null,
+        "period": "Observed November 26; mutable index, not a dated filing",
+        "last_verified_at": "2026-11-26"
+      },
+      "underwriting-balance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: cash and claims",
+        "published": "2026-11-12",
+        "section": "p6 balance sheet; p12 cash reconciliation",
+        "excerpt": "Cash and cash equivalents | $ | 4,122 … Restricted cash and cash equivalents, current | 1,405 … Restricted cash and cash equivalents, non-current | 877",
+        "excerpt_note": "Selected table cells; whitespace normalized, omissions marked by ellipses.",
+        "period": "2026-09-30",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-cashflow": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: historical operating and investing cash",
+        "published": "2026-11-12",
+        "section": "p12 nine-month cash-flow statement and supplemental cash interest",
+        "excerpt": "Net cash provided by operating activities; Purchases of property and equipment and software; Deferred revenue",
+        "period": "2026-01-01/2026-09-30",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-customers": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: revenue, deferred revenue and concentration",
+        "published": "2026-11-12",
+        "section": "Note 2, pp16–18, Revenue, Deferred Revenue, Remaining Performance Obligations and Concentration",
+        "excerpt": "Revenue from contracts with customers; Remaining performance obligations; Deferred Revenue; Concentration",
+        "period": "Q3 and nine months ended2026-09-30; RPO recognition begins2026-10-01",
+        "unit": "USD millions; concentration percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-debt": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: principal, carrying values and amortization",
+        "published": "2026-11-12",
+        "section": "Note 10, pp30–34; p31 future-principal table; pp53–54 liquidity",
+        "excerpt": "Remaining portion of 2026 | $ | 2,433 … 2027 | 10,974 … Total | $ | 47,505",
+        "excerpt_note": "Future principal table cells; whitespace normalized, omissions marked by ellipses. Carrying-value reconciliation is a separate table in the cited section.",
+        "period": "2026-09-30; future principal maturities2026 onward",
+        "unit": "USD millions; annual interest rates",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-facilities": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: project recourse, draw conditions and cash sweep",
+        "published": "2026-11-12",
+        "section": "Note 10, pp31–34, Non-Recourse Debt, DDTL 4.0, 5.0 and 5.5; p52 liquidity footnote",
+        "excerpt": "These limited guarantees do not represent general guarantees of repayment of principal, interest or other ordinary debt service payments.",
+        "period": "2026-09-30 outstanding and available;2026-2027 draw/service terms",
+        "unit": "USD millions; annual interest rates; basis points where specified",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-converts": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: convertible notes",
+        "published": "2026-11-12",
+        "section": "Note 10, pp32–34, 2032 and 2033 Convertible Senior Notes; p30 principal table",
+        "excerpt": "2032 Convertible Senior Notes; 2033 Convertible Senior Notes",
+        "period": "Outstanding2026-09-30; April/September2026 issuances",
+        "unit": "USD millions in model; conversion shares perUSD1000 principal; per-shareUSD strikes; annual coupon decimals",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-convert2031": {
+        "url": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Prices-Upsized-2-25-Billion-Convertible-Senior-Notes-Offering/default.aspx",
+        "title": "CoreWeave 2031 convertible pricing",
+        "published": "2025-12-09",
+        "section": "Pricing release, conversion and settlement paragraphs",
+        "excerpt": "The initial conversion rate will be 9.2764 shares of CoreWeave’s Class A common stock per $1,000 principal amount of Notes",
+        "period": "2031 notes priced2025-12-09; subsequent outstanding balance2026-09-30 fromdebt source",
+        "unit": "USD; initial conversion shares perUSD1000 principal; model cash/shares millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-shares": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: basic shares and equity overhang",
+        "published": "2026-11-12",
+        "section": "Cover, October30 shares; Note11, Equity Distribution Agreement:35million shares remaining at September30, maximum2% fee; Note13 EPS exclusions",
+        "excerpt": "465,847,732 shares of Class A common stock, 90,277,992 shares of Class B common stock",
+        "period": "Basic shares2026-10-30; ATM checkpoint2026-09-30",
+        "unit": "Actual shares in cover excerpt; model shares millions; ATM fee percent",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-leases": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: lease commitments and customer-supplier offset",
+        "published": "2026-11-12",
+        "section": "Note 8 pp26–29, maturities and uncommenced leases; p6 balance sheet; pp53–54 commitments",
+        "excerpt": "Finance lease liabilities, current; Finance lease liabilities, non-current; Operating lease liabilities, current",
+        "period": "2026-09-30 balance; remaining2026 andFY2027 cash maturities; future commitments",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-guidance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release",
+        "published": "2026-11-10",
+        "section": "Financial highlights, FY2026 outlook and non-GAAP reconciliation",
+        "excerpt": "Revenue; Adjusted EBITDA; Capital expenditures; Adjusted operating income; Interest expense",
+        "period": "Q3 and nine months2026; FY2026 outlook; December2026 exitARR",
+        "unit": "USD millions; annualized run-rate for exitARR; powerGW where stated",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-call": {
+        "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+        "title": "CoreWeave Q3 2026 issuer-hosted earnings call transcript",
+        "published": "2026-11-11",
+        "section": "PDF pp2–3, CEO financing, prepayments and GPU renewal discussion; call held November10",
+        "excerpt": "In the next three months alone, we will collect approximately $9 billion in prepayments and deposits from signed customer contracts.",
+        "period": "Call held2026-11-10; prospective receipts nextthree months;2027-2028 renewals",
+        "unit": "USD billions in quoted passage; modelUSD millions; GPU units andGW only where specifically disclosed",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-quote": {
+        "url": "https://stockanalysis.com/stocks/crwv/history/",
+        "title": "Stock Analysis: CRWV historical quote observation",
+        "published": "2026-11-25",
+        "section": "Single November25 regular-session closing observation; displayed close time4:00PM EST",
+        "rights_note": "Single attributed dated observation under the existing repository source audit; no price-series archive, feed, or broad redistribution license implied.",
+        "period": "2026-11-25 regular-session close",
+        "unit": "USD perClassA common share",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2031": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000105/exhibit41-indenture.htm",
+        "title": "CoreWeave 2031 convertible indenture",
+        "published": "2025-12-11",
+        "section": "Section13.01(b)(iv), conversion privilege; Section15.01 redemption",
+        "excerpt": "greater than or equal to 130% of the Conversion Price on each applicable Trading Day.",
+        "period": "2031 notes issued2025-12-11; contingent conversion through2031",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2032": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000164/ex43.htm",
+        "title": "CoreWeave 2032 convertible indenture",
+        "published": "2026-04-14",
+        "section": "Section13.01(b)(iii), conversion privilege; Section15.01 redemption",
+        "excerpt": "at least 20 Trading Days (whether or not consecutive) during the period of 30 consecutive Trading Days",
+        "period": "2032 notes issued2026-04-14; contingent conversion through2032",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2033": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/ex41-indenture.htm",
+        "title": "CoreWeave 2033 convertible indenture",
+        "published": "2026-09-22",
+        "section": "Section13.01(b)(iii), prior-quarter price test;13.02 settlement;15.01 redemption",
+        "excerpt": "during any fiscal quarter commencing after the fiscal quarter ending on December 31, 2026 (and only during such fiscal quarter)",
+        "period": "2033 notes issued2026-09-22; contingent conversion through2033",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-dcsp": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: DCSP net settlement and VIE exposure",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions",
+        "section": "Note 10, pp37–38, DCSP Financing Arrangements; ASC210 offset paragraph",
+        "excerpt": "the gross amount of the DCSP Note Receivable was $300 million, which is presented net of the financing obligation and finance lease of $229 million.",
+        "last_verified_at": "2026-11-27"
+      }
+    },
+    "watch_sources": {
+      "call-crwv-q3-2026-20261117": {
+        "id": "call-crwv-q3-2026-20261117",
+        "title": "CoreWeave — Q3 2026 earnings call transcript",
+        "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+        "published_at": "2026-11-11",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "crwv",
+        "quarter_id": "crwv-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "CoreWeave investor relations — proofread transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "crwv-q3-2026": {
+        "id": "crwv-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release, SEC 8-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "crwv-selected-note": {
+        "id": "crwv-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000291/crwv-20260618.htm",
+        "title": "CoreWeave June 18 2026 Form 8-K, 9.625% senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-18",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "deep-cloud-crwv-q2-note": {
+        "id": "deep-cloud-crwv-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/R16.htm",
+        "title": "Primary financing disclosure: crwv-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions for monetary amounts; rates are percentages"
+      },
+      "deep-cloud-crwv-q3-release": {
+        "id": "deep-cloud-crwv-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release, SEC 8-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "deep-cloud-crwv-selected-issue": {
+        "id": "deep-cloud-crwv-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000291/crwv-20260618.htm",
+        "title": "CoreWeave June 18 2026 Form 8-K, 9.625% senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-18",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "liquidity-crwv-snapshot": {
+        "id": "liquidity-crwv-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CRWV liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected balance-sheet rows: September 30, 2026 first; December 31, 2025 second. Separate passages are marked with an ellipsis."
+      },
+      "rate-crwv-ddtl55": {
+        "id": "rate-crwv-ddtl55",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+        "title": "Financing rate reference: CRWV-DDTL55",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-10",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Term SOFR (subject to a 0.00% floor) plus an applicable margin of 5.50% per annum"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-crwv-q": {
+        "id": "v2-crwv-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 10-Q — notes 3 and 10",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-crwv-release": {
+        "id": "v2-crwv-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 results",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-crwv-2025q4": {
+        "id": "watch-crwv-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+        "title": "Watch Crwv 2025Q4",
+        "published_at": "2026-02-26",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q1": {
+        "id": "watch-crwv-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000220/coreweave1q26earningspress.htm",
+        "title": "Watch Crwv 2026Q1",
+        "published_at": "2026-05-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q2": {
+        "id": "watch-crwv-2026q2",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx",
+        "title": "Watch Crwv 2026Q2",
+        "published_at": "2026-08-11",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q3": {
+        "id": "watch-crwv-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "Watch Crwv 2026Q3",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-q2-outlook": {
+        "id": "watch-crwv-q2-outlook",
+        "url": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q2/CoreWeave-Q2-26-Earnings-Outlook-Presentation.pdf",
+        "title": "CoreWeave Q2 2026 Outlook Presentation — August 11, 2026",
+        "published_at": "2026-08-11",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD; issuer guidance",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-crwv-apr-issue": {
+        "id": "deep-cloud-crwv-apr-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000164/crwv-20260409.htm",
+        "title": "Primary financing disclosure: crwv-apr-issue",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-04-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      }
+    }
+  }
+}

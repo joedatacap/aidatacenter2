@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Instrument credit pilot | Neocloud Watch</title><style>
+:root{color-scheme:light;--ink:#112e33;--muted:#52666a;--line:#cad4d0;--green:#006858;--bg:#f5f6f1}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Inter',system-ui,sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}.top,main,footer{max-width:1140px;margin:auto;padding:18px clamp(16px,4vw,54px)}.top{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);align-items:center}.top b,.byline,th,.eyebrow{font-weight:700;letter-spacing:.065em}.eyebrow,.byline,th{font-size:.88rem}.mast{margin:26px 0 24px}.mast h1{font:500 clamp(2.15rem,5vw,4rem)/1.08 Georgia,serif;letter-spacing:-.045em;max-width:850px;margin:12px 0}.mast p,.lead{max-width:80ch}.mast p,.meta,.muted{color:var(--muted)}h2{font:500 2.15rem/1.15 Georgia,serif;margin:16px 0}h3{margin-bottom:6px}.strip,.tiles,.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.strip>*,.tiles>*,.facts>*{background:white;padding:16px}.strip b,.facts strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}.strip small,.facts small{color:var(--muted);font-size:.9rem}.tiles a{text-decoration:none;font-weight:700}.tiles p{margin:4px 0}.call{padding:16px 20px;background:#deefea;border-left:4px solid #087562}.call b{display:block}.scroll{overflow-x:auto}.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabbar a,.pill{background:white;border:1px solid var(--line);border-radius:3px;padding:7px 11px;font-size:.95rem;text-decoration:none}.tabbar a[aria-current=page]{background:var(--ink);color:white}.section{margin:32px 0}table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);text-align:left}th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e6ece8;white-space:nowrap;letter-spacing:.015em}td.number{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.kicker{color:var(--green);font-weight:650}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--green);font-weight:650}.source{font-size:.9rem}.pane{scroll-margin-top:12px;border-top:2px solid var(--ink);padding-top:24px}.printonly{display:none}dl{margin:0}dt{font-weight:650;color:var(--ink)}dd{margin:0 0 10px 0}li{margin:4px 0}ul{padding-left:22px}.data dd{overflow-wrap:anywhere}.data{padding:12px;background:white;border:1px solid var(--line)}.source a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted)}@media(max-width:700px){.strip,.tiles,.facts{grid-template-columns:1fr}.top{font-size:.9rem}td,th{padding:8px}h2{font-size:1.7rem}}@media print{.top,.tabbar{display:none}.scroll{overflow:visible}}
+
+.uw-opening{margin:18px 0 24px}
+.uw-opening h1{font:500 clamp(1.9rem,4vw,3rem)/1.1 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+.uw-stamp{font-size:.85rem;color:var(--muted);margin:8px 0}
+.uw-decision{background:#e1eee7;border:1px solid #b8d0c1;padding:20px;border-radius:5px}
+.uw-decision p{margin:8px 0}
+.uw-price-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-top:0;background:white}
+.uw-price-strip>div{padding:15px;border-right:1px solid var(--line)}
+.uw-price-strip>div:last-child{border-right:0}
+.uw-price-strip small{display:block;font-size:.8rem;color:var(--muted)}
+.uw-price-strip strong{display:block;font:500 1.65rem/1.3 Georgia,serif;font-variant-numeric:tabular-nums}
+.uw-tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.uw-tests>section,.uw-card{min-width:0;padding:17px;background:white;border:1px solid var(--line);border-radius:4px}
+.uw-tests h3{font-size:.85rem;color:var(--green);margin:0 0 9px}
+.uw-tests p{margin:0;font-size:.94rem}
+.uw-nav{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
+.uw-nav a{padding:7px 10px;border:1px solid var(--line);background:white;border-radius:3px;font-size:.85rem;text-decoration:none}
+.uw-section{margin:30px 0;scroll-margin-top:20px}
+.uw-section>h3{font:500 1.7rem/1.2 Georgia,serif}
+.uw-note{font-size:.9rem;color:var(--muted)}
+.uw-unavailable{color:var(--muted)}
+.uw-table{font-size:.9rem}
+.uw-table th{white-space:normal;font-size:.8rem}
+.uw-table td{overflow-wrap:anywhere;min-width:115px}
+.uw-table .uw-key{font-weight:650;min-width:180px}
+.uw-bridge{min-width:650px}
+.uw-evidence{font-size:.85rem;margin:9px 0}
+.uw-evidence a{overflow-wrap:anywhere}
+.uw-source{padding:14px 0}
+.uw-source summary{font-size:.95rem}
+.uw-source blockquote{margin:15px 0;padding:14px 17px;border-left:3px solid #87a48e;background:#edf2e9;white-space:pre-wrap;overflow-wrap:anywhere}
+.uw-source p{overflow-wrap:anywhere}
+.uw-formula{background:#ecf0e8;padding:12px 15px;font-size:.9rem;border-left:3px solid #7d9e82}
+.uw-cases{min-width:1000px}
+.uw-case-note{display:block;color:var(--muted);font-size:.8rem}
+.uw-case-base{background:#edf4eb}
+.uw-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.uw-facts>div{background:white;border:1px solid var(--line);padding:16px;min-width:0}
+.uw-facts small{display:block;color:var(--muted)}
+.uw-facts strong{font:500 1.6rem/1.3 Georgia,serif;display:block;margin:4px 0}
+.uw-sensitivity{min-width:540px}
+.uw-sensitivity td{text-align:right;font-variant-numeric:tabular-nums}
+.uw-sensitivity small{display:block;color:var(--muted)}
+.uw-audit{min-width:1050px}
+.uw-audit td{min-width:130px}
+.uw-audit .uw-claim{min-width:210px}
+.uw-priorities{padding-left:24px}
+.uw-priorities li{padding:10px 0}
+.uw-priorities p{margin:5px 0;color:var(--muted)}
+.uw-comparison{min-width:850px}
+.uw-raw{font-size:.88rem;overflow-wrap:anywhere}
+.uw-raw dl{padding:12px;background:white;border:1px solid var(--line)}
+.uw-raw dt{font-weight:600}
+.uw-raw dd{margin:3px 0 13px;overflow-wrap:anywhere}
+.uw-historical{margin-top:38px;padding-top:20px;border-top:2px solid #82958c}
+.uw-historical>summary{font-size:1.1rem}
+.uw-scenario-block{margin:18px 0}
+.uw-provenance{font-size:.82rem;color:var(--muted)}
+.uw-overview-tests{grid-template-columns:repeat(2,minmax(0,1fr))}
+.uw-mobile-decision{display:none}
+.uw-overview-tests p+p{margin-top:12px}
+.uw-audit details{border:0;padding:0}
+.uw-audit details p{font-size:.88rem}
+.uw-audit summary{font-size:.85rem}
+@media(max-width:700px){.uw-price-strip{grid-template-columns:1fr 1fr}
+.uw-price-strip>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.uw-price-strip>div:nth-child(2){border-right:0}
+.uw-tests{grid-template-columns:1fr;gap:10px}
+.uw-facts{grid-template-columns:1fr}
+.uw-opening h1{font-size:2rem}
+.pane-underwriting{display:flex;flex-direction:column;padding-top:8px}
+.pane-underwriting>*{order:3;min-width:0}
+.pane-underwriting>.eyebrow{order:0;font-size:.68rem;margin:5px 0}
+.pane-underwriting>h2{order:0;font-size:1.5rem;margin:5px 0}
+.pane-underwriting>.uw-opening{order:1;margin:4px 0 12px}
+.pane-underwriting>.tabbar{order:2;margin:12px 0}
+.uw-desktop-decision{display:none}
+.uw-mobile-decision{display:block;background:white;border:1px solid var(--line);border-radius:4px;padding:13px}
+.uw-mobile-rating{display:block;font-size:1.06rem;line-height:1.3;color:var(--green);margin-bottom:8px}
+.uw-mobile-metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;padding-bottom:9px}
+.uw-mobile-metrics small{display:block;color:var(--muted);font-size:.73rem}
+.uw-mobile-metrics strong{display:block;font-size:1.16rem;font-variant-numeric:tabular-nums}
+.uw-mobile-metrics strong span{font-size:.82rem}
+.uw-mobile-answers>section{padding:5px 0;border-top:1px solid var(--line)}
+.uw-mobile-answers h3{font-size:.81rem;margin:0 0 3px;color:var(--green)}
+.uw-mobile-answers p{font-size:.875rem;line-height:1.4;margin:0}
+.uw-mobile-decision>details{padding:9px 0 0;font-size:.9rem}
+.uw-mobile-decision>details>summary{font-size:.81rem}
+.uw-stamp{font-size:.74rem;margin:5px 0 8px}
+.uw-decision{padding:16px}
+.uw-table td,.uw-table th{padding:9px}
+.uw-price-strip strong{font-size:1.45rem}
+}
+@media(max-width:700px) and (max-height:720px){
+.pane-underwriting>.eyebrow{order:2}
+.pane-underwriting>.uw-opening{display:flex;flex-direction:column}
+.uw-opening>.uw-stamp{order:1}
+.uw-mobile-answers h3,.uw-mobile-answers p{display:inline}
+.uw-mobile-answers h3::after{content:" · "}
+.uw-mobile-answers>section{line-height:1.3}
+.top:has(+main .pane-underwriting){padding-block:9px}
+}
+@media print{.uw-nav{display:none}
+.uw-source blockquote{break-inside:avoid}
+.uw-tests{grid-template-columns:1fr}
+.uw-section{break-inside:auto}
+}
+
+.cp-section{margin:32px 0;scroll-margin-top:16px}
+.cp-section h2,.cp-record h3{font-family:Georgia,serif;font-weight:500}
+.cp-note{font-size:.9rem;color:var(--muted)}
+.cp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cp-card,.cp-record{min-width:0;background:white;border:1px solid var(--line);border-radius:5px;padding:18px}
+.cp-record{margin:18px 0}
+.cp-record h3{font-size:1.55rem;line-height:1.2;margin:8px 0 12px}
+.cp-card p,.cp-record p{overflow-wrap:anywhere}
+.cp-card h3,.cp-card h4{font-size:.9rem;margin:0 0 8px}
+.cp-topline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:start;gap:10px}
+.cp-status{display:inline-block;padding:4px 8px;font-size:.8rem;background:#e7eee4;border:1px solid #bdcbbb;border-radius:3px}
+.cp-proposed{background:#f6eee0;border-color:#e2cfaa}
+.cp-unknown{color:var(--muted)}
+.cp-amounts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0}
+.cp-amounts>div{background:#f3f6ef;padding:11px;min-width:0}
+.cp-amounts small{display:block;font-size:.76rem;color:var(--muted)}
+.cp-amounts strong{display:block;font-size:1.05rem;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.cp-card .cp-amounts{grid-template-columns:1fr 1fr}
+.cp-value{margin:5px 0 10px}
+.cp-evidence{font-size:.8rem;margin:10px 0}
+.cp-evidence p{margin:6px 0}
+.cp-evidence summary{font-size:.8rem}
+.cp-evidence blockquote{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;padding:12px;border-left:3px solid #8ca887;background:#edf2e9}
+.cp-source-label{display:block;color:var(--muted);font-size:.77rem}
+.cp-terms{margin-top:18px}
+.cp-table{font-size:.88rem;min-width:620px}
+.cp-table th{white-space:normal;font-size:.8rem}
+.cp-table td{min-width:130px;overflow-wrap:anywhere}
+.cp-table .cp-term-name{font-weight:600;min-width:140px}
+.cp-cash{min-width:560px}
+.cp-history{list-style:none;padding:0}
+.cp-history>li{border-left:2px solid #c4d3c4;padding:2px 0 16px 17px;margin:0 0 0 4px}
+.cp-history h4{font-size:.95rem;margin:0 0 5px}
+.cp-history p{font-size:.88rem;margin:5px 0}
+.cp-history time{font-size:.8rem;color:var(--muted)}
+.cp-history details{padding-bottom:0}
+.cp-data{font-size:.86rem;overflow-wrap:anywhere}
+.cp-data dl{margin:10px 0;padding:12px;background:#f2f5ee;border:1px solid var(--line)}
+.cp-data dd{overflow-wrap:anywhere;margin:3px 0 10px}
+.cp-links{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.9rem;margin:16px 0}
+.cp-review{font-size:.88rem}
+.cp-review li{overflow-wrap:anywhere}
+.cp-replay{border-top:2px solid var(--ink);padding-top:20px}
+.cp-route-link{font-size:.88rem}
+.cp-section .scroll:focus-visible,.cp-record .scroll:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}
+@media(max-width:700px){
+ .cp-grid{grid-template-columns:1fr}
+ .cp-record,.cp-card{padding:14px}
+ .cp-amounts{grid-template-columns:1fr 1fr}
+ .cp-amounts strong{font-size:1rem}
+ .cp-table td,.cp-table th{padding:9px}
+}
+</style></head><body><header class="top"><b>NEOCLOUD WATCH</b><a href="https://neocloud-watch.gpuchips.chatgpt.site/overview/">Markets and prices</a></header><main><section class="mast" id="credit-pilot"><p class="byline">NEOCLOUD WATCH / CREDIT PILOT</p><h1>Instrument credit comparison</h1><p>Three financing records, with legal scope, sourcing dates and separate proposal, commitment, draw and seller-claim states. Pricing talk, cash coupons, accounting estimates and market yields remain distinct.</p><p class="cp-note">Review date 2026-11-30</p></section><div class="cp-grid"><section class="cp-card" data-credit-index="crwv-dalton"><span class="cp-status cp-proposed" data-credit-status="proposed">Proposed</span><h3><a href="../crwv/index.html">Dalton, Georgia — proposed Meta-linked GPU financing</a></h3><p>CRWV</p><div class="cp-amounts"><div data-credit-stage="proposed_usd_m"><small>Proposed</small><strong>$4,500.000M</strong></div><div data-credit-stage="committed_usd_m"><small>Committed</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="drawn_usd_m"><small>Documented drawn</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="seller_claim_usd_m"><small>Seller claim</small><strong><span class="cp-unknown">Not verified</span></strong></div></div><p class="cp-note">USD millions · stages are not additive.</p></section><section class="cp-card" data-credit-index="lambda-compute-i"><span class="cp-status" data-credit-status="conditional_commitment">Conditional commitment</span><h3><a href="lambda-compute-i/index.html">Lambda Compute I — October 2026 fixed-rate delayed-draw facility</a></h3><p>LAMBDA · private project comparable</p><div class="cp-amounts"><div data-credit-stage="proposed_usd_m"><small>Proposed</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="committed_usd_m"><small>Committed</small><strong>$1,008.000M</strong></div><div data-credit-stage="drawn_usd_m"><small>Documented drawn</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="seller_claim_usd_m"><small>Seller claim</small><strong><span class="cp-unknown">Not verified</span></strong></div></div><p class="cp-note">USD millions · stages are not additive.</p></section><section class="cp-card" data-credit-index="agpu-georgia"><span class="cp-status" data-credit-status="seller_claim">Seller claim</span><h3><a href="../agpu/index.html">Georgia cluster secured seller financing</a></h3><p>AGPU</p><div class="cp-amounts"><div data-credit-stage="proposed_usd_m"><small>Proposed</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="committed_usd_m"><small>Committed</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="drawn_usd_m"><small>Documented drawn</small><strong><span class="cp-unknown">Not verified</span></strong></div><div data-credit-stage="seller_claim_usd_m"><small>Seller claim</small><strong>$42.900M</strong></div></div><p class="cp-note">USD millions · stages are not additive.</p></section></div><nav aria-label="Credit pilot resources" class="cp-links"><a data-credit-json="" href="../../api/v1/credit/instruments.json">All instrument JSON</a> <a href="#credit-replay">Replay demonstration</a><a href="../index.html">Back to equity research</a></nav><section class="cp-section cp-replay" id="credit-replay"><h2>Replay demonstration</h2><p class="cp-note">This separate replay example does not add a draw or cash balance to any of the three instrument records above. Expand the dated inputs and before / after history to inspect cash classifications and deduplication.</p><h3>CoreWeave DDTL 5.5</h3><p>This separate facility demonstrates a documented draw. Totals are cumulative postings from the stated opening. Permitted uses include equipment, a liquidity account and fees. Gross project proceeds do not establish a GAAP restricted-cash balance or funds available to the parent.</p><p class="cp-note">Scope RATE-CRWV-DDTL55 · USD millions</p><div aria-label="Scrollable credit evidence table" class="scroll" role="region" tabindex="0"><table class="cp-table"><thead><tr><th scope="col">Dated replay state</th><th scope="col">Commitment</th><th scope="col">Cumulative gross restricted-use posting</th><th scope="col">Cumulative debt posting</th><th scope="col">Parent unrestricted cash posting</th><th scope="col">Net project cash</th></tr></thead><tbody><tr><td><strong>Agreement disclosed</strong><span class="cp-source-label">2026-08-10</span><p>The borrower signed on August 7. The August 10 filing disclosed the conditional facility.</p><details class="cp-evidence"><summary>Step evidence (1)</summary><div data-credit-source="rate-crwv-ddtl55"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm">August financing 8-K</a><span class="cp-source-label">Published 2026-08-10</span><p><strong>Locator:</strong> Item 1.01, DDTL 5.5 Facility</p></div></details></td><td>$2,600.000M</td><td>$0.000M</td><td>$0.000M</td><td>$0.000M</td><td><span class="cp-unknown">Not verified</span></td></tr><tr><td><strong>Draw disclosed</strong><span class="cp-source-label">2026-08-12</span><p>By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed.</p><details class="cp-evidence"><summary>Step evidence (2)</summary><div data-credit-source="ddtl55-first-draw"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave June-quarter 10-Q</a><span class="cp-source-label">Published 2026-08-12</span><p><strong>Locator:</strong> Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver.</p></div><div data-credit-source="ddtl55-purposes"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm">DDTL 5.5 credit agreement</a><span class="cp-source-label">Published 2026-08-10</span><p><strong>Locator:</strong> Sections 3.11 and 5.08, permitted uses of proceeds</p></div></details></td><td>$2,600.000M</td><td>$1,200.000M</td><td>$1,200.000M</td><td>$0.000M</td><td><span class="cp-unknown">Not verified</span></td></tr><tr><td><strong>Same draw replayed</strong><span class="cp-source-label">2026-08-12</span><p>Reprocessing the same disclosure preserves the first posting. Incremental cash and principal are both zero.</p><details class="cp-evidence"><summary>Step evidence (2)</summary><div data-credit-source="ddtl55-first-draw"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave June-quarter 10-Q</a><span class="cp-source-label">Published 2026-08-12</span><p><strong>Locator:</strong> Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver.</p></div><div data-credit-source="ddtl55-purposes"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm">DDTL 5.5 credit agreement</a><span class="cp-source-label">Published 2026-08-10</span><p><strong>Locator:</strong> Sections 3.11 and 5.08, permitted uses of proceeds</p></div></details></td><td>$2,600.000M</td><td>$1,200.000M</td><td>$1,200.000M</td><td>$0.000M</td><td><span class="cp-unknown">Not verified</span></td></tr><tr><td><strong>Replay against the September statement</strong><span class="cp-source-label">2026-11-12</span><p>The September 30 opening already contains $1,555M of principal. Replaying the earlier draw against this opening posts zero additional principal or cash.</p><details class="cp-evidence"><summary>Step evidence (2)</summary><div data-credit-source="v2-crwv-q"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave September-quarter 10-Q</a><span class="cp-source-label">Published 2026-11-12</span><p><strong>Locator:</strong> Note 10, debt table, DDTL 5.5 Facility, September 30 principal</p></div><div data-credit-source="ddtl55-first-draw"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave June-quarter 10-Q</a><span class="cp-source-label">Published 2026-08-12</span><p><strong>Locator:</strong> Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver.</p></div></details></td><td>$2,600.000M</td><td>$0.000M</td><td>$0.000M</td><td>$0.000M</td><td><span class="cp-unknown">Not verified</span></td></tr></tbody></table></div><p class="cp-note">Rows are separate replay states and are not additive. An unchanged cumulative posting on rerun is not a new draw. A later statement opening already includes its earlier cash/debt events.</p><p class="cp-note">Restricted-use refers to contractual purpose restrictions, not an asserted GAAP restricted-cash balance. Gross loan proceeds do not establish fees, net project cash or cash available to the parent.</p><details><summary>Exact replay inputs and outputs</summary><dl class="cp-data"><dt>schema version</dt><dd>1.0</dd><dt>instrument id</dt><dd>RATE-CRWV-DDTL55</dd><dt>issuer</dt><dd>CRWV</dd><dt>name</dt><dd>CoreWeave DDTL 5.5</dd><dt>borrower</dt><dd>CoreWeave Financing DDTL V-V, LLC</dd><dt>unit</dt><dd>USD millions</dd><dt>description</dt><dd>This separate facility demonstrates a documented draw. Totals are cumulative postings from the stated opening. Permitted uses include equipment, a liquidity account and fees. Gross project proceeds do not establish a GAAP restricted-cash balance or funds available to the parent.</dd><dt>sources</dt><dd><dl class="cp-data"><dt>rate-crwv-ddtl55</dt><dd><dl class="cp-data"><dt>title</dt><dd>August financing 8-K</dd><dt>published</dt><dd>2026-08-10</dd><dt>url</dt><dd>https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm</dd><dt>locator</dt><dd>Item 1.01, DDTL 5.5 Facility</dd></dl></dd><dt>ddtl55-purposes</dt><dd><dl class="cp-data"><dt>title</dt><dd>DDTL 5.5 credit agreement</dd><dt>published</dt><dd>2026-08-10</dd><dt>url</dt><dd>https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm</dd><dt>locator</dt><dd>Sections 3.11 and 5.08, permitted uses of proceeds</dd></dl></dd><dt>ddtl55-first-draw</dt><dd><dl class="cp-data"><dt>title</dt><dd>CoreWeave June-quarter 10-Q</dd><dt>published</dt><dd>2026-08-12</dd><dt>url</dt><dd>https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm</dd><dt>locator</dt><dd>Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver.</dd></dl></dd><dt>v2-crwv-q</dt><dd><dl class="cp-data"><dt>title</dt><dd>CoreWeave September-quarter 10-Q</dd><dt>published</dt><dd>2026-11-12</dd><dt>url</dt><dd>https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm</dd><dt>locator</dt><dd>Note 10, debt table, DDTL 5.5 Facility, September 30 principal</dd></dl></dd></dl></dd><dt>events</dt><dd><ul><li><dl class="cp-data"><dt>id</dt><dd>signed</dd><dt>kind</dt><dd>commitment</dd><dt>date</dt><dd>2026-08-07</dd><dt>available date</dt><dd>2026-08-10</dd><dt>amount usd m</dt><dd>2600</dd><dt>source ids</dt><dd><ul><li>rate-crwv-ddtl55</li></ul></dd><dt>description</dt><dd>The borrower signed on August 7. The August 10 filing disclosed the conditional facility.</dd></dl></li><li><dl class="cp-data"><dt>id</dt><dd>reported-draw</dd><dt>economic id</dt><dd>initial-ddtl55-funding</dd><dt>kind</dt><dd>draw</dd><dt>date</dt><dd>2026-08-12</dd><dt>date precision</dt><dd>disclosed_by</dd><dt>available date</dt><dd>2026-08-12</dd><dt>amount usd m</dt><dd>1200</dd><dt>cash scope</dt><dd>restricted</dd><dt>cash amount basis</dt><dd>gross_before_fees</dd><dt>source ids</dt><dd><ul><li>ddtl55-first-draw</li><li>ddtl55-purposes</li></ul></dd><dt>description</dt><dd>By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed.</dd></dl></li></ul></dd><dt>steps</dt><dd><ul><li><dl class="cp-data"><dt>label</dt><dd>Agreement disclosed</dd><dt>as of</dt><dd>2026-08-10</dd><dt>description</dt><dd>The borrower signed on August 7. The August 10 filing disclosed the conditional facility.</dd><dt>source ids</dt><dd><ul><li>rate-crwv-ddtl55</li></ul></dd><dt>committed usd m</dt><dd>2600</dd><dt>project gross cash inflow usd m</dt><dd>0.0</dd><dt>debt added usd m</dt><dd>0.0</dd><dt>parent unrestricted cash added usd m</dt><dd>0.0</dd><dt>net project cash usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>principal balance usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>applied event ids</dt><dd><ul></ul></dd><dt>already in opening event ids</dt><dd><ul></ul></dd></dl></li><li><dl class="cp-data"><dt>label</dt><dd>Draw disclosed</dd><dt>as of</dt><dd>2026-08-12</dd><dt>description</dt><dd>By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed.</dd><dt>source ids</dt><dd><ul><li>ddtl55-first-draw</li><li>ddtl55-purposes</li></ul></dd><dt>committed usd m</dt><dd>2600</dd><dt>project gross cash inflow usd m</dt><dd>1200.0</dd><dt>debt added usd m</dt><dd>1200.0</dd><dt>parent unrestricted cash added usd m</dt><dd>0.0</dd><dt>net project cash usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>principal balance usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>applied event ids</dt><dd><ul><li>RATE-CRWV-DDTL55/initial-ddtl55-funding</li></ul></dd><dt>already in opening event ids</dt><dd><ul></ul></dd></dl></li><li><dl class="cp-data"><dt>label</dt><dd>Same draw replayed</dd><dt>as of</dt><dd>2026-08-12</dd><dt>description</dt><dd>Reprocessing the same disclosure preserves the first posting. Incremental cash and principal are both zero.</dd><dt>source ids</dt><dd><ul><li>ddtl55-first-draw</li><li>ddtl55-purposes</li></ul></dd><dt>committed usd m</dt><dd>2600</dd><dt>project gross cash inflow usd m</dt><dd>1200.0</dd><dt>debt added usd m</dt><dd>1200.0</dd><dt>parent unrestricted cash added usd m</dt><dd>0.0</dd><dt>net project cash usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>principal balance usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>applied event ids</dt><dd><ul><li>RATE-CRWV-DDTL55/initial-ddtl55-funding</li></ul></dd><dt>already in opening event ids</dt><dd><ul></ul></dd></dl></li><li><dl class="cp-data"><dt>label</dt><dd>Replay against the September statement</dd><dt>as of</dt><dd>2026-11-12</dd><dt>description</dt><dd>The September 30 opening already contains $1,555M of principal. Replaying the earlier draw against this opening posts zero additional principal or cash.</dd><dt>source ids</dt><dd><ul><li>v2-crwv-q</li><li>ddtl55-first-draw</li></ul></dd><dt>committed usd m</dt><dd>2600</dd><dt>project gross cash inflow usd m</dt><dd>0.0</dd><dt>debt added usd m</dt><dd>0.0</dd><dt>parent unrestricted cash added usd m</dt><dd>0.0</dd><dt>net project cash usd m</dt><dd><span class="cp-unknown">Not verified</span></dd><dt>principal balance usd m</dt><dd>1555.0</dd><dt>applied event ids</dt><dd><ul></ul></dd><dt>already in opening event ids</dt><dd><ul><li>RATE-CRWV-DDTL55/initial-ddtl55-funding</li></ul></dd></dl></li></ul></dd></dl></details><p><a data-credit-json="" href="../../api/v1/credit/replay.json">Actual-source replay JSON</a></p></section></main><footer>Justin · AI equity research · USD reporting unless stated</footer></body></html>

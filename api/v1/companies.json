@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": [
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "cik": "1769628",
+      "business_model": "Consolidated GPU cloud: capital-intensive contracted service revenue; debt/project financing and prepayments fund hardware before delivery. Enterprise growth must be translated through replacement costs and common-equity claims.",
+      "resource": "/api/v1/companies/CRWV.json"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "cik": "1513845",
+      "business_model": "Integrated AI cloud: owned and colocated GPU infrastructure, cloud software and managed inference; dedicated hyperscaler contracts plus third-party cloud customers. Consolidated Avride/TripleTen and investment stakes require separate treatment.",
+      "resource": "/api/v1/companies/NBIS.json"
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN",
+      "cik": "1878848",
+      "business_model": "Vertically integrated GPU cloud: owned power/data centers plus financed compute; residual Bitcoin operations transitioning out.",
+      "resource": "/api/v1/companies/IREN.json"
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "cik": "1144879",
+      "business_model": "HPC data-center landlord / hosting",
+      "resource": "/api/v1/companies/APLD.json"
+    },
+    {
+      "ticker": "HUT",
+      "name": "Hut 8",
+      "cik": "1964789",
+      "business_model": "Power infrastructure / compute / Bitcoin",
+      "resource": "/api/v1/companies/HUT.json"
+    },
+    {
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "cik": "1083301",
+      "business_model": "HPC infrastructure / Bitcoin mining",
+      "resource": "/api/v1/companies/WULF.json"
+    },
+    {
+      "ticker": "WYFI",
+      "name": "WhiteFiber",
+      "cik": "2042022",
+      "business_model": "GPU cloud / colocation",
+      "resource": "/api/v1/companies/WYFI.json"
+    },
+    {
+      "ticker": "SHAZ",
+      "name": "SharonAI Holdings",
+      "cik": "2068385",
+      "business_model": "Emerging GPU cloud / infrastructure",
+      "resource": "/api/v1/companies/SHAZ.json"
+    },
+    {
+      "ticker": "AGPU",
+      "name": "Axe Compute",
+      "cik": "1446159",
+      "business_model": "Transition from Access GPU-capacity resale and ATH treasury exposure to owned Build clusters. Public information only; historical Access economics do not establish future Build margins.",
+      "resource": "/api/v1/companies/AGPU.json"
+    }
+  ]
+}

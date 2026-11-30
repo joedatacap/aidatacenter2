@@ -1,0 +1,1336 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WYFI",
+    "as_of": "2026-11-26",
+    "actuals": [
+      {
+        "id": "wyfi-2026-09-30",
+        "fiscal_label": "Q3 2026",
+        "period_end": "2026-09-30",
+        "period_start": "2026-07-01",
+        "release_date": "2026-11-10",
+        "months": 3,
+        "scope": "Consolidated issuer",
+        "metrics": {
+          "revenue": {
+            "id": "wyfi-2026-09-30-revenue",
+            "value": 24017000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-09-30",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-10",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "wyfi-2026-09-30-revenue-prior",
+            "value": 20180000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-09-30",
+            "as_of": "2025-09-30",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-10",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "wyfi-2026-09-30-operating-income",
+            "value": -12403000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "US GAAP operating income (loss)",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-09-30",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-10",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "wyfi-2026-09-30-adjusted-ebitda",
+            "value": -24000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-09-30",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "non_gaap",
+            "months": 3,
+            "accounting_basis": "issuer_adjusted",
+            "published_at": "2026-11-10",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "wyfi-2026-09-30-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "operating cash flow",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-09-30",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-10",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "wyfi-2026-09-30-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "cash capex",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-09-30",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-10",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "wyfi-2026-09-30-operating-margin",
+            "value": -51.642586501228294,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated issuer",
+            "input_ids": [
+              "wyfi-2026-09-30-operating-income",
+              "wyfi-2026-09-30-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ]
+          },
+          "revenue_yoy": {
+            "value": 19.01,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ],
+            "input_ids": [
+              "wyfi-2026-09-30-revenue-prior",
+              "wyfi-2026-09-30-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": -16.72,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q2-2026",
+              "watch-wyfi-q3-2026"
+            ],
+            "input_ids": [
+              "wyfi-2026-06-30-revenue",
+              "wyfi-2026-09-30-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "wyfi-2026-09-30-revenue_qoq"
+          }
+        },
+        "source_ids": [
+          "watch-wyfi-q3-2026"
+        ],
+        "note": "Q3 reported revenue includes termination fees; GAAP operating loss is separate from adjusted EBITDA. Some colocation arrangements were reassessed under ASC 842; do not assume identical revenue mix.",
+        "consensus_status": "not_researched",
+        "consensus_note": "Original pre-release same-basis consensus observation not verified",
+        "guidance_status": "not_researched",
+        "market_reaction": {
+          "status": "not_researched",
+          "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+        },
+        "comparability_note": "Q3 includes customer termination fees and ASC 842 lease income; total revenue growth does not isolate recurring cloud demand.",
+        "analyst_read": {
+          "basis": "call_transcript",
+          "reviewed_at": "2026-11-17",
+          "call_date": "2026-11-10",
+          "bullets": [
+            {
+              "label": "What changed",
+              "text": "The call pins full NC-1 billing to November, after the September quarter. That improves the delivery picture without making the full run rate part of Q3 recognized revenue.",
+              "source_ids": [
+                "call-wyfi-q3-2026-20261117"
+              ]
+            },
+            {
+              "label": "Watch next",
+              "text": "The secured facility is signed, but management still identifies funding conditions and an expected later draw. Track funded cash and debt separately from the announced commitment.",
+              "source_ids": [
+                "call-wyfi-q3-2026-20261117"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        }
+      },
+      {
+        "id": "wyfi-2026-06-30",
+        "fiscal_label": "Q2 2026",
+        "period_end": "2026-06-30",
+        "period_start": "2026-04-01",
+        "release_date": "2026-08-12",
+        "months": 3,
+        "scope": "Consolidated issuer",
+        "metrics": {
+          "revenue": {
+            "id": "wyfi-2026-06-30-revenue",
+            "value": 28839000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-06-30",
+            "as_of": "2026-06-30",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-12",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "wyfi-2026-06-30-revenue-prior",
+            "value": 18662000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-06-30",
+            "as_of": "2025-06-30",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-12",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "wyfi-2026-06-30-operating-income",
+            "value": -9255000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "US GAAP operating income (loss)",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-06-30",
+            "as_of": "2026-06-30",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-12",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "wyfi-2026-06-30-adjusted-ebitda",
+            "value": 5535000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-06-30",
+            "as_of": "2026-06-30",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "non_gaap",
+            "months": 3,
+            "accounting_basis": "issuer_adjusted",
+            "published_at": "2026-08-12",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "wyfi-2026-06-30-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "operating cash flow",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-06-30",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-12",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "wyfi-2026-06-30-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "cash capex",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-06-30",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-12",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "wyfi-2026-06-30-operating-margin",
+            "value": -32.09195880578383,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated issuer",
+            "input_ids": [
+              "wyfi-2026-06-30-operating-income",
+              "wyfi-2026-06-30-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ]
+          },
+          "revenue_yoy": {
+            "value": 54.53,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q2-2026"
+            ],
+            "input_ids": [
+              "wyfi-2026-06-30-revenue-prior",
+              "wyfi-2026-06-30-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": 31.54,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q1-2026",
+              "watch-wyfi-q2-2026"
+            ],
+            "input_ids": [
+              "wyfi-2026-03-31-revenue",
+              "wyfi-2026-06-30-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "wyfi-2026-06-30-revenue_qoq"
+          }
+        },
+        "source_ids": [
+          "watch-wyfi-q2-2026"
+        ],
+        "note": "Quarter amounts retain reported precision; YTD cash flows are not substituted.",
+        "consensus_status": "not_researched",
+        "consensus_note": "Original pre-release same-basis consensus observation not verified",
+        "guidance_status": "not_researched",
+        "market_reaction": {
+          "status": "not_researched",
+          "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+        },
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Positive adjusted EBITDA sits alongside a GAAP operating loss. Keep the issuer’s adjustments visible before treating the headline as operating profitability.",
+              "source_ids": [
+                "watch-wyfi-q2-2026"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        }
+      },
+      {
+        "id": "wyfi-2026-03-31",
+        "fiscal_label": "Q1 2026",
+        "period_end": "2026-03-31",
+        "period_start": "2026-01-01",
+        "release_date": "2026-05-14",
+        "months": 3,
+        "scope": "Consolidated issuer",
+        "metrics": {
+          "revenue": {
+            "id": "wyfi-2026-03-31-revenue",
+            "value": 21923451,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-03-31",
+            "as_of": "2026-03-31",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-05-14",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "wyfi-2026-03-31-revenue-prior",
+            "value": 16767516,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-03-31",
+            "as_of": "2025-03-31",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-05-14",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "wyfi-2026-03-31-operating-income",
+            "value": -11019824,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "US GAAP operating income (loss)",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-03-31",
+            "as_of": "2026-03-31",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-05-14",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "wyfi-2026-03-31-adjusted-ebitda",
+            "value": 3001474,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+            "scope": "Consolidated issuer",
+            "period_end": "2026-03-31",
+            "as_of": "2026-03-31",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "non_gaap",
+            "months": 3,
+            "accounting_basis": "issuer_adjusted",
+            "published_at": "2026-05-14",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "wyfi-2026-03-31-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "operating cash flow",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-03-31",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-05-14",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "wyfi-2026-03-31-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "cash capex",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2026-03-31",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-05-14",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "wyfi-2026-03-31-operating-margin",
+            "value": -50.26500617991209,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated issuer",
+            "input_ids": [
+              "wyfi-2026-03-31-operating-income",
+              "wyfi-2026-03-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ]
+          },
+          "revenue_yoy": {
+            "value": 30.75,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q1-2026"
+            ],
+            "input_ids": [
+              "wyfi-2026-03-31-revenue-prior",
+              "wyfi-2026-03-31-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": -6.95,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q4-2025",
+              "watch-wyfi-q1-2026"
+            ],
+            "input_ids": [
+              "wyfi-2025-12-31-revenue",
+              "wyfi-2026-03-31-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "wyfi-2026-03-31-revenue_qoq"
+          }
+        },
+        "source_ids": [
+          "watch-wyfi-q1-2026"
+        ],
+        "note": "Quarter amounts retain reported precision; YTD cash flows are not substituted.",
+        "consensus_status": "not_researched",
+        "consensus_note": "Original pre-release same-basis consensus observation not verified",
+        "guidance_status": "not_researched",
+        "market_reaction": {
+          "status": "not_researched",
+          "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+        },
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Positive adjusted EBITDA sits alongside a GAAP operating loss. Keep the issuer’s adjustments visible before treating the headline as operating profitability.",
+              "source_ids": [
+                "watch-wyfi-q1-2026"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        }
+      },
+      {
+        "id": "wyfi-2025-12-31",
+        "fiscal_label": "Q4 2025",
+        "period_end": "2025-12-31",
+        "period_start": "2025-10-01",
+        "release_date": "2026-03-26",
+        "months": 3,
+        "scope": "Consolidated issuer",
+        "metrics": {
+          "revenue": {
+            "id": "wyfi-2025-12-31-revenue",
+            "value": 23560975,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-12-31",
+            "as_of": "2025-12-31",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-03-26",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "wyfi-2025-12-31-revenue-prior",
+            "value": 14598757,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue under US GAAP",
+            "scope": "Consolidated issuer",
+            "period_end": "2024-12-31",
+            "as_of": "2024-12-31",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-03-26",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "wyfi-2025-12-31-operating-income",
+            "value": -5197370,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "US GAAP operating income (loss)",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-12-31",
+            "as_of": "2025-12-31",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ],
+            "review_status": "reviewed_primary",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-03-26",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "wyfi-2025-12-31-adjusted-ebitda",
+            "value": 5791063,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+            "scope": "Consolidated issuer",
+            "period_end": "2025-12-31",
+            "as_of": "2025-12-31",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "non_gaap",
+            "months": 3,
+            "accounting_basis": "issuer_adjusted",
+            "published_at": "2026-03-26",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "wyfi-2025-12-31-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "operating cash flow",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2025-12-31",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-03-26",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "wyfi-2025-12-31-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "cash capex",
+            "scope": "Consolidated issuer",
+            "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+            "source_ids": [],
+            "period_end": "2025-12-31",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-03-26",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "wyfi-2025-12-31-operating-margin",
+            "value": -22.059231419752365,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated issuer",
+            "input_ids": [
+              "wyfi-2025-12-31-operating-income",
+              "wyfi-2025-12-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ]
+          },
+          "revenue_yoy": {
+            "value": 61.39,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated issuer",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-wyfi-q4-2025"
+            ],
+            "input_ids": [
+              "wyfi-2025-12-31-revenue-prior",
+              "wyfi-2025-12-31-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue qoq observation for this period."
+          }
+        },
+        "source_ids": [
+          "watch-wyfi-q4-2025"
+        ],
+        "note": "Quarter amounts retain reported precision; YTD cash flows are not substituted.",
+        "consensus_status": "not_researched",
+        "consensus_note": "Original pre-release same-basis consensus observation not verified",
+        "guidance_status": "not_researched",
+        "market_reaction": {
+          "status": "not_researched",
+          "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+        },
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Positive adjusted EBITDA sits alongside a GAAP operating loss. Keep the issuer’s adjustments visible before treating the headline as operating profitability.",
+              "source_ids": [
+                "watch-wyfi-q4-2025"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        }
+      }
+    ],
+    "guidance": [
+      {
+        "id": "wyfi-guidance-gap",
+        "metric": "revenue",
+        "status": "not_researched",
+        "reason": "No reviewed comparable prior/current guidance ranges for the same future period and scope",
+        "source_ids": []
+      }
+    ],
+    "consensus": {
+      "status": "unavailable",
+      "reason": "No dated, comparable consensus series cleared for export."
+    },
+    "facts": [
+      {
+        "metric": "price",
+        "value": null,
+        "unit": "USD",
+        "period": "2026-11-25",
+        "source": "quote",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "prior_close",
+        "value": null,
+        "unit": "USD",
+        "period": "2026-11-18",
+        "source": "quote",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "common_shares",
+        "value": 45.287751,
+        "unit": "million shares",
+        "period": "2026-11-06",
+        "source": "q",
+        "status": "verified",
+        "note": "Cover-page ordinary shares. September 30 had 45.281436m.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "cash",
+        "value": 138.544,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Unrestricted consolidated cash/CE prior to October advance.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "restricted_cash",
+        "value": 9.012,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Restricted escrow and LC balances.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "debt",
+        "value": 402.633,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "11.873 current external + 29.989 related-party current + 30.683 external long term + 330.088 convertible net. Excludes leases. October additional borrowing excluded.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_revenue",
+        "value": 24.017,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Third quarter consolidated cloud and colocation services.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "customer_prepayments_received_ytd",
+        "value": 229.4,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Cash received YTD; already reflected in cash flow. Do not add to September ending cash.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "postquarter_advance",
+        "value": 70,
+        "unit": "USD millions",
+        "period": "2026-10-27",
+        "source": "q",
+        "status": "verified",
+        "note": "October 27 delayed draw from existing facility. Do not net against stale September cash without a current bridge.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "project_facility_commitment",
+        "value": 300,
+        "unit": "USD millions",
+        "period": "2026-11-09",
+        "source": "facility",
+        "status": "verified",
+        "note": "Initial $200m, delayed draw $100m. Project-specific, unfunded as of Nov 10 report.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "convert_2032_face",
+        "value": 310,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "5% convertible notes due 2032; 29.553 shares per $1,000 initial rate; issuer may settle in cash or shares.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_revenue",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM through 2026-09-30",
+        "source": "ps",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "diluted_shares",
+        "value": null,
+        "unit": "million shares",
+        "period": "2026-11-25",
+        "source": "q",
+        "status": "unavailable",
+        "note": "2032 notes have an initial 29.553 shares per $1,000. Settlement can be cash/shares/both; include only unexchanged 2031 principal. RSUs and exercise prices require a dated roll-forward.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "preferred",
+        "value": 0,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Form 10-Q balance sheet explicitly reports zero preference shares issued and outstanding.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "noncontrolling_interest",
+        "value": 0,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q",
+        "status": "verified",
+        "note": "Book residual: $394.181m equity equals the total $0.453m ordinary shares + $548.713m APIC - $152.991m deficit - $1.994m AOCI. Subsidiary consolidation leaves no separate NCI carrying amount. Bit Digital owns WhiteFiber parent stock, already in ordinary shares.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published_at": "2026-11-10",
+        "last_updated": "2026-11-26"
+      }
+    ],
+    "models": [
+      {
+        "year": 2027,
+        "scenario": "bear",
+        "period": "CY2027 ending 2027-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 0.7,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 0.9
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 71.1232
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "base",
+        "period": "CY2027 ending 2027-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 0.85,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 1
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 85.273
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "bull",
+        "period": "CY2027 ending 2027-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 1,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 1.1
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 99.4228
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bear",
+        "period": "CY2028 ending 2028-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 0.7,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 0.9
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 71.1232
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "base",
+        "period": "CY2028 ending 2028-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 0.85,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 1
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 85.273
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bull",
+        "period": "CY2028 ending 2028-12-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "nscale_tcv": 865,
+          "years": 10,
+          "nscale_effective_factor": 1,
+          "cerebras_monthly_usd": 0.979,
+          "cadusd_relative_factor": 1.1
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Nscale TCV / 10 times a rent realization factor (escalators, setup and commercial mix), plus Cerebras monthly rent × 12 × FX factor. Contract receipts sensitivity covers these two sites only.",
+        "sources": [
+          "q"
+        ],
+        "gaps": [
+          "Cloud contracts lack a public per-GPU rate; expansions and service costs lack a complete dated bridge."
+        ],
+        "contract_bridge": {
+          "scope": "NC-1 and MTL-3 only",
+          "selected_contract_receipts_usd_m": 99.4228
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      }
+    ],
+    "model_basis": "Justin independent scenarios, USD millions. Fiscal year labels are issuer-specific.",
+    "fact_metadata": "Dates refer to source publication and editorial verification. Source keys resolve to the local register; watch source_ids resolve to watch_sources.",
+    "sources": {
+      "q": {
+        "title": "WhiteFiber fiscal Q3 Form 10-Q, capital, contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "facility": {
+        "title": "NC-1 term loan Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-11-09",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wyfi-q3-2026-20261117": {
+        "id": "call-wyfi-q3-2026-20261117",
+        "title": "WhiteFiber — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/wyfi/transcripts/731436-q3-2026/",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wyfi",
+        "quarter_id": "wyfi-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-wyfi-q1-2026": {
+        "id": "watch-wyfi-q1-2026",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-first-quarter-2026-results-302771681.html",
+        "title": "WhiteFiber first quarter 2026 issuer release",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q2-2026": {
+        "id": "watch-wyfi-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+        "title": "WhiteFiber June 2026 Form 10-Q",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-2026": {
+        "id": "watch-wyfi-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "title": "WhiteFiber September 2026 Form 10-Q",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-release": {
+        "id": "watch-wyfi-q3-release",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+        "title": "WhiteFiber third quarter 2026 issuer release",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q4-2025": {
+        "id": "watch-wyfi-q4-2025",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-fourth-quarter-and-full-year-2025-results-302725537.html",
+        "title": "WhiteFiber fourth quarter 2025 issuer release",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

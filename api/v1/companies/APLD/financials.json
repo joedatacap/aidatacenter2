@@ -1,0 +1,1410 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "APLD",
+    "as_of": "2026-11-26",
+    "actuals": [
+      {
+        "id": "apld-2026-08-31",
+        "fiscal_label": "Q1 FY2027",
+        "period_end": "2026-08-31",
+        "release_date": "2026-10-07",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-apld-2027q1"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "apld-2026-08-31-revenue",
+            "value": 341875000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "apld-2026-08-31-operating_income",
+            "value": -62379000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "apld-2026-08-31-adjusted_ebitda",
+            "value": 64412000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Issuer core operations excluding consolidated Cloud Services/ChronoScale",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "apld-2026-08-31-operating_cash_flow",
+            "value": 63921000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex": {
+            "id": "apld-2026-08-31-cash_capex",
+            "value": 2074698000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_revenue": {
+            "id": "apld-2026-08-31-adjusted-revenue",
+            "value": 300393000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Non-GAAP adjusted revenue excluding ChronoScale",
+            "scope": "Issuer core operations excluding consolidated ChronoScale",
+            "period_end": "2026-08-31",
+            "source_ids": [
+              "watch-apld-release"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "apld-2026-08-31-revenue-prior-year",
+            "value": 80934000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue in the prior-year comparable quarter, as presented in the latest issuer report",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-08-31",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "note": "Comparison amount retains the later report publication date and its stated rounding/restatement basis.",
+            "months": 3,
+            "published_at": "2026-10-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_margin": {
+            "id": "apld-2026-08-31-operating-margin",
+            "value": -18.24614259597806,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "apld-2026-08-31-operating_income",
+              "apld-2026-08-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ]
+          },
+          "revenue_yoy": {
+            "value": 322.41,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-apld-2027q1"
+            ],
+            "input_ids": [
+              "apld-2026-08-31-revenue-prior-year",
+              "apld-2026-08-31-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": 32.13,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-apld-2026q4",
+              "watch-apld-2027q1"
+            ],
+            "input_ids": [
+              "apld-2026-05-31-revenue",
+              "apld-2026-08-31-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "apld-2026-08-31-revenue_qoq"
+          }
+        },
+        "note": "GAAP revenue includes consolidated Cloud Services/ChronoScale; issuer non-GAAP Adjusted EBITDA excludes that business. Not a common cross-company definition.",
+        "review_status": "primary_reviewed",
+        "comparability_note": "Fiscal Q1 FY2027, not January–March 2026. Compare by the actual quarter-end date.",
+        "analyst_read": {
+          "basis": "call_transcript",
+          "reviewed_at": "2026-11-17",
+          "call_date": "2026-10-07",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Separate base rent from tenant fit-out and recoveries before interpreting the growth headline as repeatable leasing revenue. The call's revenue mix is more informative than the headline percentage alone.",
+              "source_ids": [
+                "call-apld-q1-2027-20261117"
+              ]
+            },
+            {
+              "label": "Watch next",
+              "text": "Funding is campus-specific: management calls Polaris Forge 1 and 2 fully funded, while the next three campuses still require financing. Do not apply the funded label to the whole pipeline.",
+              "source_ids": [
+                "call-apld-q1-2027-20261117"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "apld-2026-05-31",
+        "fiscal_label": "Q4 FY2026",
+        "period_end": "2026-05-31",
+        "release_date": "2026-07-27",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-apld-2026q4"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "apld-2026-05-31-revenue",
+            "value": 258748000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-05-31",
+            "source_ids": [
+              "watch-apld-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-07-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "apld-2026-05-31-operating_income",
+            "value": -124820000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-05-31",
+            "source_ids": [
+              "watch-apld-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-07-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "apld-2026-05-31-adjusted_ebitda",
+            "value": 42351000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Issuer core operations excluding consolidated Cloud Services/ChronoScale",
+            "period_end": "2026-05-31",
+            "source_ids": [
+              "watch-apld-2026q4"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-07-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "apld-2026-05-31-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-05-31",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-07-27",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "apld-2026-05-31-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-05-31",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-07-27",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "apld-2026-05-31-operating-margin",
+            "value": -48.23998639603011,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "apld-2026-05-31-operating_income",
+              "apld-2026-05-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-apld-2026q4"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": 104.32,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-apld-2026q3",
+              "watch-apld-2026q4"
+            ],
+            "input_ids": [
+              "apld-2026-02-28-revenue",
+              "apld-2026-05-31-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "apld-2026-05-31-revenue_qoq"
+          }
+        },
+        "note": "GAAP revenue includes consolidated Cloud Services/ChronoScale; issuer non-GAAP Adjusted EBITDA excludes that business. Not a common cross-company definition.",
+        "review_status": "primary_reviewed",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "The revenue and adjusted EBITDA headlines have different scopes: the adjusted measure excludes Cloud Services/ChronoScale. Reconcile that perimeter before using the figures as a single margin story.",
+              "source_ids": [
+                "watch-apld-2026q4"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "apld-2026-02-28",
+        "fiscal_label": "Q3 FY2026",
+        "period_end": "2026-02-28",
+        "release_date": "2026-04-08",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-apld-2026q3"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "apld-2026-02-28-revenue",
+            "value": 126637000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-02-28",
+            "source_ids": [
+              "watch-apld-2026q3"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-04-08",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "apld-2026-02-28-operating_income",
+            "value": -85667000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-02-28",
+            "source_ids": [
+              "watch-apld-2026q3"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-04-08",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "apld-2026-02-28-adjusted_ebitda",
+            "value": 44139000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Issuer core operations excluding consolidated Cloud Services/ChronoScale",
+            "period_end": "2026-02-28",
+            "source_ids": [
+              "watch-apld-2026q3"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-04-08",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "apld-2026-02-28-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-02-28",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-04-08",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "apld-2026-02-28-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-02-28",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-04-08",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "apld-2026-02-28-operating-margin",
+            "value": -67.6476859053831,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "apld-2026-02-28-operating_income",
+              "apld-2026-02-28-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-apld-2026q3"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": 0.04,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-apld-2026q2",
+              "watch-apld-2026q3"
+            ],
+            "input_ids": [
+              "apld-2025-11-30-revenue",
+              "apld-2026-02-28-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "apld-2026-02-28-revenue_qoq"
+          }
+        },
+        "note": "GAAP revenue includes consolidated Cloud Services/ChronoScale; issuer non-GAAP Adjusted EBITDA excludes that business. Not a common cross-company definition.",
+        "review_status": "primary_reviewed",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "The revenue and adjusted EBITDA headlines have different scopes: the adjusted measure excludes Cloud Services/ChronoScale. Reconcile that perimeter before using the figures as a single margin story.",
+              "source_ids": [
+                "watch-apld-2026q3"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "apld-2025-11-30",
+        "fiscal_label": "Q2 FY2026",
+        "period_end": "2025-11-30",
+        "release_date": "2026-01-07",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-apld-2026q2"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "apld-2025-11-30-revenue",
+            "value": 126589000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-11-30",
+            "source_ids": [
+              "watch-apld-2026q2"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-01-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "apld-2025-11-30-operating_income",
+            "value": -30957000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-11-30",
+            "source_ids": [
+              "watch-apld-2026q2"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-01-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "apld-2025-11-30-adjusted_ebitda",
+            "value": 20200000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Issuer core operations excluding consolidated Cloud Services/ChronoScale",
+            "period_end": "2025-11-30",
+            "source_ids": [
+              "watch-apld-2026q2"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-01-07",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "apld-2025-11-30-operating_cash_flow",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-11-30",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-01-07",
+            "retrieved_at": null
+          },
+          "cash_capex": {
+            "id": "apld-2025-11-30-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-11-30",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-01-07",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "apld-2025-11-30-operating-margin",
+            "value": -24.454731453759806,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "apld-2025-11-30-operating_income",
+              "apld-2025-11-30-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-apld-2026q2"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue qoq observation for this period."
+          }
+        },
+        "note": "GAAP revenue includes consolidated Cloud Services/ChronoScale; issuer non-GAAP Adjusted EBITDA excludes that business. Not a common cross-company definition.",
+        "review_status": "primary_reviewed",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "The revenue and adjusted EBITDA headlines have different scopes: the adjusted measure excludes Cloud Services/ChronoScale. Reconcile that perimeter before using the figures as a single margin story.",
+              "source_ids": [
+                "watch-apld-2026q2"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      }
+    ],
+    "guidance": [],
+    "consensus": {
+      "status": "unavailable",
+      "reason": "No dated, comparable consensus series cleared for export."
+    },
+    "facts": [
+      {
+        "metric": "price",
+        "value": null,
+        "unit": "USD",
+        "period": "2026-11-25",
+        "source": "quote",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/apld/history/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "prior_close",
+        "value": null,
+        "unit": "USD",
+        "period": "2026-11-18",
+        "source": "quote",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/apld/history/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "common_shares",
+        "value": 302.38714,
+        "unit": "million shares",
+        "period": "2026-10-06",
+        "source": "q",
+        "status": "verified",
+        "note": "Cover count. Includes shares already issued, excludes future conversions.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "cash",
+        "value": 2949.909,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Consolidated cash and equivalents. $2,909.372m sits in TopCo2. The remainder is not necessarily parent cash.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "restricted_cash",
+        "value": 728.034,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Current debt-service reserves plus restricted cash in other assets: 313.385 + 414.649.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "debt",
+        "value": 6376.592,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Debt carrying value, excludes separately classified leases. See existing borrowing directory.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_revenue",
+        "value": 341.875,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Services plus rental and other revenue, includes fit-out and ChronoScale.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_parent_common_net_income",
+        "value": -237.082,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "After attribution and preferred items.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "principal_due_remaining_fy27",
+        "value": 108.739,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Remaining FY27 term-loan principal schedule, not a rolling 12-month total.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "principal_due_fy28",
+        "value": 221.545,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "FY28 term-loan principal payments.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "weighted_average_interest_rate_pct",
+        "value": 7.3,
+        "unit": "percent",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Weighted-average on disclosed borrowings as of August 31, not new financing cost.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "series_g_remaining_capacity",
+        "value": 1035,
+        "unit": "USD millions",
+        "period": "2026-11-24",
+        "source": "seriesg",
+        "status": "verified",
+        "note": "Potential preferred puts under amended facility, subject to terms; neither drawn cash nor a committed bank line.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm",
+        "published_at": "2026-11-24",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_revenue",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM through 2026-08-31",
+        "source": "ps",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/apld/statistics/",
+        "published_at": "2026-11-25",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "diluted_shares",
+        "value": null,
+        "unit": "million shares",
+        "period": "2026-11-25",
+        "source": "q",
+        "status": "unavailable",
+        "note": "Conversion ratio depends on the terms of future puts. Macquarie senior distributions and minority economics separately reduce common value.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "preferred",
+        "value": 181.302,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Carrying values: 56.373 Series E-1 + 124.929 Series G. Parent only. Excludes subsidiary preferred in NCI. Subsequent conversions can make the date-mixed EV reference stale.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "noncontrolling_interest",
+        "value": 2016.557,
+        "unit": "USD millions",
+        "period": "2026-08-31",
+        "source": "q",
+        "status": "verified",
+        "note": "Separate redeemable NCI 2,010.873 and permanent NCI 5.684. Book amounts; actual distributions depend on project waterfalls.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published_at": "2026-10-07",
+        "last_updated": "2026-11-26"
+      }
+    ],
+    "models": [
+      {
+        "year": 2027,
+        "scenario": "bear",
+        "period": "Remaining 9 months ending 2027-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 467.961,
+          "collection_timing_fraction": 0.75
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 350.9708
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "base",
+        "period": "Remaining 9 months ending 2027-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 467.961,
+          "collection_timing_fraction": 0.9
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 421.1649
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "bull",
+        "period": "Remaining 9 months ending 2027-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 467.961,
+          "collection_timing_fraction": 1.0
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 467.961
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bear",
+        "period": "FY2028 ending 2028-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 1579.517,
+          "collection_timing_fraction": 0.75
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 1184.6378
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "base",
+        "period": "FY2028 ending 2028-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 1579.517,
+          "collection_timing_fraction": 0.9
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 1421.5653
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bull",
+        "period": "FY2028 ending 2028-05-31",
+        "classification": "Justin modeled estimate",
+        "inputs": {
+          "remaining_scheduled_rent": 1579.517,
+          "collection_timing_fraction": 1.0
+        },
+        "metrics": {
+          "revenue": null,
+          "gross_profit": null,
+          "ebitda": null,
+          "net_income": null,
+          "capex": null,
+          "fcf": null
+        },
+        "method": "Filed minimum lease receipts times Justin timing fraction. FY27 starts after the reported August quarter; FY28 is a full year. This is a receipts sensitivity for the August lease book, before reimbursements or any newly signed lease. Consolidated GAAP revenue cannot be inferred from minimum cash due.",
+        "sources": [
+          "q",
+          "lease"
+        ],
+        "gaps": [
+          "Straight-line rent adjustments, tenant fit-out, hardware sales, service billings and project-level preferred waterfall."
+        ],
+        "contract_bridge": {
+          "scope": "August contract book only",
+          "minimum_rent_receipts_usd_m": 1579.517
+        },
+        "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      }
+    ],
+    "model_basis": "Justin independent scenarios, USD millions. Fiscal year labels are issuer-specific.",
+    "fact_metadata": "Dates refer to source publication and editorial verification. Source keys resolve to the local register; watch source_ids resolve to watch_sources.",
+    "sources": {
+      "q": {
+        "title": "Applied Digital fiscal Q1 2027 Form 10-Q, lease Notes 9, 12 and 15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published": "2026-10-07",
+        "period": "2026-08-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/apld/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/apld/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "lease": {
+        "title": "New 18-year hyperscaler lease",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
+        "published": "2026-11-23",
+        "period": "2026-11-23",
+        "last_verified_at": "2026-11-26"
+      },
+      "pf2": {
+        "title": "Polaris Forge 2 first ready-for-service tranche",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
+        "published": "2026-11-24",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      },
+      "qpr": {
+        "title": "Fiscal first-quarter results and delivery outlook",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results",
+        "published": "2026-10-07",
+        "period": "2026-08-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "seriesg": {
+        "title": "Form 8-K Series G amendment",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm",
+        "published": "2026-11-24",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      },
+      "split": {
+        "title": "Applied Digital SEC financial statements: business and organization",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487923000101/R7.htm",
+        "published": "2023-04-06",
+        "period": "2022-04-12",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "apld-balance": {
+        "id": "apld-balance",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Corp. Form10-Q 2026-08-31",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "apld-coupon": {
+        "id": "apld-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital — selected note terms",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "call-apld-q1-2027-20261117": {
+        "id": "call-apld-q1-2027-20261117",
+        "title": "Applied Digital — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/apld/transcripts/716233-q1-2027/",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "apld",
+        "quarter_id": "apld-2026-08-31",
+        "call_date": "2026-10-07",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-transition-apld-925-close": {
+        "id": "deep-transition-apld-925-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225024479/form8-k.htm",
+        "title": "Primary financing disclosure: apld-925-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-11-20",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "586dc20bf7e3e903db9f746e12a600f2a0f5d0bf28a8a4ad620b4578b63651bb",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-q": {
+        "id": "deep-transition-apld-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Corp. Form10-Q 2026-08-31",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "8d85420f1c01d417955b9470eda812dbb90c317c9144dfc665535196dd84ad33",
+        "source_unit": "USD thousands"
+      },
+      "liquidity-apld-snapshot": {
+        "id": "liquidity-apld-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "APLD liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Balance-sheet rows are USD thousands. Credit-facility phrases use USD millions. Structured amounts elsewhere are converted to USD.",
+        "excerpt_note": "Selected current-period table labels and values, with narrative fragments. These are separate extracted passages or cells, not continuous prose; intervening columns may be omitted."
+      },
+      "rate-apld-reported-termloan-average": {
+        "id": "rate-apld-reported-termloan-average",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Financing rate reference: apld-reported-termloan-average",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "weighted-average interest rate for the Company's term loans:",
+          "Weighted-average interest rate 7.3 %"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "v2-apld-q": {
+        "id": "v2-apld-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Q1 FY2027 10-Q",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-apld-2026q2": {
+        "id": "watch-apld-2026q2",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/142/applied-digital-reports-fiscal-second-quarter-2026-results",
+        "title": "Watch Apld 2026Q2",
+        "published_at": "2026-01-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2026q3": {
+        "id": "watch-apld-2026q3",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/148/applied-digital-reports-fiscal-third-quarter-2026-results",
+        "title": "Watch Apld 2026Q3",
+        "published_at": "2026-04-08",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2026q4": {
+        "id": "watch-apld-2026q4",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year",
+        "title": "Watch Apld 2026Q4",
+        "published_at": "2026-07-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2027q1": {
+        "id": "watch-apld-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Watch Apld 2027Q1",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-release": {
+        "id": "watch-apld-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000057/apldq127earningsrelease.htm",
+        "title": "Watch Apld Release",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "MW critical IT load; named campus",
+        "review_status": "primary_reviewed"
+      },
+      "deep-transition-apld-675-close": {
+        "id": "deep-transition-apld-675-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm",
+        "title": "Primary financing disclosure: apld-675-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-10",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "4c6ffe8123437be27749436a1894c057b181c4e3605f7c4662876ae32f17b327",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-700-close": {
+        "id": "deep-transition-apld-700-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226028899/form8-k.htm",
+        "title": "Primary financing disclosure: apld-700-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-16",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "17bc6f9c1d8757cb2560520d8ba33573b2466966d6dd70c097631e4e9a076b23",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-275-close": {
+        "id": "deep-transition-apld-275-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224043604/form8-k.htm",
+        "title": "Primary financing disclosure: apld-275-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2024-11-05",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "03749ce9651e684f36fc18c3e5ced1c52455b533554ce6c3d2213d8dbfd5707e",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-apld-2030-925-coupon": {
+        "id": "rate-apld-2030-925-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225024479/form8-k.htm",
+        "title": "Financing rate reference: APLD-2030-925-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-11-20",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "9.250% Senior Secured Notes due 2030"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "rate-apld-2031-675-coupon": {
+        "id": "rate-apld-2031-675-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm",
+        "title": "Financing rate reference: APLD-2031-675-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-10",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "6.750% Senior Secured Notes due 2031"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      }
+    }
+  }
+}

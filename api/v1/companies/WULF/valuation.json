@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WULF",
+    "as_of": "2026-11-26",
+    "bridge": {
+      "unit": "USD millions except ratios",
+      "economic_shares_used_for_ev_m": 501.521605,
+      "ev_exceptions": [],
+      "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+      "common_equity_m": 5030.26169815,
+      "economic_diluted_equity_m": null,
+      "enterprise_value_m": 8660.31069815,
+      "status": "mixed_date_basic_reference",
+      "partial_ev_m": 8660.44469815,
+      "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+      "ev_missing": [],
+      "input_periods": {
+        "price": {
+          "period": "2026-11-25",
+          "source": "quote",
+          "unit": "USD"
+        },
+        "common_shares": {
+          "period": "2026-11-02",
+          "source": "q",
+          "unit": "million shares"
+        },
+        "cash": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "debt": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "preferred": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "noncontrolling_interest": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "diluted_shares": {
+          "period": "2026-11-25",
+          "source": "q",
+          "unit": "million shares"
+        }
+      },
+      "ttm_m": {
+        "revenue": 190.85,
+        "ebitda": null,
+        "net_income": null,
+        "fcf": null
+      },
+      "ev_revenue": 45.37757766911187,
+      "ev_ebitda": null,
+      "pe": null,
+      "fcf_yield_pct": null,
+      "forward": [
+        {
+          "year": 2027,
+          "period": "CY2027 ending 2027-12-31",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        },
+        {
+          "year": 2028,
+          "period": "CY2028 ending 2028-12-31",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        }
+      ]
+    },
+    "analysis": {
+      "target_12m": null,
+      "reason": "No credible per-share target until project finance and incremental equity claims reconcile.",
+      "basis": "Cash flows attributable to parent common after debt, preferred and minority claims. No external consensus is authenticated in this edition.",
+      "sources": [
+        "q",
+        "quote",
+        "ps",
+        "release",
+        "slides",
+        "merger"
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "TeraWulf Q3 2026 Form 10-Q, lease and debt notes",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wulf/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wulf/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "TeraWulf third-quarter earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "slides": {
+        "title": "Third-quarter investor presentation, slides 5–8",
+        "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-071306/terawulfq32026investorpr.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "merger": {
+        "title": "Nasdaq corporate action notice for IKONICS merger",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-279",
+        "published": "2021-12-13",
+        "period": "2021-12-13",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wulf-q3-2026-20261117": {
+        "id": "call-wulf-q3-2026-20261117",
+        "title": "TeraWulf — Q3 2026 earnings call transcript",
+        "url": "https://www.benzinga.com/news/26/11/62977104/terawulf-q3-2026-earnings-call-transcript",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wulf",
+        "quarter_id": "wulf-2026-09-30",
+        "call_date": "2026-11-06",
+        "publisher": "Benzinga — full transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-transition-wulf-775-close": {
+        "id": "deep-transition-wulf-775-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-775-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "47ecdac722a3aaab8e87553633dffcc6cbfc3be7f95594ca3ada199841dcef80",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-q": {
+        "id": "deep-transition-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "f596cd0cfbe683c5f5d854b9d061861c887c7794a1aa55ab6758701f5287e920",
+        "source_unit": "USD thousands"
+      },
+      "liquidity-wulf-snapshot": {
+        "id": "liquidity-wulf-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "WULF liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Balance-sheet rows are USD thousands. Credit-facility phrases use USD millions. Structured amounts elsewhere are converted to USD.",
+        "excerpt_note": "Selected current-period table labels and values, with narrative fragments. These are separate extracted passages or cells, not continuous prose; intervening columns may be omitted."
+      },
+      "rate-wulf-2030-775-coupon": {
+        "id": "rate-wulf-2030-775-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Financing rate reference: WULF-2030-775-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "7.750% Senior Secured Notes due 2030"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "v2-wulf-q": {
+        "id": "v2-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf Q3 2026 10-Q",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-wulf-2025q4": {
+        "id": "watch-wulf-2025q4",
+        "url": "https://investors.terawulf.com/news-events/press-releases/detail/132/terawulf-reports-fourth-quarter-and-full-year-2025-results",
+        "title": "Watch Wulf 2025Q4",
+        "published_at": "2026-02-26",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q1": {
+        "id": "watch-wulf-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000083/a_wulfearningsreleaseq1202.htm",
+        "title": "Watch Wulf 2026Q1",
+        "published_at": "2026-05-08",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q2": {
+        "id": "watch-wulf-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000162/a_wulfearningsreleaseq22026.htm",
+        "title": "Watch Wulf 2026Q2",
+        "published_at": "2026-08-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q3": {
+        "id": "watch-wulf-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Watch Wulf 2026Q3",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-release": {
+        "id": "watch-wulf-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "title": "Watch Wulf Release",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "MW critical IT load; phased statuses",
+        "review_status": "primary_reviewed"
+      },
+      "wulf-balance": {
+        "id": "wulf-balance",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "wulf-coupon": {
+        "id": "wulf-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf — selected note terms",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "deep-transition-wulf-275-close": {
+        "id": "deep-transition-wulf-275-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000095014224002636/eh240549125_8k.htm",
+        "title": "Primary financing disclosure: wulf-275-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2024-10-25",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "a8c6988dbd5733791b30ba0805d0253095843e185453aec15dab10e3a5ed97ad",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-close": {
+        "id": "deep-transition-wulf-100-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925080911/tm2523651d5_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-20",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "e45d1aff8b15defca181a5c6c1e54109c7960c84495d187552a23c97ead9bdc8",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-tap": {
+        "id": "deep-transition-wulf-100-tap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925081886/tm2523651d6_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-tap",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-22",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "3b37a735cbb03ae4b391f971c1ef78911baa720d1d3cacba3089e44e8f6d1904",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-000-close": {
+        "id": "deep-transition-wulf-000-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925104928/tm2529894d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-000-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-31",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "55c8111d310f4f9a66ca8782a1583f4b68d46c510dfce22b2ad8db483c73d314",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-wulf-2030-775-accounting": {
+        "id": "rate-wulf-2030-775-accounting",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Financing rate reference: WULF-2030-775-accounting",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "effective interest rate of 8.7 %"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      }
+    }
+  }
+}

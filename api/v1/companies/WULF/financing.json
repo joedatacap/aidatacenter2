@@ -1,0 +1,718 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WULF",
+    "as_of": "2026-11-26",
+    "analysis": {
+      "gap_12m_usd_m": null,
+      "gap_24m_usd_m": null,
+      "reason": "Bridge capacity is $500m with $100m drawn at September 30. The Google backstop supports anticipated project financing and is not proceeds. Dated obligations, draws and project-restricted uses are incomplete.",
+      "sources": [
+        "merger",
+        "q",
+        "release",
+        "slides"
+      ]
+    },
+    "reported": {
+      "as_of": "2026-09-30",
+      "filed_at": "2026-11-06",
+      "form": "10-Q",
+      "metrics": {
+        "debt": {
+          "value": "5232310000",
+          "unit": "USD",
+          "basis": "Interest-bearing borrowings at reported carrying amount, excluding all separately classified lease liabilities; not principal face value or all liabilities.",
+          "note": "",
+          "source_ids": [
+            "wulf-balance"
+          ],
+          "scope": "consolidated",
+          "basis_key": "carrying_value_excluding_all_leases",
+          "components": [
+            {
+              "label": "Current portion of long-term debt",
+              "value": "81330000"
+            },
+            {
+              "label": "Short-term convertible notes",
+              "value": "491544000"
+            },
+            {
+              "label": "Long-term debt",
+              "value": "3032094000"
+            },
+            {
+              "label": "Convertible notes",
+              "value": "1627342000"
+            }
+          ],
+          "as_of": "2026-09-30",
+          "rankable": true
+        },
+        "assets": {
+          "value": "8150702000",
+          "unit": "USD",
+          "basis": "Consolidated total assets",
+          "note": "",
+          "source_ids": [
+            "wulf-balance"
+          ],
+          "scope": "consolidated",
+          "as_of": "2026-09-30",
+          "rankable": true
+        },
+        "cash": {
+          "value": "1602127000",
+          "unit": "USD",
+          "basis": "Cash and cash equivalents, excluding separately restricted cash and crypto assets",
+          "note": "",
+          "source_ids": [
+            "wulf-balance"
+          ],
+          "scope": "consolidated",
+          "as_of": "2026-09-30",
+          "rankable": true
+        },
+        "coupon": {
+          "id": "WULF-2030-775",
+          "ticker": "WULF",
+          "value": "7.75",
+          "unit": "percent",
+          "currency": "USD",
+          "instrument": "WULF Compute LLC 7.75% Senior Secured Notes due October 15, 2030",
+          "type": "senior_secured_project_notes",
+          "issuer": "WULF Compute LLC",
+          "scope": "Named obligations of WULF Compute LLC",
+          "basis": "Named obligations of WULF Compute LLC",
+          "as_of": "2026-09-30",
+          "issue_date": null,
+          "issue_date_note": "Conflicting source dates: October22 vsOctober23,2025; exact issue day unverified.",
+          "maturity": "2030-10-15",
+          "maturity_precision": "day",
+          "rate_type": "fixed",
+          "source_ids": [
+            "deep-transition-wulf-q",
+            "deep-transition-wulf-775-close"
+          ],
+          "outstanding_status": "verified_at_snapshot",
+          "outstanding_evidence_ids": [
+            "deep-transition-wulf-q"
+          ],
+          "outstanding_principal": {
+            "value": "3200000000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "deep-transition-wulf-q"
+            ]
+          },
+          "note": "Primary date conflict: current10-Q saysOctober22,2025; original closing8-K/indenture sayOctober23,2025. Use month-only or disclose conflict.",
+          "market_yield": null,
+          "selection_rule": "Pinned reference example; inspect all reviewed notes for this company. Not an average, minimum or all-in financing cost.",
+          "instrument_id": "WULF-2030-775",
+          "rankable": true
+        },
+        "debt_assets": {
+          "value": "64.19459330006176155133631434",
+          "unit": "percent",
+          "rankable": true,
+          "as_of": "2026-09-30",
+          "basis": "Borrowing carrying value / same-date consolidated total assets × 100",
+          "note": "",
+          "source_ids": [
+            "wulf-balance"
+          ]
+        }
+      },
+      "notes": [
+        "Borrowings sum four balance-sheet rows; long-term secured debt is net of issuance costs/discount and convertible carrying values are not their face amounts.",
+        "Restricted cash ($486.702M current plus $266.491M noncurrent) and restricted trust investments are excluded from the cash figure.",
+        "Google-backed tenant support and subsidiary guarantees do not create a blanket guarantee of all corporate debt."
+      ],
+      "source_ids": [
+        "wulf-balance",
+        "wulf-coupon",
+        "deep-transition-wulf-q",
+        "deep-transition-wulf-775-close"
+      ],
+      "scope": "Consolidated parent and subsidiaries",
+      "liquidity": {
+        "as_of": "2026-09-30",
+        "cash_caveat": "Cash is reported for the company and its subsidiaries together. How much the parent can freely spend has not been established. $753.193M separately restricted cash is excluded; restrictions include contractual/project uses and utility support. Prepaid Core42 rent was received earlier and offsets future base-rent collections; it is not new unused cash credit. Cash and cash equivalents are consolidated; parent-only fungibility across subsidiaries/projects has not been established.",
+        "company_available_credit": {
+          "value": null,
+          "unit": "USD",
+          "note": "Selected facilities are incomplete and subject to conditions; a company-wide available-credit total is not established. Do not add cash and capacity."
+        },
+        "excluded_balances": [
+          {
+            "label": "Restricted cash, current",
+            "kind": "restricted_cash",
+            "value": "486702000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "liquidity-wulf-snapshot"
+            ],
+            "include_in_cash": false,
+            "basis": "Separately classified restricted balances; excluded from cash and equivalents."
+          },
+          {
+            "label": "Restricted cash, noncurrent",
+            "kind": "restricted_cash",
+            "value": "266491000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "liquidity-wulf-snapshot"
+            ],
+            "include_in_cash": false,
+            "basis": "Separately classified restricted balances; excluded from cash and equivalents."
+          }
+        ],
+        "facilities": [
+          {
+            "id": "WULF-2026-revolver",
+            "name": "Senior secured revolving credit facility",
+            "borrower": "TeraWulf Inc.",
+            "scope": "Corporate borrower with certain subsidiary guarantees; asset exclusions apply",
+            "as_of": "2026-09-30",
+            "access_note": "Committed facility; borrowing remains subject to its access conditions. The limit is not cash on hand.",
+            "conditions": [
+              "As of September 30, both borrowings and LCs together were limited to $75M before the First Commencement Date.",
+              "The company issued $74.2M of LCs and expressly reported $0.8M remaining LC capacity; this is not a disclosure of $250M immediately drawable cash.",
+              "Minimum liquidity and other restrictive covenants apply; compliance at the snapshot does not guarantee later draws."
+            ],
+            "amounts": [
+              {
+                "label": "Committed facility limit",
+                "kind": "commitment",
+                "value": "250000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-wulf-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Nominal committed limit; restrictions and reservations may reduce usable capacity."
+              },
+              {
+                "label": "Outstanding funded borrowings",
+                "kind": "drawn",
+                "value": "0",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-wulf-snapshot"
+                ],
+                "include_in_cash": false
+              },
+              {
+                "label": "Cash borrowing availability not established",
+                "kind": "reported_available",
+                "value": null,
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [],
+                "include_in_cash": false
+              },
+              {
+                "label": "LC sublimit within commitment",
+                "kind": "lc_capacity",
+                "value": "150000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-wulf-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Overlapping sublimit, not additive to committed limit."
+              },
+              {
+                "label": "Precommencement combined borrowings and LC cap",
+                "kind": "borrowing_cap",
+                "value": "75000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-wulf-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Restricts the headline commitment; not additional capacity."
+              },
+              {
+                "label": "Remaining LC capacity only",
+                "kind": "lc_capacity",
+                "value": "800000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-wulf-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "LC-only reported remaining amount; not cash draw availability."
+              }
+            ],
+            "source_ids": [
+              "liquidity-wulf-snapshot"
+            ]
+          }
+        ],
+        "notes": [
+          "October 2026 amendment raises commitments to $400M and the precommencement aggregate cap to $150M, and adds a $150M uncommitted accordion; not in the September snapshot."
+        ],
+        "takeaway": "The reported remaining headroom is for letters of credit. A project-start cap limits use of the headline facility."
+      },
+      "financing_rate_summary": {
+        "primary_rate_id": "RATE-WULF-2030-775-coupon",
+        "reported_average_id": null,
+        "computed_average": null,
+        "company_highest_rate": null,
+        "selection_label": "Named note cash coupon",
+        "selection_scope": "Named WULF Compute subsidiary project note; parent convertibles are separate instruments.",
+        "note": "7.75% on $3.2B WULF Compute project notes; 8.7% accounting effective rate is a different metric. Selected examples are not a uniform all-in financing-cost comparison.",
+        "source_ids": [
+          "rate-wulf-2030-775-coupon",
+          "deep-transition-wulf-q"
+        ]
+      }
+    },
+    "instruments": [
+      {
+        "id": "WULF-2030-775",
+        "ticker": "WULF",
+        "value": "7.75",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "WULF Compute LLC 7.75% Senior Secured Notes due October 15, 2030",
+        "type": "senior_secured_project_notes",
+        "issuer": "WULF Compute LLC",
+        "scope": "Named obligations of WULF Compute LLC",
+        "basis": "Named obligations of WULF Compute LLC",
+        "as_of": "2026-09-30",
+        "issue_date": null,
+        "issue_date_note": "Conflicting source dates: October22 vsOctober23,2025; exact issue day unverified.",
+        "maturity": "2030-10-15",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-transition-wulf-q",
+          "deep-transition-wulf-775-close"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-transition-wulf-q"
+        ],
+        "outstanding_principal": {
+          "value": "3200000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-transition-wulf-q"
+          ]
+        },
+        "note": "Primary date conflict: current10-Q saysOctober22,2025; original closing8-K/indenture sayOctober23,2025. Use month-only or disclose conflict.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "WULF-2030-275",
+        "ticker": "WULF",
+        "value": "2.75",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "TeraWulf Inc. 2.75% Convertible Senior Notes due February 1, 2030",
+        "type": "convertible_senior_unsecured_notes",
+        "issuer": "TeraWulf Inc.",
+        "scope": "Named obligations of TeraWulf Inc.",
+        "basis": "Named obligations of TeraWulf Inc.",
+        "as_of": "2026-09-30",
+        "issue_date": "2024-10-25",
+        "issue_date_note": "",
+        "maturity": "2030-02-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-transition-wulf-q",
+          "deep-transition-wulf-275-close"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-transition-wulf-q"
+        ],
+        "outstanding_principal": {
+          "value": "500000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-transition-wulf-q"
+          ]
+        },
+        "note": "Classified current because holder-conversion conditions were met; not a maturity within next12months.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "WULF-2031-100",
+        "ticker": "WULF",
+        "value": "1",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "TeraWulf Inc. 1.00% Convertible Senior Notes due September 1, 2031",
+        "type": "convertible_senior_unsecured_notes",
+        "issuer": "TeraWulf Inc.",
+        "scope": "Named obligations of TeraWulf Inc.",
+        "basis": "Named obligations of TeraWulf Inc.",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-08-20",
+        "issue_date_note": "",
+        "maturity": "2031-09-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-transition-wulf-q",
+          "deep-transition-wulf-100-close",
+          "deep-transition-wulf-100-tap"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-transition-wulf-q"
+        ],
+        "outstanding_principal": {
+          "value": "1000000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-transition-wulf-q"
+          ]
+        },
+        "note": "Initial$850M plus$150M option issuance on2025-08-22; current$1B not first issuance alone.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "WULF-2032-000",
+        "ticker": "WULF",
+        "value": "0",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "TeraWulf Inc. 0.00% Convertible Senior Notes due May 1, 2032",
+        "type": "convertible_senior_unsecured_notes",
+        "issuer": "TeraWulf Inc.",
+        "scope": "Named obligations of TeraWulf Inc.",
+        "basis": "Named obligations of TeraWulf Inc.",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-10-31",
+        "issue_date_note": "",
+        "maturity": "2032-05-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-transition-wulf-q",
+          "deep-transition-wulf-000-close"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-transition-wulf-q"
+        ],
+        "outstanding_principal": {
+          "value": "1025000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-transition-wulf-q"
+          ]
+        },
+        "note": "",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      }
+    ],
+    "rates": [
+      {
+        "id": "RATE-WULF-2030-775-coupon",
+        "ticker": "WULF",
+        "instrument": "WULF Compute LLC 7.75% Senior Secured Notes due October 15, 2030",
+        "borrower": "WULF Compute LLC",
+        "scope": "Named WULF Compute subsidiary project note; parent convertibles are separate instruments.",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "fixed_coupon",
+        "rate_percent": "7.75",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Contractual fixed cash coupon on a named note; not market yield or company average.",
+        "coverage": "Selected current named instrument; no complete company rate inventory or maximum.",
+        "note": "Contractual cash coupon, not market yield, accounting effective interest or company-wide borrowing cost. Current outstanding status and principal verified against the canonical quarter debt note.",
+        "source_ids": [
+          "rate-wulf-2030-775-coupon",
+          "deep-transition-wulf-q"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      },
+      {
+        "id": "RATE-WULF-2030-775-accounting",
+        "ticker": "WULF",
+        "instrument": "WULF Compute LLC 7.75% Senior Secured Notes due October 15, 2030",
+        "borrower": "WULF Compute LLC",
+        "scope": "Issuer-reported accounting rate for this named instrument only.",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "effective_instrument_rate",
+        "rate_percent": "8.7",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Issuer-reported effective accounting interest rate, separate from contractual coupon.",
+        "coverage": "Selected current named instrument; no complete company rate inventory or maximum.",
+        "note": "Amortization of discounts/issuance costs and convertible accounting can materially differ from the cash coupon; not a market yield or current refinancing quote.",
+        "source_ids": [
+          "rate-wulf-2030-775-accounting",
+          "deep-transition-wulf-q"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "TeraWulf Q3 2026 Form 10-Q, lease and debt notes",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wulf/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wulf/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "TeraWulf third-quarter earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "slides": {
+        "title": "Third-quarter investor presentation, slides 5–8",
+        "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-071306/terawulfq32026investorpr.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "merger": {
+        "title": "Nasdaq corporate action notice for IKONICS merger",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-279",
+        "published": "2021-12-13",
+        "period": "2021-12-13",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wulf-q3-2026-20261117": {
+        "id": "call-wulf-q3-2026-20261117",
+        "title": "TeraWulf — Q3 2026 earnings call transcript",
+        "url": "https://www.benzinga.com/news/26/11/62977104/terawulf-q3-2026-earnings-call-transcript",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wulf",
+        "quarter_id": "wulf-2026-09-30",
+        "call_date": "2026-11-06",
+        "publisher": "Benzinga — full transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-transition-wulf-775-close": {
+        "id": "deep-transition-wulf-775-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-775-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "47ecdac722a3aaab8e87553633dffcc6cbfc3be7f95594ca3ada199841dcef80",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-q": {
+        "id": "deep-transition-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "f596cd0cfbe683c5f5d854b9d061861c887c7794a1aa55ab6758701f5287e920",
+        "source_unit": "USD thousands"
+      },
+      "liquidity-wulf-snapshot": {
+        "id": "liquidity-wulf-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "WULF liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Balance-sheet rows are USD thousands. Credit-facility phrases use USD millions. Structured amounts elsewhere are converted to USD.",
+        "excerpt_note": "Selected current-period table labels and values, with narrative fragments. These are separate extracted passages or cells, not continuous prose; intervening columns may be omitted."
+      },
+      "rate-wulf-2030-775-coupon": {
+        "id": "rate-wulf-2030-775-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Financing rate reference: WULF-2030-775-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "7.750% Senior Secured Notes due 2030"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "v2-wulf-q": {
+        "id": "v2-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf Q3 2026 10-Q",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-wulf-2025q4": {
+        "id": "watch-wulf-2025q4",
+        "url": "https://investors.terawulf.com/news-events/press-releases/detail/132/terawulf-reports-fourth-quarter-and-full-year-2025-results",
+        "title": "Watch Wulf 2025Q4",
+        "published_at": "2026-02-26",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q1": {
+        "id": "watch-wulf-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000083/a_wulfearningsreleaseq1202.htm",
+        "title": "Watch Wulf 2026Q1",
+        "published_at": "2026-05-08",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q2": {
+        "id": "watch-wulf-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000162/a_wulfearningsreleaseq22026.htm",
+        "title": "Watch Wulf 2026Q2",
+        "published_at": "2026-08-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q3": {
+        "id": "watch-wulf-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Watch Wulf 2026Q3",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-release": {
+        "id": "watch-wulf-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "title": "Watch Wulf Release",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "MW critical IT load; phased statuses",
+        "review_status": "primary_reviewed"
+      },
+      "wulf-balance": {
+        "id": "wulf-balance",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "wulf-coupon": {
+        "id": "wulf-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf — selected note terms",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "deep-transition-wulf-275-close": {
+        "id": "deep-transition-wulf-275-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000095014224002636/eh240549125_8k.htm",
+        "title": "Primary financing disclosure: wulf-275-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2024-10-25",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "a8c6988dbd5733791b30ba0805d0253095843e185453aec15dab10e3a5ed97ad",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-close": {
+        "id": "deep-transition-wulf-100-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925080911/tm2523651d5_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-20",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "e45d1aff8b15defca181a5c6c1e54109c7960c84495d187552a23c97ead9bdc8",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-tap": {
+        "id": "deep-transition-wulf-100-tap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925081886/tm2523651d6_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-tap",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-22",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "3b37a735cbb03ae4b391f971c1ef78911baa720d1d3cacba3089e44e8f6d1904",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-000-close": {
+        "id": "deep-transition-wulf-000-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925104928/tm2529894d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-000-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-31",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "55c8111d310f4f9a66ca8782a1583f4b68d46c510dfce22b2ad8db483c73d314",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-wulf-2030-775-accounting": {
+        "id": "rate-wulf-2030-775-accounting",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Financing rate reference: WULF-2030-775-accounting",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "effective interest rate of 8.7 %"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      }
+    }
+  }
+}

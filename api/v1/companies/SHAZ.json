@@ -1,0 +1,3960 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "freshness": {
+      "statement_period_end": "2026-09-30",
+      "statement_age_days_at_build": 61,
+      "research_reviewed": "2026-11-26",
+      "last_filing_check": "2026-11-24T05:39:36Z",
+      "evaluated_on": "2026-11-30",
+      "scope": "A newer retrieval or market session does not refresh a statement."
+    },
+    "ticker": "SHAZ",
+    "name": "SharonAI Holdings",
+    "as_of": "2026-11-26",
+    "cik": "2068385",
+    "exchange": "NASDAQ",
+    "business_model": "Emerging GPU cloud / infrastructure",
+    "sources": {
+      "q": {
+        "title": "SharonAI Holdings third-quarter 10-Q: RPO, capital and commitments",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/shaz/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/shaz/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "November earnings and contract update",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/ex99-1.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30 with subsequent issuer updates",
+        "last_verified_at": "2026-11-26"
+      },
+      "spv": {
+        "title": "GPU-backed project finance announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+        "published": "2026-10-01",
+        "period": "2026-10-01",
+        "last_verified_at": "2026-11-26"
+      },
+      "indenture": {
+        "title": "SharonAI supplemental prospectus reproducing November 24 Form 8-K/indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+        "published": "2026-11-25",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "audit": {
+      "identity_and_actions": {
+        "ticker": "SHAZ",
+        "cik": "0002068385",
+        "name": "SharonAI Holdings Inc.",
+        "listing": "Nasdaq; US-dollar security for audited price pair",
+        "listed_security": "Class A Ordinary Common Stock",
+        "share_classes": "Class A Ordinary andClass B Super; reverse split covered both classes.",
+        "identity_status": "primary_document_verified",
+        "identity_sources": [
+          "shaz",
+          "shaz-recent"
+        ],
+        "corporate_actions": [
+          {
+            "type": "reverse_split",
+            "effective_date": "2025-12-24",
+            "date_precision": "day",
+            "new_shares_per_old_share": 0.02,
+            "historical_unadjusted_price_multiplier": 50.0,
+            "description": "1 new share per50 old; certificate effective9:30ET, FINRA/OTC split opens Dec 24. TemporaryD ticker suffix20businessdays; permanentClass A tickerSHAZ.",
+            "sources": [
+              "shaz"
+            ],
+            "status": "primary_verified"
+          }
+        ],
+        "historical_action_coverage": "Selected verified events only; not a complete corporate-action history. No empty or absent split row means no historical split.",
+        "price_audit": {
+          "status": "provider_reported_endpoint_pair_verified",
+          "currency": "USD",
+          "method": "(November25 adjusted close / November18 adjusted close −1) ×100. Both displayed close and adjusted-close endpoints match; do not infer no corporate actions from this equality.",
+          "basis": "Provider says history is split-adjusted. This bounded audit does not independently certify exchange closes, dividend reinvestment or complete total-return adjustment methodology.",
+          "sources": [
+            "shaz-history"
+          ],
+          "checked_at": "2026-11-26"
+        },
+        "recent_screen": {
+          "checked_at": "2026-11-26",
+          "scope": "DirectNov24 8K index failed retrieval; Nov25 primary424B3 supplement containing amendment opened instead. This verifies a recent financing event, not complete action coverage.",
+          "all_filings_reviewed": false,
+          "no_action_clearance": false
+        },
+        "capitalization_gaps": [
+          "Class Bcontrol and multiple convertible-note rights require current reconciliation.",
+          "Nov24 supplement removes debt-repayment restrictive covenant on4.75%2032notes; not evidence notes were repaid or converted."
+        ],
+        "audited_sessions": [
+          "2026-11-18",
+          "2026-11-25"
+        ]
+      },
+      "ownership": {
+        "history": "Current five-session comparison uses the USD Nasdaq listing. Close and adjusted close agree on its two endpoints. The full historical corporate-action series remains unaudited.",
+        "corporate_actions": "1-for-50 reverse split December 23, 2025 precedes February 2026 IPO. SHAZ is SharonAI Holdings Class A.",
+        "dilution": "Adding both note maximums to common gives 62.693195m gross shares before other awards, contingent on full conversion. Do not count exercised prefunded warrants again or keep converted principal as debt in the same case. Other unissued capacity is not a realized share count.",
+        "sources": [
+          "q",
+          "quote",
+          "ps",
+          "release",
+          "spv"
+        ]
+      },
+      "sources": {
+        "shaz": {
+          "title": "SharonAI December2025 8-K: both classes and reverse split",
+          "url": "https://www.sec.gov/Archives/edgar/data/2068385/000182912625010276/sharonaiholdings_8k.htm",
+          "published": "2025-12-23",
+          "reviewed_at": "2026-11-26",
+          "evidence": "primary filing/issuer"
+        },
+        "shaz-history": {
+          "title": "SHAZ provider daily history: two endpoint observations only",
+          "url": "https://stockanalysis.com/stocks/shaz/history/",
+          "published": "2026-11-25",
+          "reviewed_at": "2026-11-26",
+          "evidence": "attributed provider history"
+        },
+        "shaz-recent": {
+          "title": "SharonAI November25 prospectus supplement including November24 indenture amendment",
+          "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+          "published": "2026-11-25",
+          "reviewed_at": "2026-11-26",
+          "evidence": "primary filing/issuer"
+        }
+      }
+    },
+    "financials": {
+      "actuals": [
+        {
+          "id": "shaz-2026-09-30",
+          "fiscal_label": "Q3 2026",
+          "period_end": "2026-09-30",
+          "period_start": "2026-07-01",
+          "release_date": "2026-11-16",
+          "months": 3,
+          "scope": "Consolidated issuer",
+          "source_ids": [
+            "watch-shaz-q3-2026",
+            "watch-shaz-q3-release"
+          ],
+          "metrics": {
+            "revenue": {
+              "id": "shaz-2026-09-30-revenue",
+              "value": 9930669,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2026-09-30",
+              "definition": "Recognized revenue under US GAAP",
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "revenue_prior_year": {
+              "id": "shaz-2026-09-30-revenue_prior_year",
+              "value": 506747,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2025-09-30",
+              "definition": "Comparable prior-year quarter revenue",
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "operating_income": {
+              "id": "shaz-2026-09-30-operating_income",
+              "value": -37461270,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2026-09-30",
+              "definition": "US GAAP operating loss",
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "operating_cash_flow": {
+              "id": "shaz-2026-09-30-operating_cash_flow",
+              "value": -66090364,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2026-09-30",
+              "definition": "Quarter-only net operating cash flow",
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "adjusted_ebitda": {
+              "id": "shaz-2026-09-30-adjusted_ebitda",
+              "value": -25769000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2026-09-30",
+              "definition": "Issuer-defined adjusted EBITDA, reported in USD thousands",
+              "accounting_basis": "issuer_adjusted",
+              "source_ids": [
+                "watch-shaz-q3-release"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "cash_capex": {
+              "id": "shaz-2026-09-30-cash_capex",
+              "value": 8507319,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "scope": "Consolidated issuer",
+              "months": 3,
+              "period_end": "2026-09-30",
+              "definition": "Cash property/equipment purchases only; excludes $293,055,438 equipment advances and lease payments",
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "review_status": "primary_reviewed",
+              "published_at": "2026-11-16",
+              "retrieved_at": "2026-11-17"
+            },
+            "operating_margin": {
+              "id": "shaz-2026-09-30-operating-margin",
+              "value": -377.22805986182806,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "GAAP operating income divided by recognized revenue",
+              "scope": "Consolidated issuer",
+              "input_ids": [
+                "shaz-2026-09-30-operating_income",
+                "shaz-2026-09-30-revenue"
+              ],
+              "formula": "operating_margin/v1",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ]
+            },
+            "revenue_yoy": {
+              "value": 1859.69,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "Like-for-like percentage change",
+              "scope": "Consolidated issuer",
+              "currency": "USD",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ],
+              "input_ids": [
+                "shaz-2026-09-30-revenue_prior_year",
+                "shaz-2026-09-30-revenue"
+              ],
+              "formula": "revenue_yoy/v1"
+            },
+            "revenue_qoq": {
+              "value": 414.17,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "Like-for-like percentage change",
+              "scope": "Consolidated issuer",
+              "currency": "USD",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q2-2026",
+                "watch-shaz-q3-2026"
+              ],
+              "input_ids": [
+                "shaz-2026-06-30-revenue",
+                "shaz-2026-09-30-revenue"
+              ],
+              "formula": "revenue_qoq/v1",
+              "id": "shaz-2026-09-30-revenue_qoq"
+            }
+          },
+          "note": "Q3 primary filing reviewed. Quarter cash capex below is property/equipment purchases only; $293.1M of equipment advances is separate and excluded. Adjusted EBITDA is issuer-defined.",
+          "analyst_read": {
+            "basis": "release_filing",
+            "reviewed_at": "2026-11-20",
+            "review_note": "Reconciled the November 17 audited issuer disclosures; no Q3 call transcript is claimed.",
+            "bullets": [
+              {
+                "label": "What matters",
+                "text": "Revenue of $9.93M came with a $37.46M operating loss and a $25.77M issuer-adjusted EBITDA loss. Deployment growth has not yet translated into operating profitability.",
+                "source_ids": [
+                  "watch-shaz-q3-2026",
+                  "watch-shaz-q3-release"
+                ]
+              },
+              {
+                "label": "Funding",
+                "text": "The $1.341B reported cash balance excludes $158.69M restricted cash and $162.75M noncurrent certificates. Those balances must not be combined into a parent-available liquidity total.",
+                "source_ids": [
+                  "watch-shaz-q3-2026"
+                ]
+              },
+              {
+                "label": "What to watch",
+                "text": "The $400–450M January 2027 ARR outlook is a forward-looking run rate, not recognized revenue. Track customer-accepted deployments alongside the costs and cash required to scale them.",
+                "source_ids": [
+                  "watch-shaz-q3-release"
+                ]
+              }
+            ]
+          },
+          "period_type": "quarter",
+          "consensus": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+          },
+          "market_reaction": {
+            "T+1": {
+              "value": null,
+              "status": "not_researched",
+              "reason": "Dated split-adjusted event-window closes not established."
+            },
+            "T+5": {
+              "value": null,
+              "status": "not_researched",
+              "reason": "Dated split-adjusted event-window closes not established."
+            }
+          }
+        },
+        {
+          "id": "shaz-2026-06-30",
+          "fiscal_label": "Q2 2026",
+          "period_end": "2026-06-30",
+          "period_start": "2026-04-01",
+          "release_date": "2026-08-06",
+          "months": 3,
+          "scope": "Consolidated issuer",
+          "metrics": {
+            "revenue": {
+              "id": "shaz-2026-06-30-revenue",
+              "value": 1931381,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Recognized revenue under US GAAP",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-06-30",
+              "as_of": "2026-06-30",
+              "source_ids": [
+                "watch-shaz-q2-2026"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-08-06",
+              "retrieved_at": "2026-11-16"
+            },
+            "revenue_prior_year": {
+              "id": "shaz-2026-06-30-revenue-prior",
+              "value": 376984,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Recognized revenue under US GAAP",
+              "scope": "Consolidated issuer",
+              "period_end": "2025-06-30",
+              "as_of": "2025-06-30",
+              "source_ids": [
+                "watch-shaz-q2-2026"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-08-06",
+              "retrieved_at": "2026-11-16"
+            },
+            "operating_income": {
+              "id": "shaz-2026-06-30-operating-income",
+              "value": -24784178,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "US GAAP operating income (loss)",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-06-30",
+              "as_of": "2026-06-30",
+              "source_ids": [
+                "watch-shaz-q2-2026"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-08-06",
+              "retrieved_at": "2026-11-16"
+            },
+            "adjusted_ebitda": {
+              "id": "shaz-2026-06-30-adjusted-ebitda",
+              "value": 600000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-06-30",
+              "as_of": "2026-06-30",
+              "source_ids": [
+                "watch-shaz-q2-release"
+              ],
+              "review_status": "reviewed_primary",
+              "basis": "non_gaap",
+              "months": 3,
+              "accounting_basis": "issuer_adjusted",
+              "published_at": "2026-08-06",
+              "retrieved_at": "2026-11-16"
+            },
+            "operating_cash_flow": {
+              "id": "shaz-2026-06-30-operating_cash_flow",
+              "value": null,
+              "status": "not_researched",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "operating cash flow",
+              "scope": "Consolidated issuer",
+              "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+              "source_ids": [],
+              "period_end": "2026-06-30",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-08-06",
+              "retrieved_at": null
+            },
+            "cash_capex": {
+              "id": "shaz-2026-06-30-cash_capex",
+              "value": null,
+              "status": "not_researched",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "cash capex",
+              "scope": "Consolidated issuer",
+              "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+              "source_ids": [],
+              "period_end": "2026-06-30",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-08-06",
+              "retrieved_at": null
+            },
+            "operating_margin": {
+              "id": "shaz-2026-06-30-operating-margin",
+              "value": -1283.2360885811759,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "GAAP operating income divided by recognized revenue",
+              "scope": "Consolidated issuer",
+              "input_ids": [
+                "shaz-2026-06-30-operating-income",
+                "shaz-2026-06-30-revenue"
+              ],
+              "formula": "operating_margin/v1",
+              "source_ids": [
+                "watch-shaz-q2-2026"
+              ]
+            },
+            "revenue_yoy": {
+              "value": 412.32,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "Like-for-like percentage change",
+              "scope": "Consolidated issuer",
+              "currency": "USD",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q2-2026"
+              ],
+              "input_ids": [
+                "shaz-2026-06-30-revenue-prior",
+                "shaz-2026-06-30-revenue"
+              ],
+              "formula": "revenue_yoy/v1"
+            },
+            "revenue_qoq": {
+              "value": 556.93,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "Like-for-like percentage change",
+              "scope": "Consolidated issuer",
+              "currency": "USD",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q1-presentation",
+                "watch-shaz-q2-2026"
+              ],
+              "input_ids": [
+                "shaz-2026-03-31-revenue",
+                "shaz-2026-06-30-revenue"
+              ],
+              "formula": "revenue_qoq/v1",
+              "id": "shaz-2026-06-30-revenue_qoq"
+            }
+          },
+          "source_ids": [
+            "watch-shaz-q2-2026"
+          ],
+          "note": "Quarter amounts retain reported precision; YTD cash flows are not substituted.",
+          "consensus_status": "not_researched",
+          "consensus_note": "Original pre-release same-basis consensus observation not verified",
+          "guidance_status": "not_researched",
+          "market_reaction": {
+            "status": "not_researched",
+            "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+          },
+          "analyst_read": {
+            "basis": "call_transcript",
+            "reviewed_at": "2026-11-17",
+            "call_date": "2026-08-06",
+            "bullets": [
+              {
+                "label": "What matters",
+                "text": "The call describes secured capacity, contracted capacity and a future GPU deployment target. These are different stages, so the useful follow-up is how much is accepted, operating and recognizing revenue—not the sum of the announced figures.",
+                "source_ids": [
+                  "call-shaz-q2-2026-20261117"
+                ]
+              }
+            ]
+          },
+          "period_type": "quarter",
+          "consensus": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+          }
+        },
+        {
+          "id": "shaz-2026-03-31",
+          "fiscal_label": "Q1 2026",
+          "period_end": "2026-03-31",
+          "period_start": "2026-01-01",
+          "release_date": "2026-05-15",
+          "months": 3,
+          "scope": "Consolidated issuer",
+          "metrics": {
+            "revenue": {
+              "id": "shaz-2026-03-31-revenue",
+              "value": 294000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Recognized revenue under US GAAP",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-03-31",
+              "as_of": "2026-03-31",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-05-15",
+              "retrieved_at": "2026-11-16"
+            },
+            "revenue_prior_year": {
+              "id": "shaz-2026-03-31-revenue-prior",
+              "value": 325000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Recognized revenue under US GAAP",
+              "scope": "Consolidated issuer",
+              "period_end": "2025-03-31",
+              "as_of": "2025-03-31",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-05-15",
+              "retrieved_at": "2026-11-16"
+            },
+            "operating_income": {
+              "id": "shaz-2026-03-31-operating-income",
+              "value": -2819000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "US GAAP operating income (loss)",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-03-31",
+              "as_of": "2026-03-31",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ],
+              "review_status": "reviewed_primary",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-05-15",
+              "retrieved_at": "2026-11-16"
+            },
+            "adjusted_ebitda": {
+              "id": "shaz-2026-03-31-adjusted-ebitda",
+              "value": -2209000,
+              "status": "reported",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "Issuer-defined non-GAAP adjusted EBITDA; read reconciliation",
+              "scope": "Consolidated issuer",
+              "period_end": "2026-03-31",
+              "as_of": "2026-03-31",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ],
+              "review_status": "reviewed_primary",
+              "basis": "non_gaap",
+              "months": 3,
+              "accounting_basis": "issuer_adjusted",
+              "published_at": "2026-05-15",
+              "retrieved_at": "2026-11-16"
+            },
+            "operating_cash_flow": {
+              "id": "shaz-2026-03-31-operating_cash_flow",
+              "value": null,
+              "status": "not_researched",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "operating cash flow",
+              "scope": "Consolidated issuer",
+              "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+              "source_ids": [],
+              "period_end": "2026-03-31",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-05-15",
+              "retrieved_at": null
+            },
+            "cash_capex": {
+              "id": "shaz-2026-03-31-cash_capex",
+              "value": null,
+              "status": "not_researched",
+              "unit": "USD",
+              "currency": "USD",
+              "definition": "cash capex",
+              "scope": "Consolidated issuer",
+              "reason": "Quarter-only cash-flow bridge not established; do not substitute YTD amounts",
+              "source_ids": [],
+              "period_end": "2026-03-31",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "published_at": "2026-05-15",
+              "retrieved_at": null
+            },
+            "operating_margin": {
+              "id": "shaz-2026-03-31-operating-margin",
+              "value": -958.843537414966,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "GAAP operating income divided by recognized revenue",
+              "scope": "Consolidated issuer",
+              "input_ids": [
+                "shaz-2026-03-31-operating-income",
+                "shaz-2026-03-31-revenue"
+              ],
+              "formula": "operating_margin/v1",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ]
+            },
+            "revenue_yoy": {
+              "value": -9.54,
+              "status": "derived",
+              "unit": "percent",
+              "definition": "Like-for-like percentage change",
+              "scope": "Consolidated issuer",
+              "currency": "USD",
+              "months": 3,
+              "accounting_basis": "GAAP",
+              "source_ids": [
+                "watch-shaz-q1-presentation"
+              ],
+              "input_ids": [
+                "shaz-2026-03-31-revenue-prior",
+                "shaz-2026-03-31-revenue"
+              ],
+              "formula": "revenue_yoy/v1"
+            },
+            "revenue_qoq": {
+              "value": null,
+              "status": "not_researched",
+              "reason": "No reviewed revenue qoq observation for this period."
+            }
+          },
+          "source_ids": [
+            "watch-shaz-q1-presentation"
+          ],
+          "note": "Issuer presentation is USD thousands, rounded. Keep as-reported precision; later Q2 YTD subtraction is not silently substituted.",
+          "consensus_status": "not_researched",
+          "consensus_note": "Original pre-release same-basis consensus observation not verified",
+          "guidance_status": "not_researched",
+          "market_reaction": {
+            "status": "not_researched",
+            "reason": "No reviewed split-adjusted event-window prices; imported T+3 not relabelled T+1/T+5"
+          },
+          "analyst_read": {
+            "basis": "release_filing",
+            "reviewed_at": "2026-11-17",
+            "bullets": [
+              {
+                "label": "What matters",
+                "text": "This is an early revenue base. Separate recognized revenue from the cash available to fund deployment; a cash balance does not establish customer acceptance or utilization.",
+                "source_ids": [
+                  "watch-shaz-q1-presentation"
+                ]
+              }
+            ]
+          },
+          "period_type": "quarter",
+          "consensus": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+          }
+        }
+      ],
+      "guidance": [
+        {
+          "id": "shaz-jan-arr",
+          "label": "January 2027 ARR outlook",
+          "display": "$400–450M ARR expected in January 2027",
+          "status": "not_comparable",
+          "as_of": "2026-11-16",
+          "note": "Forward-looking annualized run rate, not quarterly revenue. Prior same-target guidance not reconciled, so no raised/cut judgment.",
+          "source_ids": [
+            "watch-shaz-q3-release"
+          ]
+        }
+      ],
+      "consensus": {
+        "status": "unavailable",
+        "reason": "No dated, comparable consensus series cleared for export."
+      },
+      "facts": [
+        {
+          "metric": "price",
+          "value": null,
+          "unit": "USD",
+          "period": "2026-11-25",
+          "source": "quote",
+          "status": "display_only",
+          "note": "See the attributed report and dated source.",
+          "source_url": "https://stockanalysis.com/stocks/shaz/history/",
+          "published_at": "2026-11-25",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "prior_close",
+          "value": null,
+          "unit": "USD",
+          "period": "2026-11-18",
+          "source": "quote",
+          "status": "display_only",
+          "note": "See the attributed report and dated source.",
+          "source_url": "https://stockanalysis.com/stocks/shaz/history/",
+          "published_at": "2026-11-25",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "common_shares",
+          "value": 38.478328,
+          "unit": "million shares",
+          "period": "2026-11-10",
+          "source": "q",
+          "status": "verified",
+          "note": "38.341987m A plus 0.136341m B. Both classes share economic rights, Class B has 160 votes per share. Applying A price to B is a proxy.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "class_a_common",
+          "value": 38.341987,
+          "unit": "million shares",
+          "period": "2026-11-10",
+          "source": "q",
+          "status": "verified",
+          "note": "Listed Nasdaq class A; cover page.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "class_b_super_common",
+          "value": 0.136341,
+          "unit": "million shares",
+          "period": "2026-11-10",
+          "source": "q",
+          "status": "verified",
+          "note": "Unlisted supervoting class; included in combined common count.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "prefunded_warrants_from_june_remaining",
+          "value": 0,
+          "unit": "million shares",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "All 6.374823m prefunded warrants exercised by Sep 30. Already in common count.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "may_note_potential_shares",
+          "value": 11.292009,
+          "unit": "million shares",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Up to stated if-converted share count for $350m May notes; not currently common.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "june_note_potential_shares",
+          "value": 12.922858,
+          "unit": "million shares",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Up to stated if-converted share count for $700m June notes; not currently common.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "cash",
+          "value": 1341.257049,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Unrestricted cash per going-concern disclosure; excludes restricted cash and separate CDs.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "restricted_cash",
+          "value": 158.687424,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Restricted cash and equivalents excludes $162.752568m of restricted CDs.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "debt",
+          "value": 1007.776066,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "September current/noncurrent convertible carrying values plus note payable: 1007.749910 + .020059 + .006097, excluding leases. October SPV financing treated separately.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "noncontrolling_interest",
+          "value": 0.065784,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Book amount; economic market value of NCI undetermined.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "quarter_revenue",
+          "value": 9.930669,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Q3 recognized GAAP revenue, dollars in filing converted to millions.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "rpo",
+          "value": 3800,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "Unsatisfied accounting performance obligations at September 30, not November headline TCV.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "total_commitments",
+          "value": 5300,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "verified",
+          "note": "September 30 aggregate commitments, predominantly infrastructure. Subsequent arrangements added $50m. Not all amounts fall within 12 months.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "reported_tcv",
+          "value": 9600,
+          "unit": "USD millions",
+          "period": "2026-11-16",
+          "source": "release",
+          "status": "management_guidance",
+          "note": "Issuer operating metric for committed contractual spend. Includes the NVIDIA program floor and signed contracts after September 30. The 5.5-year weighted term uses October 31 contracted MW. Exclude renewals or upside that has not been contracted; do not add to accounting RPO.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/ex99-1.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "secured_spv_commitment",
+          "value": 356,
+          "unit": "USD millions",
+          "period": "2026-10-01",
+          "source": "spv",
+          "status": "verified",
+          "note": "Committed GPU-asset facility; drawn and free cash not established.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+          "published_at": "2026-10-01",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "spv_fixed_rate_ex_fees",
+          "value": 9.95,
+          "unit": "percent",
+          "period": "2026-10-01",
+          "source": "spv",
+          "status": "verified",
+          "note": "Fixed rate before fees, not corporate weighted average cost.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+          "published_at": "2026-10-01",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "ttm_revenue",
+          "value": null,
+          "unit": "USD millions",
+          "period": "TTM through 2026-09-30",
+          "source": "ps",
+          "status": "display_only",
+          "note": "See the attributed report and dated source.",
+          "source_url": "https://stockanalysis.com/stocks/shaz/statistics/",
+          "published_at": "2026-11-25",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "diluted_shares",
+          "value": null,
+          "unit": "million shares",
+          "period": "2026-11-25",
+          "source": "q",
+          "status": "unavailable",
+          "note": "Adding both note maximums to common gives 62.693195m gross shares before other awards, contingent on full conversion. Do not count exercised prefunded warrants again or keep converted principal as debt in the same case. Other unissued capacity is not a realized share count.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "preferred",
+          "value": null,
+          "unit": "USD millions",
+          "period": "2026-09-30",
+          "source": "q",
+          "status": "unavailable",
+          "note": "Balance sheet shows Class A and B and a charter allowing potential preferred stock. A contemporaneous affirmative issued/outstanding confirmation of all preferred claims was not located; omitted in full EV.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+          "published_at": "2026-11-16",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "note_coupon_2032",
+          "value": 4.75,
+          "unit": "percent",
+          "period": "2026-11-24",
+          "source": "indenture",
+          "status": "verified",
+          "note": "June 15 2032 maturity; November 24 covenant amendment does not replace the coupon.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+          "published_at": "2026-11-25",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "metric": "note_coupon_2031",
+          "value": 6,
+          "unit": "percent",
+          "period": "2026-11-24",
+          "source": "indenture",
+          "status": "verified",
+          "note": "Convertible 2031 coupon referenced by the supplemental indenture.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+          "published_at": "2026-11-25",
+          "last_updated": "2026-11-26"
+        }
+      ],
+      "models": [
+        {
+          "year": 2027,
+          "scenario": "bear",
+          "period": "CY2027 ending 2027-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.25,
+            "second_bucket_share": 0.35,
+            "first_bucket_months_in_year": 12,
+            "second_bucket_months_in_year": 0
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 475.0,
+            "estimated_quarterly_usd_m": [
+              118.75,
+              118.75,
+              118.75,
+              118.75
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        },
+        {
+          "year": 2027,
+          "scenario": "base",
+          "period": "CY2027 ending 2027-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.35,
+            "second_bucket_share": 0.4,
+            "first_bucket_months_in_year": 12,
+            "second_bucket_months_in_year": 0
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 665.0,
+            "estimated_quarterly_usd_m": [
+              166.25,
+              166.25,
+              166.25,
+              166.25
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        },
+        {
+          "year": 2027,
+          "scenario": "bull",
+          "period": "CY2027 ending 2027-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.42,
+            "second_bucket_share": 0.4,
+            "first_bucket_months_in_year": 12,
+            "second_bucket_months_in_year": 0
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 798.0,
+            "estimated_quarterly_usd_m": [
+              199.5,
+              199.5,
+              199.5,
+              199.5
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        },
+        {
+          "year": 2028,
+          "scenario": "bear",
+          "period": "CY2028 ending 2028-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.25,
+            "second_bucket_share": 0.35,
+            "first_bucket_months_in_year": 9,
+            "second_bucket_months_in_year": 3
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 522.5,
+            "estimated_quarterly_usd_m": [
+              118.75,
+              118.75,
+              118.75,
+              166.25
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        },
+        {
+          "year": 2028,
+          "scenario": "base",
+          "period": "CY2028 ending 2028-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.35,
+            "second_bucket_share": 0.4,
+            "first_bucket_months_in_year": 9,
+            "second_bucket_months_in_year": 3
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 688.75,
+            "estimated_quarterly_usd_m": [
+              166.25,
+              166.25,
+              166.25,
+              190.0
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        },
+        {
+          "year": 2028,
+          "scenario": "bull",
+          "period": "CY2028 ending 2028-12-31",
+          "classification": "Justin modeled estimate",
+          "inputs": {
+            "september_rpo": 3800,
+            "bucket_months": 24,
+            "first_bucket_share": 0.42,
+            "second_bucket_share": 0.4,
+            "first_bucket_months_in_year": 9,
+            "second_bucket_months_in_year": 3
+          },
+          "metrics": {
+            "revenue": null,
+            "gross_profit": null,
+            "ebitda": null,
+            "net_income": null,
+            "capex": null,
+            "fcf": null
+          },
+          "method": "Uniform monthly allocation within each 24-month RPO bucket. Base reproduces management timing; bear delays recognition and bull accelerates it. FY2027 uses 12 months from the first bucket; FY2028 uses nine months from the first and three from the second. Measures only Sept 30 RPO. Quarter-level customer-specific conversion is unknown.",
+          "sources": [
+            "q",
+            "release"
+          ],
+          "gaps": [
+            "Later contracts, short-duration usage, credits, acceptance and GPU depreciation prevent a complete consolidated P&L."
+          ],
+          "contract_bridge": {
+            "scope": "Sep 30 RPO conversion only",
+            "rpo_revenue_usd_m": 788.5,
+            "estimated_quarterly_usd_m": [
+              199.5,
+              199.5,
+              199.5,
+              190.0
+            ],
+            "quarters": "Calendar Q1, Q2, Q3, Q4. Uniform recognition inside each issuer bucket is a Justin assumption."
+          },
+          "scope": "Selected contracts; consolidated GAAP estimates unavailable",
+          "estimate_type": "Justin modeled estimate",
+          "published_at": null,
+          "last_updated": "2026-11-26",
+          "verification_status": "analyst assumptions; see linked reported anchors"
+        }
+      ],
+      "model_basis": "Justin independent scenarios, USD millions. Fiscal year labels are issuer-specific.",
+      "fact_metadata": "Dates refer to source publication and editorial verification. Source keys resolve to the local register; watch source_ids resolve to watch_sources."
+    },
+    "financing": {
+      "analysis": {
+        "gap_12m_usd_m": null,
+        "gap_24m_usd_m": null,
+        "reason": "Timing of $5.3bn commitments plus $50m post-quarter additions is incomplete. Do not net them mechanically against $1.34bn of cash or treat $356m committed as cash drawn. Restricted deposits support contracts.",
+        "sources": [
+          "q",
+          "release",
+          "spv",
+          "indenture"
+        ],
+        "latest_change": "November 24 supplemental indenture removed the repayment covenant on the 4.75% June 2032 notes. Bondholder consent improves flexibility; it generates no additional cash."
+      },
+      "reported": {
+        "as_of": "2026-09-30",
+        "filed_at": "2026-11-16",
+        "scope": "Consolidated SharonAI Holdings",
+        "metrics": {
+          "debt": {
+            "id": "shaz-debt",
+            "value": 1007776066,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Borrowing carrying value; convertible notes include fair-value measurement",
+            "scope": "Consolidated SharonAI",
+            "period_end": "2026-09-30",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-shaz-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "Borrowing carrying value; convertible notes include fair-value measurement",
+            "note": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+          },
+          "cash": {
+            "id": "shaz-cash",
+            "value": 1341257049,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash and cash equivalents; excludes separately classified restricted certificates",
+            "scope": "Consolidated SharonAI",
+            "period_end": "2026-09-30",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-shaz-q3-2026"
+            ],
+            "review_status": "reviewed_primary",
+            "basis": "Cash and cash equivalents; excludes separately classified restricted certificates",
+            "note": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+          }
+        },
+        "notes": [
+          "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+        ],
+        "liquidity": {
+          "takeaway": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt.",
+          "cash_caveat": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt.",
+          "facilities": [],
+          "excluded_balances": [
+            {
+              "label": "Restricted cash and equivalents",
+              "value": 158687424,
+              "as_of": "2026-09-30",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ]
+            },
+            {
+              "label": "Noncurrent certificates of deposit",
+              "value": 162752568,
+              "as_of": "2026-09-30",
+              "source_ids": [
+                "watch-shaz-q3-2026"
+              ]
+            }
+          ],
+          "notes": []
+        }
+      },
+      "instruments": [],
+      "rates": [
+        {
+          "id": "WATCH-SHAZ-FACILITY-A",
+          "ticker": "SHAZ",
+          "instrument": "Subsidiary Facility A",
+          "borrower": "SAI AU No.1 / No.3 Pty Ltd",
+          "scope": "Selected named financing; not whole-company cost of debt",
+          "currency_scope": "USD-denominated instrument",
+          "as_of": "2026-09-28",
+          "kind": "contractual_loan_rate",
+          "rate_percent": 7.25,
+          "formula": null,
+          "method": "Issuer contractual disclosure",
+          "coverage": "Selected terms only; no inferred company-wide average",
+          "note": "Initial fixed cash-pay rate steps up to 9.95% on specified dates. Facility A commitment up to $150M; drawn amount not established. Parent guarantee is limited and releasable, not assumed already released.",
+          "source_ids": [
+            "watch-shaz-facility"
+          ],
+          "status": "terms_only",
+          "market_yield": null
+        },
+        {
+          "id": "WATCH-SHAZ-FACILITY-B",
+          "ticker": "SHAZ",
+          "instrument": "Subsidiary Facility B",
+          "borrower": "SAI AU No.1 / No.3 Pty Ltd",
+          "scope": "Selected named financing; not whole-company cost of debt",
+          "currency_scope": "USD-denominated instrument",
+          "as_of": "2026-09-28",
+          "kind": "contractual_loan_rate",
+          "rate_percent": 9.95,
+          "formula": null,
+          "method": "Issuer contractual disclosure",
+          "coverage": "Selected terms only; no inferred company-wide average",
+          "note": "Fixed cash-pay rate; commitment up to $206M, drawn amount not established. Security and conditional guarantee are project-specific.",
+          "source_ids": [
+            "watch-shaz-facility"
+          ],
+          "status": "terms_only",
+          "market_yield": null
+        }
+      ]
+    },
+    "contracts": {
+      "register": [
+        {
+          "customer": "Portfolio of contracted customers",
+          "description": "September 30 accounting RPO. Portfolio aggregate overlaps subsequent contract descriptions.",
+          "stage": "Undelivered or partially delivered",
+          "original_timing": "35% of RPO in first 24 months; 40% in the next 24; balance by month 78.",
+          "current_timing": "September recognition schedule remains the last verified GAAP bucket.",
+          "recognition": "Customer consumes GPU services over time. Credits and delays affect consideration. Do not add headline TCV or the individual contracts below to RPO.",
+          "sources": [
+            "q"
+          ],
+          "value_usd_m": 3800
+        },
+        {
+          "customer": "Undisclosed global AI lab",
+          "description": "Five-year take-or-pay GPU agreement",
+          "stage": "Signed; individual acceptance milestone not established",
+          "original_timing": "Detailed acceptance calendar not disclosed",
+          "current_timing": "November update identified $1.32bn TCV.",
+          "recognition": "Only actual provision of service supports recognition. Avoid adding to overlapping portfolio totals.",
+          "sources": [
+            "release"
+          ],
+          "value_usd_m": 1320,
+          "duration_years": 5
+        },
+        {
+          "customer": "ESDS and global technology customer",
+          "description": "Deployments underpin January ARR outlook",
+          "stage": "Global tech customer accepted approximately 1,000 B300s; other deployments still commissioning",
+          "original_timing": "December 2026 to January 2027 commissioning, testing and verification",
+          "current_timing": "Issuer targets January ARR of $400–450m across the business.",
+          "recognition": "ARR is a run rate. Acceptance and recurring billing govern the quarter.",
+          "sources": [
+            "release"
+          ]
+        },
+        {
+          "customer": "NVIDIA AI Compute Program",
+          "description": "Management includes the program floor for approximately 40,000 GB300 GPUs targeted online in 2027 in portfolio TCV.",
+          "stage": "Contracted floor; hardware deployment and financing required.",
+          "original_timing": "CY2027",
+          "current_timing": "CY2027 according to the November 16 update; quarterly acceptance and number operational not established.",
+          "recognition": "Scope overlaps portfolio TCV. No separate dollar estimate without a disclosed floor and deployed service periods. Management's prospective shorter-duration pricing does not establish revenue.",
+          "sources": [
+            "release"
+          ]
+        }
+      ],
+      "previously_reviewed": [
+        {
+          "id": "shaz-q3-tcv",
+          "label": "Portfolio total contract value",
+          "display": "Approximately $9.6B over 5.5 years",
+          "status": "contracted",
+          "as_of": "2026-11-16",
+          "scope": "Issuer-reported portfolio; overlaps individual contracts",
+          "note": "Not recognized revenue or ARR. Do not sum with individual contract references.",
+          "source_ids": [
+            "watch-shaz-q3-release"
+          ]
+        },
+        {
+          "id": "shaz-global-tech",
+          "label": "Customer contract",
+          "display": "Five-year approximately $950M initial contract value",
+          "status": "contracted",
+          "as_of": "2026-08-20",
+          "scope": "Global technology customer; first phase",
+          "note": "Contract value differs from revenue. Revenue expected in stages in Q3/Q4; accepted phase does not prove all contracted capacity live.",
+          "source_ids": [
+            "watch-shaz-acceptance"
+          ]
+        }
+      ],
+      "milestones": [
+        {
+          "id": "shaz-tech-phase",
+          "label": "Initial global-technology-customer deployment",
+          "project": "Australia AI Cloud",
+          "status": "insufficient_evidence",
+          "original_target": {
+            "as_of": "2026-08-06",
+            "expected_by": null,
+            "description": "Bring contracted capacity online to the deployment schedule; precise phase deadline not disclosed",
+            "source_ids": [
+              "watch-shaz-q2-release"
+            ]
+          },
+          "revisions": [],
+          "outcome": {
+            "as_of": "2026-11-16",
+            "status": "customer_accepted",
+            "description": "Issuer reports approximately 1,000 B300 GPUs delivered and accepted. Original comparable deadline remains unestablished.",
+            "source_ids": [
+              "watch-shaz-q3-release"
+            ]
+          },
+          "source_ids": [
+            "watch-shaz-q2-release",
+            "watch-shaz-acceptance",
+            "watch-shaz-q3-release"
+          ],
+          "note": "Acceptance is reported. On-time versus original deadline remains insufficient evidence; met describes delivery milestone only, not schedule adherence."
+        }
+      ]
+    },
+    "valuation": {
+      "bridge": {
+        "unit": "USD millions except ratios",
+        "economic_shares_used_for_ev_m": 38.478328,
+        "ev_exceptions": [],
+        "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+        "common_equity_m": 642.97286088,
+        "economic_diluted_equity_m": null,
+        "enterprise_value_m": null,
+        "status": "incomplete_claims",
+        "partial_ev_m": 309.49187787999995,
+        "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+        "ev_missing": [
+          "preferred"
+        ],
+        "input_periods": {
+          "price": {
+            "period": "2026-11-25",
+            "source": "quote",
+            "unit": "USD"
+          },
+          "common_shares": {
+            "period": "2026-11-10",
+            "source": "q",
+            "unit": "million shares"
+          },
+          "cash": {
+            "period": "2026-09-30",
+            "source": "q",
+            "unit": "USD millions"
+          },
+          "debt": {
+            "period": "2026-09-30",
+            "source": "q",
+            "unit": "USD millions"
+          },
+          "noncontrolling_interest": {
+            "period": "2026-09-30",
+            "source": "q",
+            "unit": "USD millions"
+          },
+          "diluted_shares": {
+            "period": "2026-11-25",
+            "source": "q",
+            "unit": "million shares"
+          },
+          "preferred": {
+            "period": "2026-09-30",
+            "source": "q",
+            "unit": "USD millions"
+          }
+        },
+        "ttm_m": {
+          "revenue": 12.51,
+          "ebitda": null,
+          "net_income": null,
+          "fcf": null
+        },
+        "ev_revenue": null,
+        "ev_ebitda": null,
+        "pe": null,
+        "fcf_yield_pct": null,
+        "forward": [
+          {
+            "year": 2027,
+            "period": "CY2027 ending 2027-12-31",
+            "ev_revenue": null,
+            "ev_ebitda": null,
+            "partial_ev_revenue": null,
+            "partial_ev_ebitda": null
+          },
+          {
+            "year": 2028,
+            "period": "CY2028 ending 2028-12-31",
+            "ev_revenue": null,
+            "ev_ebitda": null,
+            "partial_ev_revenue": null,
+            "partial_ev_ebitda": null
+          }
+        ]
+      },
+      "analysis": {
+        "target_12m": null,
+        "reason": "RPO buckets establish a partial revenue bridge. Incremental equity, GPU depreciation and gross margins dominate per-share value.",
+        "basis": "Cash flows attributable to parent common after debt, preferred and minority claims. No external consensus is authenticated in this edition.",
+        "sources": [
+          "q",
+          "quote",
+          "ps",
+          "release",
+          "spv"
+        ]
+      }
+    },
+    "events": {
+      "reviewed": [
+        {
+          "id": "shaz-next-report",
+          "label": "Q3 report and call",
+          "display": "November 16, 2026 · after US market close",
+          "status": "reported",
+          "as_of": "2026-11-02",
+          "scope": "Quarter ending September 30, 2026",
+          "note": "Q3 results released November 16 and incorporated in this snapshot.",
+          "source_ids": [
+            "watch-shaz-q3-calendar",
+            "watch-shaz-q3-release"
+          ],
+          "date": "2026-11-16",
+          "time": "after market close",
+          "timezone": "America/New_York",
+          "event_type": "earnings",
+          "confirmed": true
+        }
+      ],
+      "disclosure_review": {
+        "earnings_release_check": "checked_no_new_release",
+        "ticker": "SHAZ",
+        "status": "no_material_update",
+        "checked_at": "2026-11-24T05:39:36Z",
+        "channels": [
+          {
+            "url": "https://data.sec.gov/submissions/CIK0002068385.json",
+            "result": "SEC submissions read 2026-11-24T05:39:26 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+          },
+          {
+            "url": "https://sharonai.com/media-and-news/",
+            "result": "November 16 Q3 results remain the latest release listed."
+          },
+          {
+            "url": "https://sharonai.com/investors/",
+            "result": "Investor hub also links to the November 16 report."
+          },
+          {
+            "url": "https://sharonai.com/events/",
+            "result": "No confirmed next earnings call listed."
+          }
+        ],
+        "events": [],
+        "gaps": [
+          "No confirmed next earnings date found in the checked sources."
+        ],
+        "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+        "previous_reviews": [
+          {
+            "ticker": "SHAZ",
+            "status": "no_material_update",
+            "checked_at": "2026-11-23T05:19:44.429852+00:00",
+            "channels": [
+              {
+                "url": "https://data.sec.gov/submissions/CIK0002068385.json",
+                "result": "Checked the SEC submissions index from the November 17 cutoff. No subsequent filing was listed."
+              },
+              {
+                "url": "https://sharonai.com/media-and-news/",
+                "result": "The latest issuer release listed was the November 16 quarterly results."
+              },
+              {
+                "url": "https://sharonai.com/events/",
+                "result": "Reviewed the issuer event list. No confirmed future earnings call date found."
+              }
+            ],
+            "events": [],
+            "gaps": [
+              "No confirmed next earnings date found in the reviewed sources."
+            ],
+            "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+          }
+        ]
+      },
+      "catalysts": [
+        "December and January commissioning; check accepted GPU count and recognized revenue against run rate."
+      ],
+      "monitor": {
+        "checked_at": "2026-11-26T10:25:11.450223+00:00",
+        "status": "partial",
+        "recent": [
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Appoints Melissa Anastasiou as Chief Legal Officer",
+                "url": "https://sharonai.com/press-releases/sharon-ai-appoints-melissa-anastasiou-as-chief-legal-officer"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:fd3251e6c9165f75f9570cbae2fd176419782c1e51ecd27e7758de87f813f427",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Appoints Melissa Anastasiou as Chief Legal Officer",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-appoints-melissa-anastasiou-as-chief-legal-officer"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "e06a2c6d2469ebbd4d9ea4c0898ad572476955b9069064fd9a5ebb2d65322f72"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Appoints Melissa Anastasiou as Chief Legal Officer",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-appoints-melissa-anastasiou-as-chief-legal-officer"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "488bfc070bc58325f4e0b6439daebaa3a6892e902667dd360409590c48e79eed"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Machine Learning & Infrastructure",
+                "url": "https://sharonai.com/solutions"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:de75e1f1b129fe3d8f02cdc551b602392eb547f83afc7b189359204a2fd3cbef",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Machine Learning & Infrastructure",
+                    "url": "https://sharonai.com/solutions"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "655209c169f92e31861ecf1c371bad16124c9693e7989fa702f308bb55d218bc"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Machine Learning & Infrastructure",
+                    "url": "https://sharonai.com/solutions"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "6e0b886df1d210c4b29948bc9d0799f9daa76ceaabb06052a3c8b647e497891f"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "delivery",
+              "customer"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Expands Partnership with VAST Data to Power AI Factories Across Australia and Asia-Pacific",
+                "url": "https://sharonai.com/press-releases/sharon-ai-expands-partnership-with-vast-data-to-power-ai-factories-across-australia-and-asia-pacific"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:de0f918292a1dc9953e9ccef2dcbb2e47cba5453db78034124526e88d8c79d9b",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+              "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "delivery",
+                  "customer"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Expands Partnership with VAST Data to Power AI Factories Across Australia and Asia-Pacific",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-expands-partnership-with-vast-data-to-power-ai-factories-across-australia-and-asia-pacific"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                  "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+                ],
+                "revision_id": "9e23ff7c30d7c72bb8ddd04aa51d18683382ed241d098f851daa2c65a271b8b5"
+              },
+              {
+                "categories": [
+                  "delivery",
+                  "customer"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Expands Partnership with VAST Data to Power AI Factories Across Australia and Asia-Pacific",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-expands-partnership-with-vast-data-to-power-ai-factories-across-australia-and-asia-pacific"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                  "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+                ],
+                "revision_id": "c338744831d832c71efda6ec7c63990a1c0b197eaca38fc1b4853fc4a4c15c47"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces Third Quarter 2026 Results",
+                "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:d295c570ff0437435cfddab87f0d6d67fb6b6b637ecd1e6df1d0c0fe672cce6a",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Third Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "44e0afe7b3e97b57a3aae768f9150178d9d7b66ef27ccfc0e6a5aa7f1e06f1c1"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Third Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "01d03d82ed8d47925fcf45ce0388b826cca28f39cf89cf2b75616a83fb6946fc"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Proven Results",
+                "url": "https://sharonai.com/proven-results"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:d06451d9c7dcb01328bea41db3766fb8febea4a66d06fd8338f3139b42cd622a",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Proven Results",
+                    "url": "https://sharonai.com/proven-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "c833fa8f52e35fc908aab1121f4029ba5c767519282fd2401e036d5fc098127b"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Proven Results",
+                    "url": "https://sharonai.com/proven-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "8d7e69eb0409d1bfe3432209d22c04c4508041a6f2e710d31f74f8f6e7d3b6ba"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces US$1.32 Billion Five-Year Cloud Computing Service Agreement",
+                "url": "https://sharonai.com/press-releases/sharon-ai-announces-us1-32-billion-five-year-cloud-computing-service-agreement"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:aff190da4e1c706c5e12b10a79b27249b55543a9786bfb77155f53e4b0655b2a",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces US$1.32 Billion Five-Year Cloud Computing Service Agreement",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-us1-32-billion-five-year-cloud-computing-service-agreement"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "6272f8e3395dc5866762ed27cbf4aa0e212f6cd9ade1e18c34e793ebac3f4489"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces US$1.32 Billion Five-Year Cloud Computing Service Agreement",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-us1-32-billion-five-year-cloud-computing-service-agreement"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "a647e4582af082bc4978eeb0b2efabb745e828364f0a757de8b7988e2b78427d"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Download the Playbook",
+                "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+              },
+              {
+                "form": null,
+                "published": null,
+                "title": "Playbook The Infrastructure Leader's Playbook for the AI Factory Era Five new rules of AI infrastructure. The trade-offs hidden in hyperscaler defaults. And the decisions that decide whether enterprise AI scales or stalls.",
+                "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:a0368a5621815ef330046902fd6bbebf57c3ac78a2ef39462d2baf8fdc80b1c7",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Download the Playbook",
+                    "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "1a10c8bd4bc9fd0d78c852b79c13f2196dcbb9deb55c2d9ca56628ef0372f535"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Download the Playbook",
+                    "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+                  },
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Playbook The Infrastructure Leader's Playbook for the AI Factory Era Five new rules of AI infrastructure. The trade-offs hidden in hyperscaler defaults. And the decisions that decide whether enterprise AI scales or stalls.",
+                    "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "7a3eae48ef4b3821c5b7a9e9cc4e89e39dc2f22edbec8bc6140002d5edc6a362"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Download the Playbook",
+                    "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+                  },
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Playbook The Infrastructure Leader's Playbook for the AI Factory Era Five new rules of AI infrastructure. The trade-offs hidden in hyperscaler defaults. And the decisions that decide whether enterprise AI scales or stalls.",
+                    "url": "https://sharonai.com/media/2026/08/wwt-and-sharon-ai-new-rules-of-transformation-playbook.pdf"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "00243bea250ec46e677a870dfc0b0ef92fa02ed4e31abc5b04edab8905904ac1"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Statistics, Data Modeling, Machine Learning and AI",
+                "url": "https://sharonai.com/industries-tools-and-frameworks"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:9396b8f051b81b97804a1355aa766581efb9681fb235a79cc07285569c2edc95",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Statistics, Data Modeling, Machine Learning and AI",
+                    "url": "https://sharonai.com/industries-tools-and-frameworks"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "78e5617f49b4d8882d89b8a18c6f1440c37539b9931ddba460d7edd29af33ddf"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Statistics, Data Modeling, Machine Learning and AI",
+                    "url": "https://sharonai.com/industries-tools-and-frameworks"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "749b42533efc1452de4bd03a3cda0c635c91d0dd7e16eb59606dd9eb335e953d"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "financing"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces Closing of US$1.6 Billion Strategic Financing",
+                "url": "https://sharonai.com/press-releases/sharon-ai-announces-closing-of-us1-6-billion-strategic-financing"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:8ec4b8002c89a7793e8d8d108a398e9a4fee5598284464f2c8283b2752676d40",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Closing of US$1.6 Billion Strategic Financing",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-closing-of-us1-6-billion-strategic-financing"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "60efc218806087e1720803d374fd5c8a0758bdf26d3a007139501e7c59838a96"
+              },
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Closing of US$1.6 Billion Strategic Financing",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-closing-of-us1-6-billion-strategic-financing"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "a1ef76205b97184336316786cb6494ab37b554d19cc29c1f305cca9f8b020082"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI to Announce Second Quarter 2026 Results",
+                "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-second-quarter-2026-results"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:8c6327ddade8486cb112f6903bbf35ac30b405cc3ef97d62af4e94d31c666b30",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI to Announce Second Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-second-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "02349dddf4b7985594e94a049e98696f3bfcf24b4b7846274cf8ab5081730d66"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI to Announce Second Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-second-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "5f80a9118d8ddb412e7e2ae5efe305c9261b9e3dfc742c1899ead0d02035f7c7"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "financing"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces Oversubscribed US$1.6 Billion Strategic Financing to Accelerate Expansion of AI Factories Across Australia and the Asia-Pacific",
+                "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us1-6-billion-strategic-financing-to-accelerate-expansion-of-ai-factories-across-australia-and-the-asia-pacific"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:549eabd8071e8c45dc2ba72fdddae0ea994b6191f45b223140f7c7a03475a71e",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Oversubscribed US$1.6 Billion Strategic Financing to Accelerate Expansion of AI Factories Across Australia and the Asia-Pacific",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us1-6-billion-strategic-financing-to-accelerate-expansion-of-ai-factories-across-australia-and-the-asia-pacific"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "3fe4b0970cd4a6f9aae594910c9657083e6adc5d313143ddcd6b6cdc432ce3dd"
+              },
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Oversubscribed US$1.6 Billion Strategic Financing to Accelerate Expansion of AI Factories Across Australia and the Asia-Pacific",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us1-6-billion-strategic-financing-to-accelerate-expansion-of-ai-factories-across-australia-and-the-asia-pacific"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "cf6b3bf237713b8a0176a79b293ab00e79a0db30282ad3ea135c112c13c55d0e"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "delivery"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "eBook The Infrastructure Behind Enterprise AI in Australia AI performance is decided by the network long before the first model runs. Inside: what AI workloads demand from networks, compute and power and how to move from pilot to production in Australia. Read it before the show floor and bring your questions to our booth.",
+                "url": "https://sharonai.com/media/2026/07/The-AI-Capacity-Crunch-eBook.pdf"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:522d2645c71ea1d6b489089668aaccc0200fea94489038b451e4805e06485748",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "delivery"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "eBook The Infrastructure Behind Enterprise AI in Australia AI performance is decided by the network long before the first model runs. Inside: what AI workloads demand from networks, compute and power and how to move from pilot to production in Australia. Read it before the show floor and bring your questions to our booth.",
+                    "url": "https://sharonai.com/media/2026/07/The-AI-Capacity-Crunch-eBook.pdf"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+                ],
+                "revision_id": "7fab5abf85e7545230fda39bd7f3cf916fefdc4c29ba20fbe15ea144b9f85f59"
+              },
+              {
+                "categories": [
+                  "delivery"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "eBook The Infrastructure Behind Enterprise AI in Australia AI performance is decided by the network long before the first model runs. Inside: what AI workloads demand from networks, compute and power and how to move from pilot to production in Australia. Read it before the show floor and bring your questions to our booth.",
+                    "url": "https://sharonai.com/media/2026/07/The-AI-Capacity-Crunch-eBook.pdf"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+                ],
+                "revision_id": "d2dba2468e38830cd98d1caa47e1fe9d9fff95282c3aed32cdcd862ce5d95850"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "financing"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Appoints Anuj Goel as Chief Financial Officer",
+                "url": "https://sharonai.com/press-releases/sharon-ai-appoints-anuj-goel-as-chief-financial-officer"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:4d7d02bb8b2176eef3012fe8a4c9ddd580e0d4ea31c4d3fe9f13428f53082094",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Appoints Anuj Goel as Chief Financial Officer",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-appoints-anuj-goel-as-chief-financial-officer"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "24ec06e476207370c68ee6249b09c5afd1da30dd1770b88624ed78e04c136bba"
+              },
+              {
+                "categories": [
+                  "financing"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Appoints Anuj Goel as Chief Financial Officer",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-appoints-anuj-goel-as-chief-financial-officer"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+                ],
+                "revision_id": "ad07a556104af857b4e6da54db0039bf7157b9dfd5fdc99ca8194f4fa0007518"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI to Announce Third Quarter 2026 Results",
+                "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:45186873f69d8c09d820801ff928774bb121ca60dca24a57ef5a950bd92b4adc",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI to Announce Third Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "e019e0fdd8f3ac05b21f58ab15b0bb35d51c76de2407c96dcd9472a496ac2454"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI to Announce Third Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "83548a0f8702a8099f45f3a82018fc97d0fc27b13558f696372256fed0edb03b"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces Six Year Strategic Compute Collaboration with NVIDIA",
+                "url": "https://sharonai.com/press-releases/sharon-ai-announces-six-year-strategic-compute-collaboration-with-nvidia"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:31d171cc0ca4cc72f29444627fc82e7014d15f3a713125e69c08b4de3da15609",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Six Year Strategic Compute Collaboration with NVIDIA",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-six-year-strategic-compute-collaboration-with-nvidia"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "5df283cdb4e36a63ffd27748939b9fd42ca1befac4dcd5722a470bb2fe7481ca"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces Six Year Strategic Compute Collaboration with NVIDIA",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-six-year-strategic-compute-collaboration-with-nvidia"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "bdb828be96778bfaad1f36c6fcd444841d9bde359dd9bb525953a5120fdd96f2"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Reports Second Quarter 2026 Results",
+                "url": "https://sharonai.com/press-releases/sharon-ai-reports-second-quarter-2026-results"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:1478b613de028b7c1d9aaa99d726992de369b039974cfc7b23038bfcd125fdf9",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Reports Second Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-reports-second-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "6dbea86ffe8d70bc442b6d0e76803dadca1d57f752e454fbe72f73e8e779ba10"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Reports Second Quarter 2026 Results",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-reports-second-quarter-2026-results"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "503dd14988c8da84c568e848ead8b21343c9d029cd19e366140fc820ed9578ea"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": null,
+                "published": null,
+                "title": "Sharon AI Announces US$373m Five-Year AI Cloud Service Agreement",
+                "url": "https://sharonai.com/press-releases/sharon-ai-announces-us373m-five-year-ai-cloud-service-agreement"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "url:0951c910978a38c93211504dd2d289ee77724ae82064e312ac3919c84e631735",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces US$373m Five-Year AI Cloud Service Agreement",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-us373m-five-year-ai-cloud-service-agreement"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "71395424b95c4c4e9006e8c15b434c46b1191ddb1db0140ca0a88ba3bd1cc19c"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": null,
+                    "published": null,
+                    "title": "Sharon AI Announces US$373m Five-Year AI Cloud Service Agreement",
+                    "url": "https://sharonai.com/press-releases/sharon-ai-announces-us373m-five-year-ai-cloud-service-agreement"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "364eff8f19e493c383298b830e9992b84edcd8dad43e0fb44fef9ac79aaff039"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "424B3",
+                "published": "2026-11-25",
+                "title": "424B3 filed 2026-11-25",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/form424b3.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226054225",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "6e0f7f91d4b510e89a6a20d3b992c6aa1c694f848a2dd226e7251961582129ea"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054225/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "4ce72c0d4dd7856ed6f93a21bb7538150e43382a06832255ea01133ca327d927"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "424B3",
+                "published": "2026-11-25",
+                "title": "424B3 filed 2026-11-25",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226054224",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "28825de3442bfee6b7f1557994ca207442fd7756e5f33bf27d2e703a86a693ad"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "a5ecde9329e0a3c34bde19576ccaa1699c541a3a27b2b090fb50294245ff4aaa"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "424B3",
+                "published": "2026-11-25",
+                "title": "424B3 filed 2026-11-25",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/form424b3.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226054223",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "3be6eb8cce42b3fb162827d5af0b9312d5c24a5f5947d5ed3e7ca87241b8ecfb"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054223/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "8d2a983bc1300814183072f6a86628d04b1766129f90f37088e3a3dcf4e9f313"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "424B3",
+                "published": "2026-11-25",
+                "title": "424B3 filed 2026-11-25",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/form424b3.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226054222",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "fb25eb3b2e81660d320ceee348a5ceb8970d3cb5b9a2d33c58e8d5c11f4de67b"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "424B3",
+                    "published": "2026-11-25",
+                    "title": "424B3 filed 2026-11-25",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054222/form424b3.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "1ce2915f379e98ea65a3c5754b6153cb00cefeaca452d0314cd140d95a408c34"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "8-K",
+                "published": "2026-11-24",
+                "title": "8-K filed 2026-11-24",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/form8-k.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226054065",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "8-K",
+                    "published": "2026-11-24",
+                    "title": "8-K filed 2026-11-24",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/form8-k.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "8ab15dba18ce38b3192ec5c7fb45061af59427118be817d79baa3943806c7d5b"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "8-K",
+                    "published": "2026-11-24",
+                    "title": "8-K filed 2026-11-24",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/form8-k.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "c1ef2ede60d89ae8340b7738cb1bb204ff112abe9f19bbb717d43f48249d4dab"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "8-K",
+                "published": "2026-11-16",
+                "title": "8-K filed 2026-11-16",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/form8-k.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226052409",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "8-K",
+                    "published": "2026-11-16",
+                    "title": "8-K filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/form8-k.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "bb2d26902614492b2b4814fec2be2abddd0ce90af2ba957446dbcda62135492c"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "8-K",
+                    "published": "2026-11-16",
+                    "title": "8-K filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/form8-k.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "9b32c396bd4e90190e27536f1e4bcf8ef1c0b7ac6a14b95d32e2ceda5b72f073"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "earnings"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "10-Q",
+                "published": "2026-11-16",
+                "title": "10-Q filed 2026-11-16",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000149315226052382",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": "10-Q",
+                    "published": "2026-11-16",
+                    "title": "10-Q filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "cbe23fcf45f3b4b1f979b560b325c3114ecfff60391d9d1db9e2a6bf29a5e0e8"
+              },
+              {
+                "categories": [
+                  "earnings"
+                ],
+                "documents": [
+                  {
+                    "form": "10-Q",
+                    "published": "2026-11-16",
+                    "title": "10-Q filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+                ],
+                "revision_id": "6edec7b7b3ced3bbded2ad8f2c607cdcf7dd0d111767531ed3e9a43d91ae48be"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "SCHEDULE 13G/A",
+                "published": "2026-11-16",
+                "title": "SCHEDULE 13G/A filed 2026-11-16",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000110465926128608/xslSCHEDULE_13G_X02/primary_doc.xml"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000110465926128608",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "SCHEDULE 13G/A",
+                    "published": "2026-11-16",
+                    "title": "SCHEDULE 13G/A filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000110465926128608/xslSCHEDULE_13G_X02/primary_doc.xml"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "2bd2109732118ca527cbd273693463a76a24f43747fbe221c2c1115866784135"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "SCHEDULE 13G/A",
+                    "published": "2026-11-16",
+                    "title": "SCHEDULE 13G/A filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000110465926128608/xslSCHEDULE_13G_X02/primary_doc.xml"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "b563eea27907c99ab5aeefe800588ef8d3d455e17f0d5ae35e3b259183b39cd8"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          },
+          {
+            "categories": [
+              "unclassified"
+            ],
+            "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+            "documents": [
+              {
+                "form": "SCHEDULE 13G",
+                "published": "2026-11-16",
+                "title": "SCHEDULE 13G filed 2026-11-16",
+                "url": "https://www.sec.gov/Archives/edgar/data/2068385/000101143826000735/xslSCHEDULE_13G_X02/primary_doc.xml"
+              }
+            ],
+            "first_seen": "2026-11-26T10:25:11.450223+00:00",
+            "id": "sec:000101143826000735",
+            "impact": "unassessed",
+            "last_seen": "2026-11-26T10:25:11.450223+00:00",
+            "open_report_gaps": [
+              "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+            ],
+            "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+            "review_questions": [
+              "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+            ],
+            "revisions": [
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "SCHEDULE 13G",
+                    "published": "2026-11-16",
+                    "title": "SCHEDULE 13G filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000101143826000735/xslSCHEDULE_13G_X02/primary_doc.xml"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [],
+                "report_hash": "63e114b8a80b49f2df3f26473d826de36bbc95bb89d4924c13b5275dc518d7f8",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "70c83baf76c6b8aaf27db659f4a762ba9331f17712e78de1a822e85e515d4a85"
+              },
+              {
+                "categories": [
+                  "unclassified"
+                ],
+                "documents": [
+                  {
+                    "form": "SCHEDULE 13G",
+                    "published": "2026-11-16",
+                    "title": "SCHEDULE 13G filed 2026-11-16",
+                    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000101143826000735/xslSCHEDULE_13G_X02/primary_doc.xml"
+                  }
+                ],
+                "linked_report_hashes": [
+                  "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2"
+                ],
+                "observed_at": "2026-11-26T10:25:11.450223+00:00",
+                "open_report_gaps": [
+                  "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+                ],
+                "report_hash": "2750a9b06b0fddc4d55265193a85f8c7b4c0a5a4a81d3c0f39e63b4d9c6b20b2",
+                "review_questions": [
+                  "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+                ],
+                "revision_id": "558841bdb54755c0ee1ce310a2749ba618adfa50ada076ab37f620f473e8e407"
+              }
+            ],
+            "seen_this_run": true,
+            "status": "needs_review",
+            "ticker": "SHAZ"
+          }
+        ]
+      }
+    },
+    "report": {
+      "rating": "Under review",
+      "thesis": "September RPO and its disclosed conversion timetable are stronger evidence for revenue than November TCV. The much larger capital commitments make the financing terms and customer go-lives decisive for common equity.",
+      "conviction": "Low",
+      "target_12m": null,
+      "upside_pct": null,
+      "horizon": "12 months",
+      "catalysts": [
+        "December and January commissioning; check accepted GPU count and recognized revenue against run rate."
+      ],
+      "risks": [
+        "Project leverage and unresolved capex funding.",
+        "Share dilution from convertibles and customer-delivery credits."
+      ],
+      "invalidation": [
+        "January ARR or early recognition diverges materially from the timetable.",
+        "Project debt reprices or requires more parent equity than disclosed."
+      ],
+      "missing": [
+        "Drawn SPV amounts, per-project costs, verified January acceptance and RPO revisions."
+      ],
+      "sources": [
+        "q",
+        "spv",
+        "release"
+      ],
+      "as_of": "2026-11-26",
+      "kind": "Justin investment judgment",
+      "expected_return_pct": null
+    },
+    "watch_sources": {
+      "call-shaz-q2-2026-20261117": {
+        "id": "call-shaz-q2-2026-20261117",
+        "title": "SharonAI Holdings — Q2 2026 earnings call transcript",
+        "url": "https://www.roic.ai/quote/SHAZ/transcripts/2026-year/2-quarter",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "shaz",
+        "quarter_id": "shaz-2026-06-30",
+        "call_date": "2026-08-06",
+        "publisher": "Roic AI — earnings call transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-shaz-acceptance": {
+        "id": "watch-shaz-acceptance",
+        "url": "https://sharonai.com/press-releases/sharon-ai-successfully-delivers-ai-cloud-deployment-for-global-technology-customer/",
+        "title": "Sharon AI customer acceptance announcement",
+        "published_at": "2026-08-20",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q1-presentation": {
+        "id": "watch-shaz-q1-presentation",
+        "url": "https://sharonai.com/wp-content/uploads/2026/05/Sharon-AI-1Q26-Earnings-Call-Presentation-15-MAY-FINAL.pdf",
+        "title": "Sharon AI first quarter 2026 earnings presentation",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands; rounded",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-2026": {
+        "id": "watch-shaz-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036377/form10-q.htm",
+        "title": "SharonAI June 2026 Form 10-Q",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-release": {
+        "id": "watch-shaz-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036254/ex99-1.htm",
+        "title": "Sharon AI second quarter 2026 issuer release",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-2026": {
+        "id": "watch-shaz-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "title": "SharonAI September 2026 Form 10-Q",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-q3-calendar": {
+        "id": "watch-shaz-q3-calendar",
+        "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results/",
+        "title": "Sharon AI third quarter 2026 reporting announcement",
+        "published_at": "2026-11-02",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-release": {
+        "id": "watch-shaz-q3-release",
+        "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results/",
+        "title": "Sharon AI Q3 2026 results and operating update",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-facility": {
+        "id": "watch-shaz-facility",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
+        "title": "SharonAI subsidiary GPU financing facility",
+        "published_at": "2026-10-01",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

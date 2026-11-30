@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "AGPU",
+    "as_of": "2026-11-26",
+    "identity_and_actions": {
+      "ticker": "AGPU",
+      "cik": "0001446159",
+      "name": "Axe Compute Inc.",
+      "listing": "Nasdaq; US-dollar security for audited price pair",
+      "listed_security": "Common stock, $0.01 par",
+      "share_classes": "Listed common plus prefunded warrants/other warrants/options/SeriesBpreferred; prefunded economic claims cannot be omitted.",
+      "identity_status": "primary_document_verified",
+      "identity_sources": [
+        "agpu"
+      ],
+      "corporate_actions": [
+        {
+          "type": "reverse_split",
+          "effective_date": "2023-04-24",
+          "date_precision": "day",
+          "new_shares_per_old_share": 0.05,
+          "historical_unadjusted_price_multiplier": 20.0,
+          "description": "PredictiveOncology20 old→1 new; amendment filedApr19, effective/tradingApr24.",
+          "sources": [
+            "agpu-split2023"
+          ],
+          "status": "primary_verified"
+        },
+        {
+          "type": "reverse_split",
+          "effective_date": "2025-09-30",
+          "date_precision": "day",
+          "new_shares_per_old_share": 0.06666666666666667,
+          "historical_unadjusted_price_multiplier": 15.0,
+          "description": "15 old→1 new for trading September 30. Quarterly narrative says completedSep29; annual says effective00:01Sep30. Record trading date and avoid date conflation.",
+          "sources": [
+            "agpu"
+          ],
+          "status": "primary_verified"
+        },
+        {
+          "type": "name_change",
+          "effective_date": "2025-12-11",
+          "date_precision": "day",
+          "new_shares_per_old_share": null,
+          "historical_unadjusted_price_multiplier": null,
+          "description": "PredictiveOncology becameAxeCompute.",
+          "sources": [
+            "agpu-name"
+          ],
+          "status": "primary_verified"
+        },
+        {
+          "type": "ticker_change",
+          "effective_date": "2025-12-12",
+          "date_precision": "day",
+          "new_shares_per_old_share": null,
+          "historical_unadjusted_price_multiplier": null,
+          "description": "POAI→AGPU; same CIK, changed operating business.",
+          "sources": [
+            "agpu-name"
+          ],
+          "status": "primary_verified"
+        }
+      ],
+      "historical_action_coverage": "Selected verified events only; not a complete corporate-action history. No empty or absent split row means no historical split.",
+      "price_audit": {
+        "status": "provider_reported_endpoint_pair_verified",
+        "currency": "USD",
+        "method": "(November25 adjusted close / November18 adjusted close −1) ×100. Both displayed close and adjusted-close endpoints match; do not infer no corporate actions from this equality.",
+        "basis": "Provider says history is split-adjusted. This bounded audit does not independently certify exchange closes, dividend reinvestment or complete total-return adjustment methodology.",
+        "sources": [
+          "agpu-history"
+        ],
+        "checked_at": "2026-11-26"
+      },
+      "recent_screen": {
+        "checked_at": "2026-11-26",
+        "scope": "Q3 split/share notes andNov24proxy reviewed; selected historical 8-Ks verified. No continuous-monitoring or all-filings claim.",
+        "all_filings_reviewed": false,
+        "no_action_clearance": false
+      },
+      "capitalization_gaps": [
+        "Sep30common+prefunded21.370476M is historical partial, not current fully diluted.",
+        "OlderSkyline/PrecisionTherapeutics actions not exhaustively reconciled. Verified2023/2025 factors are not a lifetime cumulative factor.",
+        "Dec17plan vote is proposed reserve authorization, not an executed share split or current issuance."
+      ],
+      "audited_sessions": [
+        "2026-11-18",
+        "2026-11-25"
+      ]
+    },
+    "ownership": {
+      "status": "Historical partial economic common reconciled; current fully diluted count unavailable",
+      "common_prefunded_formula": "13.634097M+7.736379M=21.370476M atSeptember30",
+      "option_bridge": "1.322883M Sep30+0.100000M Oct15=1.422883M Nov6; grants subject to vesting, weighted strikes differ.",
+      "events": [
+        "Nov13 legal common13.650314M is16,217 aboveSep30; residual prefunded must be updated before combining.",
+        "Other Sep30 warrants1.592749M atweighted12.53 are distinct; treasury-stock dilution requires tranche prices/vesting.",
+        "79,246SeriesB preferred shares are not79,246 common; Q3 EPS contributes2 incremental common equivalents, not a rights reconciliation.",
+        "Nov2 consulting restricted-share awards total300,000USD value; verify counts and overlap with issued common.",
+        "Dec17 vote proposes+2M plan capacity and evergreen beginning2028; authorization is not current dilution."
+      ],
+      "sources": [
+        "q3",
+        "proxy",
+        "grant",
+        "consulting"
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "Axe Compute Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "published": "2026-11-17",
+        "period": "Quarter/nine months ended September 30, 2026; cover common dated November 13",
+        "last_verified_at": "2026-11-26"
+      },
+      "proxy": {
+        "title": "Definitive proxy: equity awards and beneficial ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm",
+        "published": "2026-11-24",
+        "period": "November 6 record date; December 17 proposed vote",
+        "last_verified_at": "2026-11-26"
+      },
+      "georgia": {
+        "title": "Georgia acquisition and five-year customer contract release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "published": "2026-10-05",
+        "period": "September 30 acquisition; amended forward five-year contract",
+        "last_verified_at": "2026-11-26"
+      },
+      "q1": {
+        "title": "Original Georgia deployment and quarterly revenue expectation",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "published": "2026-05-15",
+        "period": "Original 36-month contract; Q3 deployment target",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Q3 release and revised deployment roadmap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "published": "2026-11-17",
+        "period": "Q3 actual and Q4 2026/Q1 2027 forward roadmap",
+        "last_verified_at": "2026-11-26"
+      },
+      "grant": {
+        "title": "Issuer announcement of October 15 inducement option grants",
+        "url": "https://www.globenewswire.com/news-release/2026/10/21/3385953/0/en/axe-compute-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+        "published": "2026-10-21",
+        "period": "October 15, 2026 grant",
+        "last_verified_at": "2026-11-26"
+      },
+      "consulting": {
+        "title": "Director departure consulting compensation 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007036/f8k_110226.htm",
+        "published": "2026-11-02",
+        "period": "October 27 departures and subsequent agreements",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "StockAnalysis split-adjusted daily market history",
+        "url": "https://stockanalysis.com/stocks/agpu/history/",
+        "published": "2026-11-25",
+        "period": "November 25 16:00 EST closing snapshot; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-agpu-q2-2026-20261117": {
+        "id": "call-agpu-q2-2026-20261117",
+        "title": "Axe Compute — Q2 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/agpu/transcripts/673678-q2-2026/",
+        "published_at": "2026-08-17",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "agpu",
+        "quarter_id": "agpu-2026-06-30",
+        "call_date": "2026-08-17",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-agpu-georgia-ownership": {
+        "id": "watch-agpu-georgia-ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "title": "Axe Compute Georgia cluster ownership issuer release",
+        "published_at": "2026-10-05",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q1-release": {
+        "id": "watch-agpu-q1-release",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "title": "Axe Compute first quarter 2026 issuer release",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-2026": {
+        "id": "watch-agpu-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+        "title": "Axe Compute June 2026 Form 10-Q",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-release": {
+        "id": "watch-agpu-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005555/exh_991.htm",
+        "title": "Axe Compute second quarter 2026 issuer release",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q3-2026": {
+        "id": "watch-agpu-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "title": "Axe September 2026 Form 10-Q",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-agpu-q3-release": {
+        "id": "watch-agpu-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "title": "Axe Q3 2026 results, November 17",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      }
+    }
+  }
+}

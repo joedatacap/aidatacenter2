@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "AGPU",
+    "as_of": "2026-11-26",
+    "register": [
+      {
+        "customer": "Georgia: Duos Edge AI reseller; downstream Meta 1",
+        "description": "2,304 B300 GPU cluster. Axe owns GPU SPV; Duos owns/operates facility, bears five-year power/colocation and holds seller security. October direct Meta1 MSA termination removes direct recourse.",
+        "stage": "Issuer-reported energized/provisioned; customer acceptance pending at November17 observation",
+        "original_timing": "May15 disclosure: Q3 2026 go-live,36-month take-or-pay,approximately$21M quarterly revenue.",
+        "current_timing": "November17 roadmap: Q4 2026/Q1 2027 acceptance and service; five-year contract through2031.",
+        "recognition": "Technical readiness, acceptance, commencement, billing, GAAP revenue and common cash are separate gates. All Q3 sales were Access. Subsequent Build recognition not verified.",
+        "lifetime_value_m": 364.6,
+        "value_basis": "October5 issuer forward estimate; not current ARR or a new sum to add to portfolioTCV.",
+        "sources": [
+          "q1",
+          "georgia",
+          "q3",
+          "release"
+        ],
+        "conversion_case": [
+          {
+            "date": "2026-05-15",
+            "event": "Original36-month260M contract and Q3 go-live expectation disclosed.",
+            "state": "forward expectation",
+            "source": "q1"
+          },
+          {
+            "date": "2026-09-30",
+            "event": "GPU SPV acquisition;87.818M cash retires asset loan;42.9M seller face remains.",
+            "state": "issuer-reported transaction; disclosedOct5",
+            "source": "georgia"
+          },
+          {
+            "date": "2026-10-05",
+            "event": "Five-year364.6M lifetime expectation replaces old term; numerical margin still absent.",
+            "state": "amended commercial expectation",
+            "source": "georgia"
+          },
+          {
+            "date": "2026-11-17",
+            "event": "Energized/provisioned; acceptance underway and revisedQ4/Q1 roadmap.",
+            "state": "technical stage, not accepted revenue",
+            "source": "release"
+          }
+        ],
+        "next_evidence": "Dated customer acceptance and start; schedule of recognized revenue; contract-level margin and actual customer collection. Notice that customer advances are already funded obligations, not future cash to double count."
+      },
+      {
+        "customer": "Three July Build customers; identities not established",
+        "description": "More than2.8B signed contracts inUS/Europe; separate deployment schedules remain incomplete.",
+        "stage": "Signed; subsequent deployments progressing",
+        "original_timing": "July2026 signing",
+        "current_timing": "Q4 2026 into2027 roadmap",
+        "recognition": "No full portfolio conversion rate can be calculated from contract headlines; amount, timing, cancellations and acceptance required.",
+        "sources": [
+          "release",
+          "q3"
+        ]
+      }
+    ],
+    "previously_reviewed": [
+      {
+        "id": "agpu-georgia-term",
+        "label": "Georgia customer agreement",
+        "display": "Extended from three years to five years through 2031",
+        "status": "contracted",
+        "as_of": "2026-10-05",
+        "scope": "Georgia customer only",
+        "note": "Expected lifetime revenue is not recognized revenue. Duos continues to own and operate the facility and covers power/colocation under separate agreement.",
+        "source_ids": [
+          "watch-agpu-georgia-ownership"
+        ]
+      },
+      {
+        "id": "agpu-july-build",
+        "label": "Signed Build portfolio",
+        "display": "More than $2.8B July contracts; >$700M expected ARR upon full deployment",
+        "status": "contracted",
+        "as_of": "2026-11-17",
+        "scope": "Signed Build portfolio, United States and Europe",
+        "note": "Forward-looking TCV/annualized run rate, not recognized revenue or current ARR. Portfolio and individual Georgia contract may overlap; do not sum.",
+        "source_ids": [
+          "watch-agpu-q3-release",
+          "watch-agpu-q3-2026"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "agpu-georgia-delivery",
+        "label": "Georgia B300 cluster",
+        "project": "Columbus Georgia",
+        "status": "delayed",
+        "original_target": {
+          "as_of": "2026-05-15",
+          "expected_by": "2026-09-30",
+          "description": "Q3 2026 go-live target for 2,304 B300 cluster",
+          "source_ids": [
+            "watch-agpu-q1-release"
+          ]
+        },
+        "revisions": [
+          {
+            "as_of": "2026-10-05",
+            "description": "100% GPU SPV ownership, five-year customer term, facility remains with Duos",
+            "source_ids": [
+              "watch-agpu-georgia-ownership"
+            ]
+          },
+          {
+            "as_of": "2026-11-17",
+            "status": "delayed",
+            "description": "Georgia energized/provisioned but customer acceptance underway; no Q3 Build revenue. Service entry now in Q4 2026 / Q1 2027 roadmap versus original Q3 target.",
+            "source_ids": [
+              "watch-agpu-q3-release",
+              "watch-agpu-q3-2026"
+            ]
+          }
+        ],
+        "outcome": {
+          "as_of": "2026-11-17",
+          "status": "delayed",
+          "description": "Georgia energized/provisioned but customer acceptance underway; no Q3 Build revenue. Service entry now in Q4 2026 / Q1 2027 roadmap versus original Q3 target.",
+          "source_ids": [
+            "watch-agpu-q3-release",
+            "watch-agpu-q3-2026"
+          ]
+        },
+        "source_ids": [
+          "watch-agpu-q1-release",
+          "watch-agpu-georgia-ownership",
+          "watch-agpu-q3-release",
+          "watch-agpu-q3-2026"
+        ],
+        "note": "Timing revision supported by issuer deployment update; ownership is not customer acceptance."
+      }
+    ],
+    "sources": {
+      "q3": {
+        "title": "Axe Compute Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "published": "2026-11-17",
+        "period": "Quarter/nine months ended September 30, 2026; cover common dated November 13",
+        "last_verified_at": "2026-11-26"
+      },
+      "proxy": {
+        "title": "Definitive proxy: equity awards and beneficial ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm",
+        "published": "2026-11-24",
+        "period": "November 6 record date; December 17 proposed vote",
+        "last_verified_at": "2026-11-26"
+      },
+      "georgia": {
+        "title": "Georgia acquisition and five-year customer contract release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "published": "2026-10-05",
+        "period": "September 30 acquisition; amended forward five-year contract",
+        "last_verified_at": "2026-11-26"
+      },
+      "q1": {
+        "title": "Original Georgia deployment and quarterly revenue expectation",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "published": "2026-05-15",
+        "period": "Original 36-month contract; Q3 deployment target",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Q3 release and revised deployment roadmap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "published": "2026-11-17",
+        "period": "Q3 actual and Q4 2026/Q1 2027 forward roadmap",
+        "last_verified_at": "2026-11-26"
+      },
+      "grant": {
+        "title": "Issuer announcement of October 15 inducement option grants",
+        "url": "https://www.globenewswire.com/news-release/2026/10/21/3385953/0/en/axe-compute-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+        "published": "2026-10-21",
+        "period": "October 15, 2026 grant",
+        "last_verified_at": "2026-11-26"
+      },
+      "consulting": {
+        "title": "Director departure consulting compensation 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007036/f8k_110226.htm",
+        "published": "2026-11-02",
+        "period": "October 27 departures and subsequent agreements",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "StockAnalysis split-adjusted daily market history",
+        "url": "https://stockanalysis.com/stocks/agpu/history/",
+        "published": "2026-11-25",
+        "period": "November 25 16:00 EST closing snapshot; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-agpu-q2-2026-20261117": {
+        "id": "call-agpu-q2-2026-20261117",
+        "title": "Axe Compute — Q2 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/agpu/transcripts/673678-q2-2026/",
+        "published_at": "2026-08-17",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "agpu",
+        "quarter_id": "agpu-2026-06-30",
+        "call_date": "2026-08-17",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-agpu-georgia-ownership": {
+        "id": "watch-agpu-georgia-ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "title": "Axe Compute Georgia cluster ownership issuer release",
+        "published_at": "2026-10-05",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q1-release": {
+        "id": "watch-agpu-q1-release",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "title": "Axe Compute first quarter 2026 issuer release",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-2026": {
+        "id": "watch-agpu-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+        "title": "Axe Compute June 2026 Form 10-Q",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-release": {
+        "id": "watch-agpu-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005555/exh_991.htm",
+        "title": "Axe Compute second quarter 2026 issuer release",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q3-2026": {
+        "id": "watch-agpu-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "title": "Axe September 2026 Form 10-Q",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-agpu-q3-release": {
+        "id": "watch-agpu-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "title": "Axe Q3 2026 results, November 17",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      }
+    }
+  }
+}

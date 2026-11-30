@@ -1,0 +1,653 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "CRWV",
+    "as_of": "2026-11-26",
+    "bridge": {
+      "unit": "USD millions except ratios",
+      "economic_shares_used_for_ev_m": 556.125724,
+      "ev_exceptions": [],
+      "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+      "common_equity_m": 23674.27207068,
+      "economic_diluted_equity_m": null,
+      "enterprise_value_m": 67706.27207068,
+      "status": "mixed_date_basic_reference",
+      "partial_ev_m": 67706.27207068,
+      "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+      "ev_missing": [],
+      "input_periods": {
+        "price": {
+          "period": "2026-11-25 16:00 EST",
+          "source": "price",
+          "unit": "USD/share"
+        },
+        "common_shares": {
+          "period": "2026-10-30",
+          "source": "10q",
+          "unit": "million shares"
+        },
+        "diluted_shares": {
+          "period": "Current",
+          "source": "10q",
+          "unit": "million shares"
+        },
+        "cash": {
+          "period": "2026-09-30",
+          "source": "10q",
+          "unit": "USD million"
+        },
+        "debt": {
+          "period": "2026-09-30",
+          "source": "10q",
+          "unit": "USD million"
+        },
+        "preferred": {
+          "period": "2026-09-30",
+          "source": "10q",
+          "unit": "USD million"
+        },
+        "noncontrolling_interest": {
+          "period": "2026-09-30",
+          "source": "10q",
+          "unit": "USD million"
+        }
+      },
+      "ttm_m": {
+        "revenue": 9886,
+        "ebitda": 5175,
+        "net_income": -2527,
+        "fcf": -20421
+      },
+      "ev_revenue": 6.848702414594376,
+      "ev_ebitda": 13.083337598199034,
+      "pe": null,
+      "fcf_yield_pct": -86.25819598183509,
+      "forward": [
+        {
+          "year": 2027,
+          "period": "Calendar year ending December 31,2027",
+          "ev_revenue": 2.943750959594783,
+          "ev_ebitda": 5.210178689548288,
+          "partial_ev_revenue": 2.943750959594783,
+          "partial_ev_ebitda": 5.210178689548288
+        },
+        {
+          "year": 2028,
+          "period": "Calendar year ending December 31,2028",
+          "ev_revenue": 2.5656681514253235,
+          "ev_ebitda": 4.4235657783195235,
+          "partial_ev_revenue": 2.5656681514253235,
+          "partial_ev_ebitda": 4.4235657783195235
+        }
+      ]
+    },
+    "analysis": {
+      "method": "Independent normalized unlevered cash capitalization; no market-calibrated fair multiple",
+      "published_target": null,
+      "current_historical_claims_bridge": {
+        "status": "Dated basic-share EV proxy; not strict current fully diluted EV",
+        "preferred": 0,
+        "noncontrolling_interest": 0,
+        "excluded_net_financing_asset": 71,
+        "excluded_marketable_securities": 62,
+        "price": 42.57,
+        "basic_shares": 556.125724,
+        "debt_principal": 47505,
+        "finance_leases": 649,
+        "cash": 4122,
+        "equity_capitalization": 23674.27207068,
+        "enterprise_value": 67706.27207068,
+        "period_warning": "Mixed dates:Nov25 price/Oct30 shares/Sep30 debt and cash; not current fully diluted EV. Sep30 preferred0 explicitly verified; NCI0 reconciles balance sheet. NetDCSP financing asset71 and marketable securities62 excluded conservatively; contingent economic rights/current denominator remain unresolved."
+      },
+      "cases": [
+        {
+          "year": 2027,
+          "scenario": "bear",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.2,
+          "required_enterprise_return": 0.15,
+          "perpetual_growth": 0,
+          "implied_ev_adjusted_ebitda_multiple": 1.3333333333333335,
+          "enterprise_value": 13200.000000000002,
+          "debt_including_finance_leases": 75239.254855643,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 606.625724,
+          "raw_equity": -62039.254855643,
+          "equity": 0,
+          "per_share": 0.0,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 75797.48394474223,
+          "reverse_required_revenue": 137813.60717225858,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        },
+        {
+          "year": 2028,
+          "scenario": "bear",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.2,
+          "required_enterprise_return": 0.15,
+          "perpetual_growth": 0,
+          "implied_ev_adjusted_ebitda_multiple": 1.3333333333333335,
+          "enterprise_value": 14525.67466666667,
+          "debt_including_finance_leases": 97071.58062992111,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 622.125724,
+          "raw_equity": -82545.90596325444,
+          "equity": 0,
+          "per_share": 0.0,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 92666.60452545082,
+          "reverse_required_revenue": 174842.6500480204,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        },
+        {
+          "year": 2027,
+          "scenario": "base",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.35,
+          "required_enterprise_return": 0.12,
+          "perpetual_growth": 0.02,
+          "implied_ev_adjusted_ebitda_multiple": 3.5700000000000003,
+          "enterprise_value": 49266.00000000001,
+          "debt_including_finance_leases": 66785.84730762368,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 606.625724,
+          "raw_equity": -17519.847307623677,
+          "equity": 0,
+          "per_share": 0.0,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 25941.149685799348,
+          "reverse_required_revenue": 43235.24947633225,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        },
+        {
+          "year": 2028,
+          "scenario": "base",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.35,
+          "required_enterprise_return": 0.12,
+          "perpetual_growth": 0.02,
+          "implied_ev_adjusted_ebitda_multiple": 3.5700000000000003,
+          "enterprise_value": 57468.0512,
+          "debt_including_finance_leases": 84391.24715564564,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 622.125724,
+          "raw_equity": -26923.195955645642,
+          "equity": 0,
+          "per_share": 0.0,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 31057.46196815844,
+          "reverse_required_revenue": 50913.87207894826,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        },
+        {
+          "year": 2027,
+          "scenario": "bull",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.5,
+          "required_enterprise_return": 0.1,
+          "perpetual_growth": 0.03,
+          "implied_ev_adjusted_ebitda_multiple": 7.357142857142857,
+          "enterprise_value": 114035.71428571428,
+          "debt_including_finance_leases": 66430.58688102872,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 606.625724,
+          "raw_equity": 47605.127404685554,
+          "equity": 47605.127404685554,
+          "per_share": 78.47528636073065,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 12539.466168193418,
+          "reverse_required_revenue": 20224.945432570028,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        },
+        {
+          "year": 2028,
+          "scenario": "bull",
+          "status": "Independent normalized-cash sensitivity, NOT a published price target",
+          "normalized_unlevered_fcf_fraction_of_adjusted_ebitda": 0.5,
+          "required_enterprise_return": 0.1,
+          "perpetual_growth": 0.03,
+          "implied_ev_adjusted_ebitda_multiple": 7.357142857142857,
+          "enterprise_value": 139050.0,
+          "debt_including_finance_leases": 82348.53893366433,
+          "surplus_cash": 0,
+          "operating_cash_excluded": 3000.0,
+          "additional_claims_assumed": 0,
+          "scenario_shares": 622.125724,
+          "raw_equity": 56701.46106633567,
+          "equity": 56701.46106633567,
+          "per_share": 91.14148294941052,
+          "reverse_reference_price": 42.57,
+          "reverse_required_adjusted_ebitda": 14792.757612240977,
+          "reverse_required_revenue": 23480.56763847774,
+          "sources": [
+            "10q",
+            "q3",
+            "price"
+          ],
+          "method": "Multiple=normalized unlevered FCF/adjusted EBITDA×(1+g)/(required enterprise return−g). EV=year EBITDA×multiple; equity=EV−horizon debt+surplus cash−other claims; display floor0 separately. This is a stylized capitalization at horizon, not a DCF of explicit build-year cash flows. Reverse revenue=(42.57×scenario shares+horizon debt)/(multiple×scenario EBITDA margin); descriptive hurdle, not a market forecast."
+        }
+      ],
+      "limitations": [
+        "No terminal-value multiple is source-reported. Cash-conversion/return/growth assumptions must be challenged; no statistically calibrated scenario probabilities.",
+        "Future operating cash reserve is excluded from surplus cash in equity bridge; additional claims assumed0 only for illustration, not verified absent.",
+        "Year-end sensitivity values are not discounted toNovember26 present value and are not 12-month targets. Negative residual equity is floored atzero for display, not a bankruptcy forecast."
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "CoreWeave Q3 2026 results and non-GAAP reconciliation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "published": "2026-11-10",
+        "period": "Quarter and nine months ended September 30, 2026; FY2026 outlook",
+        "last_verified_at": "2026-11-26"
+      },
+      "10q": {
+        "title": "CoreWeave Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "period": "September 30 balance sheet; October 30 cover shares",
+        "last_verified_at": "2026-11-26"
+      },
+      "q425": {
+        "title": "CoreWeave 2025 fourth-quarter results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+        "published": "2026-02-26",
+        "period": "Quarter ended December 31, 2025",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "CRWV daily historical prices",
+        "url": "https://stockanalysis.com/stocks/crwv/history/",
+        "published": "2026-11-25",
+        "period": "November 25 completed session, 16:00 EST; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "pricing": {
+        "title": "New compute contracts at higher prices",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx",
+        "published": "2026-09-17",
+        "period": "Selected three-to-six-month Q3 contracts, not whole fleet",
+        "last_verified_at": "2026-11-26"
+      },
+      "loan55": {
+        "title": "DDTL 5.5 financing closed",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/",
+        "published": "2026-08-10",
+        "period": "Facility launch; September 30 draws in 10-Q",
+        "last_verified_at": "2026-11-26"
+      },
+      "conference": {
+        "title": "CFO UBS conference participation",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-2026-UBS-Global-Technology-and-AI-Conference/default.aspx",
+        "published": "2026-11-23",
+        "period": "December 1, 2026, 11:35 Eastern",
+        "last_verified_at": "2026-11-26"
+      },
+      "index": {
+        "title": "SEC submissions index",
+        "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+        "published": null,
+        "period": "Observed November 26; mutable index, not a dated filing",
+        "last_verified_at": "2026-11-26"
+      },
+      "underwriting-balance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: cash and claims",
+        "published": "2026-11-12",
+        "section": "p6 balance sheet; p12 cash reconciliation",
+        "excerpt": "Cash and cash equivalents | $ | 4,122 … Restricted cash and cash equivalents, current | 1,405 … Restricted cash and cash equivalents, non-current | 877",
+        "excerpt_note": "Selected table cells; whitespace normalized, omissions marked by ellipses.",
+        "period": "2026-09-30",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-cashflow": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: historical operating and investing cash",
+        "published": "2026-11-12",
+        "section": "p12 nine-month cash-flow statement and supplemental cash interest",
+        "excerpt": "Net cash provided by operating activities; Purchases of property and equipment and software; Deferred revenue",
+        "period": "2026-01-01/2026-09-30",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-customers": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: revenue, deferred revenue and concentration",
+        "published": "2026-11-12",
+        "section": "Note 2, pp16–18, Revenue, Deferred Revenue, Remaining Performance Obligations and Concentration",
+        "excerpt": "Revenue from contracts with customers; Remaining performance obligations; Deferred Revenue; Concentration",
+        "period": "Q3 and nine months ended2026-09-30; RPO recognition begins2026-10-01",
+        "unit": "USD millions; concentration percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-debt": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: principal, carrying values and amortization",
+        "published": "2026-11-12",
+        "section": "Note 10, pp30–34; p31 future-principal table; pp53–54 liquidity",
+        "excerpt": "Remaining portion of 2026 | $ | 2,433 … 2027 | 10,974 … Total | $ | 47,505",
+        "excerpt_note": "Future principal table cells; whitespace normalized, omissions marked by ellipses. Carrying-value reconciliation is a separate table in the cited section.",
+        "period": "2026-09-30; future principal maturities2026 onward",
+        "unit": "USD millions; annual interest rates",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-facilities": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: project recourse, draw conditions and cash sweep",
+        "published": "2026-11-12",
+        "section": "Note 10, pp31–34, Non-Recourse Debt, DDTL 4.0, 5.0 and 5.5; p52 liquidity footnote",
+        "excerpt": "These limited guarantees do not represent general guarantees of repayment of principal, interest or other ordinary debt service payments.",
+        "period": "2026-09-30 outstanding and available;2026-2027 draw/service terms",
+        "unit": "USD millions; annual interest rates; basis points where specified",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-converts": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: convertible notes",
+        "published": "2026-11-12",
+        "section": "Note 10, pp32–34, 2032 and 2033 Convertible Senior Notes; p30 principal table",
+        "excerpt": "2032 Convertible Senior Notes; 2033 Convertible Senior Notes",
+        "period": "Outstanding2026-09-30; April/September2026 issuances",
+        "unit": "USD millions in model; conversion shares perUSD1000 principal; per-shareUSD strikes; annual coupon decimals",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-convert2031": {
+        "url": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Prices-Upsized-2-25-Billion-Convertible-Senior-Notes-Offering/default.aspx",
+        "title": "CoreWeave 2031 convertible pricing",
+        "published": "2025-12-09",
+        "section": "Pricing release, conversion and settlement paragraphs",
+        "excerpt": "The initial conversion rate will be 9.2764 shares of CoreWeave’s Class A common stock per $1,000 principal amount of Notes",
+        "period": "2031 notes priced2025-12-09; subsequent outstanding balance2026-09-30 fromdebt source",
+        "unit": "USD; initial conversion shares perUSD1000 principal; model cash/shares millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-shares": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: basic shares and equity overhang",
+        "published": "2026-11-12",
+        "section": "Cover, October30 shares; Note11, Equity Distribution Agreement:35million shares remaining at September30, maximum2% fee; Note13 EPS exclusions",
+        "excerpt": "465,847,732 shares of Class A common stock, 90,277,992 shares of Class B common stock",
+        "period": "Basic shares2026-10-30; ATM checkpoint2026-09-30",
+        "unit": "Actual shares in cover excerpt; model shares millions; ATM fee percent",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-leases": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: lease commitments and customer-supplier offset",
+        "published": "2026-11-12",
+        "section": "Note 8 pp26–29, maturities and uncommenced leases; p6 balance sheet; pp53–54 commitments",
+        "excerpt": "Finance lease liabilities, current; Finance lease liabilities, non-current; Operating lease liabilities, current",
+        "period": "2026-09-30 balance; remaining2026 andFY2027 cash maturities; future commitments",
+        "unit": "USD millions",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-guidance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release",
+        "published": "2026-11-10",
+        "section": "Financial highlights, FY2026 outlook and non-GAAP reconciliation",
+        "excerpt": "Revenue; Adjusted EBITDA; Capital expenditures; Adjusted operating income; Interest expense",
+        "period": "Q3 and nine months2026; FY2026 outlook; December2026 exitARR",
+        "unit": "USD millions; annualized run-rate for exitARR; powerGW where stated",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-call": {
+        "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+        "title": "CoreWeave Q3 2026 issuer-hosted earnings call transcript",
+        "published": "2026-11-11",
+        "section": "PDF pp2–3, CEO financing, prepayments and GPU renewal discussion; call held November10",
+        "excerpt": "In the next three months alone, we will collect approximately $9 billion in prepayments and deposits from signed customer contracts.",
+        "period": "Call held2026-11-10; prospective receipts nextthree months;2027-2028 renewals",
+        "unit": "USD billions in quoted passage; modelUSD millions; GPU units andGW only where specifically disclosed",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-quote": {
+        "url": "https://stockanalysis.com/stocks/crwv/history/",
+        "title": "Stock Analysis: CRWV historical quote observation",
+        "published": "2026-11-25",
+        "section": "Single November25 regular-session closing observation; displayed close time4:00PM EST",
+        "rights_note": "Single attributed dated observation under the existing repository source audit; no price-series archive, feed, or broad redistribution license implied.",
+        "period": "2026-11-25 regular-session close",
+        "unit": "USD perClassA common share",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2031": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000105/exhibit41-indenture.htm",
+        "title": "CoreWeave 2031 convertible indenture",
+        "published": "2025-12-11",
+        "section": "Section13.01(b)(iv), conversion privilege; Section15.01 redemption",
+        "excerpt": "greater than or equal to 130% of the Conversion Price on each applicable Trading Day.",
+        "period": "2031 notes issued2025-12-11; contingent conversion through2031",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2032": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000164/ex43.htm",
+        "title": "CoreWeave 2032 convertible indenture",
+        "published": "2026-04-14",
+        "section": "Section13.01(b)(iii), conversion privilege; Section15.01 redemption",
+        "excerpt": "at least 20 Trading Days (whether or not consecutive) during the period of 30 consecutive Trading Days",
+        "period": "2032 notes issued2026-04-14; contingent conversion through2032",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-indenture2033": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/ex41-indenture.htm",
+        "title": "CoreWeave 2033 convertible indenture",
+        "published": "2026-09-22",
+        "section": "Section13.01(b)(iii), prior-quarter price test;13.02 settlement;15.01 redemption",
+        "excerpt": "during any fiscal quarter commencing after the fiscal quarter ending on December 31, 2026 (and only during such fiscal quarter)",
+        "period": "2033 notes issued2026-09-22; contingent conversion through2033",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-dcsp": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 Form 10-Q: DCSP net settlement and VIE exposure",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions",
+        "section": "Note 10, pp37–38, DCSP Financing Arrangements; ASC210 offset paragraph",
+        "excerpt": "the gross amount of the DCSP Note Receivable was $300 million, which is presented net of the financing obligation and finance lease of $229 million.",
+        "last_verified_at": "2026-11-27"
+      }
+    },
+    "watch_sources": {
+      "call-crwv-q3-2026-20261117": {
+        "id": "call-crwv-q3-2026-20261117",
+        "title": "CoreWeave — Q3 2026 earnings call transcript",
+        "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+        "published_at": "2026-11-11",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "crwv",
+        "quarter_id": "crwv-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "CoreWeave investor relations — proofread transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "crwv-q3-2026": {
+        "id": "crwv-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release, SEC 8-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "crwv-selected-note": {
+        "id": "crwv-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000291/crwv-20260618.htm",
+        "title": "CoreWeave June 18 2026 Form 8-K, 9.625% senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-18",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "deep-cloud-crwv-q2-note": {
+        "id": "deep-cloud-crwv-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/R16.htm",
+        "title": "Primary financing disclosure: crwv-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions for monetary amounts; rates are percentages"
+      },
+      "deep-cloud-crwv-q3-release": {
+        "id": "deep-cloud-crwv-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 earnings release, SEC 8-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "deep-cloud-crwv-selected-issue": {
+        "id": "deep-cloud-crwv-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000291/crwv-20260618.htm",
+        "title": "CoreWeave June 18 2026 Form 8-K, 9.625% senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-18",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "liquidity-crwv-snapshot": {
+        "id": "liquidity-crwv-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CRWV liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected balance-sheet rows: September 30, 2026 first; December 31, 2025 second. Separate passages are marked with an ellipsis."
+      },
+      "rate-crwv-ddtl55": {
+        "id": "rate-crwv-ddtl55",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+        "title": "Financing rate reference: CRWV-DDTL55",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-10",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Term SOFR (subject to a 0.00% floor) plus an applicable margin of 5.50% per annum"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-crwv-q": {
+        "id": "v2-crwv-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "title": "CoreWeave Q3 2026 10-Q — notes 3 and 10",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-crwv-release": {
+        "id": "v2-crwv-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "CoreWeave Q3 2026 results",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-crwv-2025q4": {
+        "id": "watch-crwv-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+        "title": "Watch Crwv 2025Q4",
+        "published_at": "2026-02-26",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q1": {
+        "id": "watch-crwv-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000220/coreweave1q26earningspress.htm",
+        "title": "Watch Crwv 2026Q1",
+        "published_at": "2026-05-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q2": {
+        "id": "watch-crwv-2026q2",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx",
+        "title": "Watch Crwv 2026Q2",
+        "published_at": "2026-08-11",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-2026q3": {
+        "id": "watch-crwv-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "title": "Watch Crwv 2026Q3",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-crwv-q2-outlook": {
+        "id": "watch-crwv-q2-outlook",
+        "url": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q2/CoreWeave-Q2-26-Earnings-Outlook-Presentation.pdf",
+        "title": "CoreWeave Q2 2026 Outlook Presentation — August 11, 2026",
+        "published_at": "2026-08-11",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD; issuer guidance",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-crwv-apr-issue": {
+        "id": "deep-cloud-crwv-apr-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000164/crwv-20260409.htm",
+        "title": "Primary financing disclosure: crwv-apr-issue",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-04-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      }
+    }
+  }
+}

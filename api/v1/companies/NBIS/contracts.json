@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "NBIS",
+    "as_of": "2026-11-26",
+    "register": [
+      {
+        "customer": "Microsoft",
+        "description": "Approximately17.4B five-year tranche agreement; optional extra capacity separate.",
+        "stage": "Partially delivered",
+        "original_timing": "2025–2026 tranche deployments",
+        "current_timing": "November12: more than half expected by YE2026; remaining New Jersey tranches Q2 2027.",
+        "recognition": "Service-period recognition on delivered available capacity; take-or-pay utilization does not waive availability/delivery obligations. Service credits and tranche termination rights apply.",
+        "sources": [
+          "annual",
+          "letter"
+        ]
+      },
+      {
+        "customer": "Meta",
+        "description": "2026 agreement12B dedicated + up-to15B unsold-capacity backstop over five years; older approximately2.9B contract separate.",
+        "stage": "2027 dedicated buildout planned",
+        "original_timing": "First-half2027 tranches",
+        "current_timing": "Dedicated capacity starts early2027; not yet all revenue-producing.",
+        "recognition": "Do not add backstop revenue to third-party revenue on the same capacity. Annualizing27B/5 as guaranteed annual sales is wrong.",
+        "sources": [
+          "annual",
+          "meta"
+        ]
+      },
+      {
+        "customer": "AI cloud portfolio",
+        "description": "New Q3 agreements >25M ACV/MW weighted average; selected comparable payback19months.",
+        "stage": "Mix of deployed/contracted future services",
+        "original_timing": "Contract-specific",
+        "current_timing": "Delivery-dependent",
+        "recognition": "Contract value/prepayment is not recognized revenue; selected cohort economics do not prove fleet-wide returns.",
+        "sources": [
+          "letter"
+        ]
+      }
+    ],
+    "previously_reviewed": [
+      {
+        "label": "Prepayments on new deals",
+        "display": ">90% of Q3 signed contract value carried a prepayment",
+        "scope": "New Q3 agreements, not recognized revenue concentration",
+        "source_ids": [
+          "v2-nbis-letter"
+        ],
+        "as_of": "2026-09-30",
+        "status": "reported",
+        "note": "Top-customer revenue percentage and cancellation terms are not established here.",
+        "id": "nbis-contracts-0"
+      },
+      {
+        "label": "Selected new customers",
+        "display": "Databricks, Datadog and Snowflake",
+        "scope": "Company-reported cloud agreements",
+        "source_ids": [
+          "v2-nbis-letter"
+        ],
+        "as_of": "2026-09-30",
+        "status": "reported",
+        "note": "",
+        "id": "nbis-contracts-1"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "nbis-arr-revision",
+        "label": "ARR target timing",
+        "display": "December target now expected in February",
+        "scope": "Nebius AI Cloud operating ARR, not recognized revenue",
+        "as_of": "2026-11-12",
+        "source_ids": [
+          "watch-nbis-letter"
+        ],
+        "status": "reported",
+        "note": "The November letter reports the revision retrospectively. Original separately dated target evidence remains a gap; no met/missed verdict.",
+        "classification": "revised",
+        "original": {
+          "target_window": "December 2026",
+          "status": "historical_target_reported_in_revision"
+        },
+        "revisions": [
+          {
+            "as_of": "2026-11-12",
+            "target_window": "February 2027",
+            "source_ids": [
+              "watch-nbis-letter"
+            ]
+          }
+        ],
+        "outcome": null
+      }
+    ],
+    "sources": {
+      "q3": {
+        "title": "Q3 2026 earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "published": "2026-11-12",
+        "period": "Quarter and nine months ended September 30, 2026",
+        "last_verified_at": "2026-11-26"
+      },
+      "notes": {
+        "title": "September 30 detailed consolidated financial statements",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "published": null,
+        "period": "September 30, 2026; retrieved November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "letter": {
+        "title": "Q3 2026 shareholder letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "published": "2026-11-12",
+        "period": "Q3 results; 2027 outlook",
+        "last_verified_at": "2026-11-26"
+      },
+      "annual": {
+        "title": "2025 Form 20-F; material contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+        "published": "2026-04-30",
+        "period": "2025 with subsequent events",
+        "last_verified_at": "2026-11-26"
+      },
+      "meta": {
+        "title": "Meta dedicated capacity and unsold-capacity backstop",
+        "url": "https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta",
+        "published": "2026-03-16",
+        "period": "Five-year contracts; delivery starts 2027",
+        "last_verified_at": "2026-11-26"
+      },
+      "citi": {
+        "title": "Citi senior secured facility",
+        "url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi",
+        "published": "2026-10-22",
+        "period": "364-day facility announced October 22",
+        "last_verified_at": "2026-11-26"
+      },
+      "market": {
+        "title": "Dated regular-session stock quote",
+        "url": "https://stockanalysis.com/stocks/nbis/",
+        "published": "2026-11-25",
+        "period": "November 25, 16:00 EST close; retrieved November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "underwriting-balance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius September 2026 consolidated financial statements — balance sheet",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "F-2, condensed consolidated balance sheets; F-8 cash reconciliation",
+        "locator": "F-2, condensed consolidated balance sheets; F-8 cash reconciliation",
+        "excerpt": "Unrestricted cash 7,425.6; restricted cash 1,215.5; balance-sheet debt 14,190.8. Restricted cash is separate, not subtracted from unrestricted cash twice.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-cashflow": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius September 2026 consolidated financial statements — cash flows",
+        "published": "2026-11-12",
+        "period": "Nine months ended 2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "F-7–F-8, condensed consolidated cash-flow statement",
+        "locator": "F-7–F-8, condensed consolidated cash-flow statement",
+        "excerpt": "Operating cash 4,231.1 includes deferred-revenue movement 7,829.0; purchases of PP&E/intangibles 15,430.7. Other investing advances are separately classified.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-customer": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 4 — deferred revenue, RPO and construction VIEs",
+        "published": "2026-11-12",
+        "period": "2026-09-30 and October 1 subsequent advance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 4, F-20–F-21, VIEs, Deferred Revenue and Remaining performance obligations",
+        "locator": "Note 4, F-20–F-21, VIEs, Deferred Revenue and Remaining performance obligations",
+        "excerpt": "Deferred revenue 9,409.2 versus 1,577.5 at December 31;9M increase 7,831.7;217.5 of opening deferred revenue recognized. October 1 additional construction-VIE note advance 230.6; up to 662.2 additional advances discretionary.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-debt": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 12 — debt principal, carrying values and secured-loan terms",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 12, F-30–F-34, September 30 debt table and Term Loan Facility",
+        "locator": "Note 12, F-30–F-34, September 30 debt table and Term Loan Facility",
+        "excerpt": "Principal/redemption table 16,478.0 versus carrying 14,162.8. Balance-sheet current debt 187.5 differs from Note 12 current 159.5 by 28.0. Secured loan monthly amortization; minimum DSCR 1.15, liquidity covenant,80–100% hedge requirement.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-converts": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 12 — convertible original principal, accretion and conversion",
+        "published": "2026-11-12",
+        "period": "Outstanding 2026-09-30; August/March 2026 issuance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 12, F-31–F-34, Convertible Notes, August 2026, March 2026 and June 2025 exchange",
+        "locator": "Note 12, F-31–F-34, Convertible Notes, August 2026, March 2026 and June 2025 exchange",
+        "excerpt": "August notes gross 5,750, initial purchaser discount 71.9, net 5,678.1; total issuance costs 72.4 includes additional 0.5. June-note exchange 800 original principal for 15.770124M shares was noncash and already in opening shares. Coupons and conversion use original principal, not accreted maturity face.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-awards": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Notes 13–14 — share awards and economic capital",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "shares; USD/share; USD millions for proceeds",
+        "section": "Notes 13–14, F-35–F-37, parent share-option/RSU tables and Pre-Funded Warrants",
+        "locator": "Notes 13–14, F-35–F-37, parent share-option/RSU tables and Pre-Funded Warrants",
+        "excerpt": "Parent options 6,735,333 at weighted exercise $90.18; unvestedRSUs 5,493,478. Economic ordinary shares 292,902,405 plus 21,065,936 prefunded warrants with $0.0001 strike; treasury shares excluded. Avride awards are subsidiary claims, not parent shares.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-letter": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Nebius Q3 2026 shareholder letter — capacity, funding and outlook",
+        "published": "2026-11-12",
+        "period": "FY2026 and preliminary FY2027 guidance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Financial update / Capital requirements and 2026/2027 guidance",
+        "locator": "Financial update / Capital requirements and 2026/2027 guidance",
+        "excerpt": "2027 revenue 12–13B; capex 40–45B; prepayments 17–20B;75–85% capex expected covered by advances plus asset-backed financing. 2026 capex approximately 27B. $7B February ARR milestone and remaining New Jersey deliveriesQ 22027 are expectations, not actual revenue.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-citi": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
+        "title": "Nebius Form 6-K reporting Citi senior secured bridge terms",
+        "published": "2026-10-22",
+        "period": "6-K filed October 22, 2026: signed October 17, 2026, maturity October 16, 2027",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Credit Facility; compare Q3 Subsequent Events, F-41",
+        "locator": "Credit Facility, first, third and fifth paragraphs; Q3 F-41",
+        "excerpt": "The 6-K provides explicit dates. F-41 later describes October 22 signing and a 364-day term. Timing of draws is unverified. Principal up to $3.5B; initial SOFR + 275bp steps up 25bp per 90 days to 350bp. Parent and two subsidiaries are co-borrowers, with substantially all borrower assets securing obligations subject to exceptions.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-annual": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+        "title": "Nebius 2025 Form 20-F — June/September 2025 convertibles",
+        "published": "2026-04-30",
+        "period": "2025 contractual debt terms",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Debt note — June 2025 and September 2025 convertible notes",
+        "locator": "Debt note — June 2025 and September 2025 convertible notes",
+        "excerpt": "June conversion 19.4363 shares per $1,000 original principal. Original principal remaining after August 2026 exchange 87.5 each series; September 2025 original principal 1,581.25 per series. Initial conversion rules subject to eligibility, accretion and anti-dilution.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-sept25": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089203/tm2525502d2_fwp.htm",
+        "title": "Nebius September 2025 convertible pricing prospectus",
+        "published": "2025-09-10",
+        "period": "September 2025 notes due 2030/2032",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Pricing release conversion/coupon/accretion paragraphs",
+        "locator": "Pricing release conversion/coupon/accretion paragraphs",
+        "excerpt": "Both series conversion 7.2072 shares per $1,000 original principal; coupons 1%/2.75% of original principal. Maturity principal 115% of original; conversion shares are not increased for accretion.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-quote": {
+        "url": "https://stockanalysis.com/stocks/nbis/",
+        "title": "NBIS dated regular-session stock observation",
+        "published": "2026-11-25",
+        "period": "2026-11-25T 21:00:00Z regular-session close",
+        "unit": "USD/share",
+        "section": "Page header, At close: Nov 25,2026,4:00PMEST",
+        "locator": "Page header, At close: Nov 25,2026,4:00PMEST",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-filing-cover": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/0001104659-26-126238-index.htm",
+        "title": "Nebius detailed September statements — filing identity",
+        "published": "2026-11-12",
+        "period": "November 12,2026 Form 6-K",
+        "unit": "USD millions unless otherwise specified",
+        "section": "SEC accession index: filed 2026-11-12; accepted 2026-11-12 16:10:13 Eastern; detailed statements Exhibit 99.2",
+        "locator": "SEC filing cover and accession-directory timestamp 2026-11-12 16:10:13",
+        "excerpt": "Accession 0001104659-26-126238 contains the detailed quarterly statements; publication date November 12 verified against primary SEC accession directory.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-assumptions": {
+        "url": "https://github.com/joedatacap/aidatacenter2/blob/12e9c1e13acd2f17ceedac26ef9d6c8db550e899/neocloud/data/equity/nbis.json",
+        "title": "Justin analyst assumptions; linked immutable operating-model baseline",
+        "published": "2026-11-27",
+        "period": "Scenario cash periods through 2027-11-27; operating anchorFY 2027",
+        "unit": "USD millions; shares millions; decimal rates; USD/share",
+        "section": "Baseline FY2027 scenarios at commit 12e9c1e; new financing, timing and valuation assumptions are authored explicitly in this report’s cases and operating_assumptions, not claimed as issuer facts.",
+        "locator": "Baseline FY2027 scenarios at commit 12e9c1e; new financing, timing and valuation assumptions are authored explicitly in this report’s cases and operating_assumptions, not claimed as issuer facts.",
+        "excerpt": "The linked committed baseline supports the inherited MW, revenue, cost and prepayment assumptions. New timing allocations, funding access, issue terms, valuation multiples, minimum cash and future awards are independent analyst assumptions recorded in this report; the baseline does not establish these as reported facts.",
+        "local_record": "neocloud/data/underwriting/nbis.json",
+        "verification": "Baseline file verified in local git object 12e9c1e13acd2f17ceedac26ef9d6c8db550e899; new assumptions reproduce from this review record. GitHub connector retrieval required an unavailable link_id, so no live browser verification of the immutable URL is claimed.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-stakes": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Notes 5–6 — nonmarketable investments and measurement",
+        "published": "2026-11-12",
+        "period": "2026-09-30 carrying values; January16 measurement event",
+        "unit": "USD millions",
+        "section": "Note 5, F-23, nonmarketable equity table; Note 6, F-26, ClickHouse measurement inputs",
+        "locator": "ClickHouse1,517.7; Toloka preferred83.7; other2.5; total1,603.9. ClickHouse mark uses January2026 financing and a lack-of-marketability adjustment.",
+        "excerpt": "Nonmarketable investments total $1,603.9M. The ClickHouse measurement is based on an earlier observable financing transaction, not a liquid November quote; carrying amounts are not cash available for construction.",
+        "last_verified_at": "2026-11-27"
+      }
+    },
+    "watch_sources": {
+      "call-nbis-q3-2026-20261117": {
+        "id": "call-nbis-q3-2026-20261117",
+        "title": "Nebius Group — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/nbis/transcripts/731219-q3-2026/",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "nbis",
+        "quarter_id": "nbis-2026-09-30",
+        "call_date": "2026-11-12",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-nbis-mar2026-pricing": {
+        "id": "deep-cloud-nbis-mar2026-pricing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_ex99-1.htm",
+        "title": "Primary financing disclosure: nbis-mar2026-pricing",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-17",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-cloud-nbis-q2": {
+        "id": "deep-cloud-nbis-q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Nebius June 30 2026 consolidated financial statements, SEC 6-K Exhibit 99.2",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "liquidity-nbis-snapshot": {
+        "id": "liquidity-nbis-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "NBIS liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected cash-flow rows: June 30, 2025 first; June 30, 2026 second. Separate passages are marked with an ellipsis."
+      },
+      "nbis-q2-2026": {
+        "id": "nbis-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Nebius June 30 2026 consolidated financial statements, SEC 6-K Exhibit 99.2",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "nbis-selected-note": {
+        "id": "nbis-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+        "title": "Nebius August 24 2026 offering close, SEC 6-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-24",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "rate-nbis-jun2029-effective": {
+        "id": "rate-nbis-jun2029-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Financing rate reference: NBIS-Jun2029-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Notes due June 2029 June 2029 2.00% 7.06% 587.5 (74.0) (9.4) 504.1"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-nbis-letter": {
+        "id": "v2-nbis-letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Nebius Q3 2026 shareholder letter",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-nbis-q3": {
+        "id": "v2-nbis-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "title": "Nebius Q3 2026 results and balance sheet",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-nbis-2025q4": {
+        "id": "watch-nbis-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+        "title": "Watch Nbis 2025Q4",
+        "published_at": "2026-02-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q1": {
+        "id": "watch-nbis-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q1",
+        "published_at": "2026-05-13",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q2": {
+        "id": "watch-nbis-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q2",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q3": {
+        "id": "watch-nbis-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q3",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-letter": {
+        "id": "watch-nbis-letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Watch Nbis Letter",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD; management outlook",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-nbis-jun2025-issue": {
+        "id": "deep-cloud-nbis-jun2025-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925056817/tm2517269d1_6k.htm",
+        "title": "Primary financing disclosure: nbis-jun2025-issue",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-06-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-nbis-sep2025-release": {
+        "id": "deep-cloud-nbis-sep2025-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex99-1.htm",
+        "title": "Primary financing disclosure: nbis-sep2025-release",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-cloud-nbis-sep2025-note": {
+        "id": "deep-cloud-nbis-sep2025-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex4-1.htm",
+        "title": "Primary financing disclosure: nbis-sep2025-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "independent-nbis-2032-indenture": {
+        "id": "independent-nbis-2032-indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex4-3.htm",
+        "title": "Nebius 2.75% 2032 original indenture — exact issue and maturity dates",
+        "publisher": "SEC / issuer indenture",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "contractual dates"
+      },
+      "deep-cloud-nbis-aug-issue": {
+        "id": "deep-cloud-nbis-aug-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+        "title": "Nebius August 24 2026 offering close, SEC 6-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-24",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-nbis-jun2029-coupon": {
+        "id": "rate-nbis-jun2029-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Financing rate reference: NBIS-Jun2029-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Notes due June 2029 June 2029 2.00% 7.06% 587.5 (74.0) (9.4) 504.1"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

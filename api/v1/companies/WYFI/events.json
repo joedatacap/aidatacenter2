@@ -1,0 +1,2072 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WYFI",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "wyfi-next",
+        "label": "Next report date",
+        "display": "Not announced in reviewed sources",
+        "status": "not_disclosed",
+        "as_of": "2026-11-16",
+        "scope": "Issuer reporting calendar",
+        "note": "Next dated earnings catalyst not verified. Watch NC-1 financing funding conditions and NC-2/NC-3 planning; no fabricated event date.",
+        "source_ids": [
+          "watch-wyfi-q3-release"
+        ]
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "partial",
+      "ticker": "WYFI",
+      "status": "source_access_incomplete",
+      "checked_at": "2026-11-24T05:39:36Z",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0002042022.json",
+          "result": "SEC submissions read 2026-11-24T05:39:26 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://www.whitefiber.com/investors",
+          "result": "The hub now links to Q3 FY2026 results, webcast and Form 10-Q. The results were released November 10."
+        },
+        {
+          "url": "https://www.whitefiber.com/investors-news",
+          "result": "The release list rendered placeholder entries."
+        },
+        {
+          "url": "https://www.prnewswire.com/news/whitefiber%2C-inc./",
+          "result": "Issuer-distributed feed checked. Latest release listed was November 10."
+        },
+        {
+          "url": "https://www.whitefiber.com/events",
+          "result": "Historical events were still displayed on the calendar."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "The issuer news list and calendar did not provide reliable current coverage.",
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "WYFI",
+          "status": "source_access_incomplete",
+          "checked_at": "2026-11-23T05:28:44.714525+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0002042022.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. No subsequent filing was listed."
+            },
+            {
+              "url": "https://www.whitefiber.com/investors",
+              "result": "The investor hub still featured second-quarter results despite the filed third-quarter report."
+            },
+            {
+              "url": "https://www.whitefiber.com/investors-news",
+              "result": "The press-release list showed placeholders, and the linked investor room was inaccessible during the check."
+            },
+            {
+              "url": "https://www.whitefiber.com/events",
+              "result": "The listed November conference dates belong to 2025, not the current review period."
+            },
+            {
+              "url": "https://www.whitefiber.com/blog/active-active-disaster-recovery",
+              "result": "The November 18 technical article describes 512 H200 GPUs across two Continuum sites and dates commercial availability to September 23. It reports existing operations, with no incremental delivery verified."
+            },
+            {
+              "url": "https://www.prnewswire.com/news/whitefiber%2C-inc./",
+              "result": "Checked the company’s distributed press releases. The latest item listed was November 10 quarterly results. The November 18 company blog describes an existing service."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources.",
+            "The SEC index was available. The issuer news list and investor room did not provide a current complete release list."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "Acceptance and first draw under NC-1 loan.",
+      "Sydney service target Q1 2027."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Investors",
+              "url": "https://www.whitefiber.com/investors"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f926ddb12dfc2a38f01bfc3a624127872f7335d3fe0084d3bb7bd1de05e3d04d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investors",
+                  "url": "https://www.whitefiber.com/investors"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "02e039d2a4cbae650b9b788e8cf128a21e63c451f27707e965a3e6cdddb420da"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investors",
+                  "url": "https://www.whitefiber.com/investors"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ebb46495d412cc9b758cef673fa8fd04431a1600bf3ed190081102ecbf351bff"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Enterprise Colocation",
+              "url": "https://www.whitefiber.com/data-center/enterprise-colocation"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f17233d9e4c3cc9bf91c345275d338bbbd2e6c0b69911dece7e86a93037cfc77",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Enterprise Colocation",
+                  "url": "https://www.whitefiber.com/data-center/enterprise-colocation"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "277ae27d13766127abe8584ec8b2ebc12080fa42d5244f35ca67b3161af22eff"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Enterprise Colocation",
+                  "url": "https://www.whitefiber.com/data-center/enterprise-colocation"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9b432473c0833a67d42d902909cd3cd05663b5b7f2ed1cc380f8b40587c17a57"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Private AI",
+              "url": "https://www.whitefiber.com/private-ai"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:dfa4291f2746cd5631ab4c8844a014d45759988bfe22f952c8bb6cd1f5808620",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Private AI",
+                  "url": "https://www.whitefiber.com/private-ai"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e492de512be606ba6a383ad7e9e9756ecaa48a41b4fa6598d2246ee57b07ff30"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Private AI",
+                  "url": "https://www.whitefiber.com/private-ai"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3ddfe30bb377c5aff25b7d03955b8b31637ff827711e72974df79d197af3d117"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Investor’s FAQ",
+              "url": "https://www.whitefiber.com/investor-faq"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ca8d5d1d0847e39e7447670fc458ee58b0381351082c597886d72cab85f0f1fd",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investor’s FAQ",
+                  "url": "https://www.whitefiber.com/investor-faq"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "86a75156b77df3b47a2dbd53b241163311b305c02c2dcf58d8154363729ea3dd"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investor’s FAQ",
+                  "url": "https://www.whitefiber.com/investor-faq"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8c59df7599c5218fd2ff3816801f520f47407e68cb0db54455c3ae663ed31489"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "MTL-3",
+              "url": "https://www.whitefiber.com/mtl-3"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:bdeb466e53c9bafbf035343c01f55321d17917c9cf9b9cf118d72819fb177994",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "MTL-3",
+                  "url": "https://www.whitefiber.com/mtl-3"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "11928ab6192ce859bcdf35d99ce38001f7a63200495698720acb0b978ba6f24d"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "MTL-3",
+                  "url": "https://www.whitefiber.com/mtl-3"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7e5bebbb4a34e38a7dd8465728bcdc79926cf102e211eb95d6012549b25b0200"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "AI + HPC Colocation",
+              "url": "https://www.whitefiber.com/data-center/ai-hpc-colocation"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:b8bf27f48915e6b31f053b86f9f7c5965beb4c820d8dda53f0e05a1cb833f517",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI + HPC Colocation",
+                  "url": "https://www.whitefiber.com/data-center/ai-hpc-colocation"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7b57c5cd01d086060c21c3661c73b195e6d8cbd265e51dd4e9f82fd8df83a202"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI + HPC Colocation",
+                  "url": "https://www.whitefiber.com/data-center/ai-hpc-colocation"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fdfd1ae4b9e10e7fa7ba5cbe1e7606412a42eb3cc08c9a42dec17d4bfcea9915"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Privacy Policy",
+              "url": "https://www.whitefiber.com/privacy-policy"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:aa8e5c0435fdce3ddaeed723f32aa62113b8fe59578fbc46536beab44129bf8d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://www.whitefiber.com/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b36012340cb0314b2411ed80988baffbc88197af645e316edab6bc1674f1bbec"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://www.whitefiber.com/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7d6a899a03d78132da94a3c64805d9b47dfaac8969c75db451026ce5af73f2f6"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Storage",
+              "url": "https://www.whitefiber.com/cloud/storage"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:905ce263b610470f9bc0b7fcc11bc6686519ca37b14245842a26c37a7260626f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Storage",
+                  "url": "https://www.whitefiber.com/cloud/storage"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ba6c5fb8e51f5244b6aca30bfe11433942dc58d4ecbc476a118f2f1538265f72"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Storage",
+                  "url": "https://www.whitefiber.com/cloud/storage"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ac2344631d94342e17a513b2a3ce8b9753309eb0ea61e4a05250520cf77ccc7f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Compute",
+              "url": "https://www.whitefiber.com/cloud/compute"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:8bfc379ea048ba8d8dbcace96bdbffe7b8faad2dc8de5146098a400387a950bd",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Compute",
+                  "url": "https://www.whitefiber.com/cloud/compute"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a83c9e1c39267842cf4df77e17ab7dd6ed4563b56cb672e1e818119fee044afb"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Compute",
+                  "url": "https://www.whitefiber.com/cloud/compute"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0aba354f720f9279039f67d7a58147638e0221dd0b83726e6ad66adf258b4ac9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "NC-1",
+              "url": "https://www.whitefiber.com/nc-1"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:869e4392c68e0eedef051d75248aa18e5aa379dfbefc904b389f78ad2b0b4757",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "NC-1",
+                  "url": "https://www.whitefiber.com/nc-1"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d5865088717ad45169aee46711fdd784ffc6970d49757d41af132e1909b3c374"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "NC-1",
+                  "url": "https://www.whitefiber.com/nc-1"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3984af4be7c94cb72eb54b3b8bece590fe9ebb1daa15f7b373e832a9237ed182"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "AI Infrastructure",
+              "url": "https://www.whitefiber.com/ai-infrastructure"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:7391da3b0de19ea1d794cc646cbc054eded31e191312961cf514a153d2c2371a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI Infrastructure",
+                  "url": "https://www.whitefiber.com/ai-infrastructure"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5657bee905c3fa0c70fa93c65aad1a82b97effec4b3deb63e2c80a7661e011ec"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI Infrastructure",
+                  "url": "https://www.whitefiber.com/ai-infrastructure"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "58ec6528264bf12e1f726049b86bf5a1aceca559523c53b1d48feef679bc2433"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Observability",
+              "url": "https://www.whitefiber.com/cloud/observability"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:673e75ac44db423646b4421087fab1464264cec0f9bf3eaa2d850f82e6573db3",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Observability",
+                  "url": "https://www.whitefiber.com/cloud/observability"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a47fed8559d68bebd0a16220fa9551652fe084d517156e943d750211e2ea2747"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Observability",
+                  "url": "https://www.whitefiber.com/cloud/observability"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "02c4eecd270ab0a5df57dc8474641f2a4902806d2c03df790475b00ea7f2441a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Partners",
+              "url": "https://www.whitefiber.com/partners"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:66078551779d0185af240f6a6f791abf0fa04bc23c3a3f61698bd717f98350bd",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Partners",
+                  "url": "https://www.whitefiber.com/partners"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "f8df8cf550c54f63c40485e09197103ee35f22dd3f1cbb23fc2fb4152ad995b1"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Partners",
+                  "url": "https://www.whitefiber.com/partners"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "f252ea068751d317dbe38f04e0a9a5bb6925c3dca8afe93a0c45d6a068711541"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Blog",
+              "url": "https://www.whitefiber.com/blog"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:5ebec3786e133f3c69167eb0754792b674ee81105d7d8440798594c20f0f9aef",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Blog",
+                  "url": "https://www.whitefiber.com/blog"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9782f214fd3e40d5826cce615c11cbc13c58ee1c9ea56da07cbfabed2d04b39c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Blog",
+                  "url": "https://www.whitefiber.com/blog"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ec8c42fa3bf49e48185c0fcecb3437085b29c5fd70e958d2f117d08d7d0147dd"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "WhiteFiber Continuum",
+              "url": "https://www.whitefiber.com/whitefiber-continuum"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:570efe797c130da4e10f016db8e27b7dc4d20ee8291c083a6b837ca43b7322a9",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "WhiteFiber Continuum",
+                  "url": "https://www.whitefiber.com/whitefiber-continuum"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e9be50ce892e9273dc4c3dd5538a76132342e201c7f4cb9b8943db2d4b4221a7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "WhiteFiber Continuum",
+                  "url": "https://www.whitefiber.com/whitefiber-continuum"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3a0049850b49c08d935da4423b92f4d5cead03cf148e67752867e155cb999d87"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Security",
+              "url": "https://www.whitefiber.com/cloud/security"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:436ba684a151deebfe5bdae23a1aa8f5a84e3c24014af2021d90eda00a42d3af",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Security",
+                  "url": "https://www.whitefiber.com/cloud/security"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b763af84505f9926f0edf541eeb88476f64e2e0d0b9589065471a9b53b1cc236"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Security",
+                  "url": "https://www.whitefiber.com/cloud/security"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b761e105a97da2b9facc2231d6b140647025361b8291f8a2330b910b098b8650"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "GPU Pricing",
+              "url": "https://www.whitefiber.com/gpu-pricing"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:40018e36c22dcfef22a3d82aca34653651eeeaa9f5bab75f32ed293b0d21f99b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "GPU Pricing",
+                  "url": "https://www.whitefiber.com/gpu-pricing"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3b679ccd69570eb649afc731334bd9dacf5072500a01934b2b973f9e549132db"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "GPU Pricing",
+                  "url": "https://www.whitefiber.com/gpu-pricing"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "74afc4129ac875d96e853f99741edbdcab1766436294719f5656f8a04fbf11e5"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Networking",
+              "url": "https://www.whitefiber.com/cloud/networking"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:35cb45040405607edb1adf05d74f6c6d4d2b70f524e89af87f7257444be152ea",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Networking",
+                  "url": "https://www.whitefiber.com/cloud/networking"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "70b16fd7f45629e084687d586db8e7684064f2145ef73abe4c3edf688fc1113e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Networking",
+                  "url": "https://www.whitefiber.com/cloud/networking"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a2baa3d9a9a75acf9cc1fc14c93336589ea0ab5535a83694d0a8a6c7cfe64c9d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Insights",
+              "url": "https://www.whitefiber.com/insights"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1df5e9f2d1dc0c73c292e3e27f02105cbec952e78bbe2c9872738317e5d1b7f0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Insights",
+                  "url": "https://www.whitefiber.com/insights"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "003ebfe8fc815bf84ff3f3fa671d6753fef7762baf2da13927c330f1a2f0ab89"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Insights",
+                  "url": "https://www.whitefiber.com/insights"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e95c37dfa11630fcfd03094d8b17cc9b6e17096fc6f3133f3cd4b31bebcb927e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "MTL-1",
+              "url": "https://www.whitefiber.com/mtl-1"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1defc63da0ee591f355e16e3c01b15ff5476c6c33b26f75e2fac3cbdd12625ad",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "MTL-1",
+                  "url": "https://www.whitefiber.com/mtl-1"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7451f35ede2387e74600736be29a81689a5aa6dcdc7d6761345a20ab62279d4c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "MTL-1",
+                  "url": "https://www.whitefiber.com/mtl-1"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "38cebb25ec5c341096e06f51249f4968e45ec2fe9556f0b70df402d66443523d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "About Us",
+              "url": "https://www.whitefiber.com/about-us"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:18dfafa48c8a0ac39b5c6d53dcb9ad88679bf4182a9c6a9c35af09bf56161591",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "About Us",
+                  "url": "https://www.whitefiber.com/about-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "65418dfa728aad2e18f68b5b00964438224b63c6bd164d122d8e2ee0ca452fc0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "About Us",
+                  "url": "https://www.whitefiber.com/about-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ae06e419f5a83178a192e6903a464ad2e84257bee7532bfd9b2069972955db28"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Contact Us",
+              "url": "https://www.whitefiber.com/contact-us"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1187b9a3c09a356f3e828195fe549d4354ef9127e78177702a994d12a584e1ac",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact Us",
+                  "url": "https://www.whitefiber.com/contact-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8deaa6dc851ac9246ded4d2c15a833b513cb2e96b45063f474c0be3b6a60ddac"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact Us",
+                  "url": "https://www.whitefiber.com/contact-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "368742e08071d1d86ad61ecc5e17cd75af3f38b16204888b279a60000a03ae82"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Hybrid AI",
+              "url": "https://www.whitefiber.com/hybrid-data-center"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:07237702642679ce8499dc07692757ca04ef8c1e435bcf08def7a180f7d84daf",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Hybrid AI",
+                  "url": "https://www.whitefiber.com/hybrid-data-center"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3729fa1ef3558dc9fc03cbdf8199e2e349461cb59a4119106573b19a95090e5f"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Hybrid AI",
+                  "url": "https://www.whitefiber.com/hybrid-data-center"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ce1c88dd21555e344d0621b2f990fd3f05dcc9288b39a16d3a2dccf5b147e80e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-13",
+              "title": "4 filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026119667/xslF345X06/ownership.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000121390026119667",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+          ],
+          "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026119667/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "8a9ec66dd63a6f9f29ee7f0ec5fcfdc15ed8d4474939d0e6064d402776110457",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "187e5edc562246c89c3015466ecb1661ca2e936bf2504d7dfbbe7a0343175a66"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026119667/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Term-loan draw evidence, per-order economics and October-to-current cash reconciliation."
+              ],
+              "report_hash": "a060cbaf375fc208f513b83e8fe1e12916f3378d3d061ebb00dcf123228b5d64",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "07b7ecadcd734aeb2c377f8b954fd9e3521b8ab9a3d452c77b8a41b578065dde"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WYFI"
+        }
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "WhiteFiber fiscal Q3 Form 10-Q, capital, contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "facility": {
+        "title": "NC-1 term loan Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-11-09",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wyfi-q3-2026-20261117": {
+        "id": "call-wyfi-q3-2026-20261117",
+        "title": "WhiteFiber — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/wyfi/transcripts/731436-q3-2026/",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wyfi",
+        "quarter_id": "wyfi-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-wyfi-q1-2026": {
+        "id": "watch-wyfi-q1-2026",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-first-quarter-2026-results-302771681.html",
+        "title": "WhiteFiber first quarter 2026 issuer release",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q2-2026": {
+        "id": "watch-wyfi-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+        "title": "WhiteFiber June 2026 Form 10-Q",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-2026": {
+        "id": "watch-wyfi-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "title": "WhiteFiber September 2026 Form 10-Q",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-release": {
+        "id": "watch-wyfi-q3-release",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+        "title": "WhiteFiber third quarter 2026 issuer release",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q4-2025": {
+        "id": "watch-wyfi-q4-2025",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-fourth-quarter-and-full-year-2025-results-302725537.html",
+        "title": "WhiteFiber fourth quarter 2025 issuer release",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

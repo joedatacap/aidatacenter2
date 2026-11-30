@@ -1,0 +1,1343 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "AGPU",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "agpu-next-report",
+        "label": "Q3 earnings released",
+        "display": "Reported November 17, 2026",
+        "status": "reported",
+        "as_of": "2026-11-17",
+        "scope": "Quarter ending September 30, 2026",
+        "note": "Results and SEC 10-Q reviewed; no longer an upcoming release.",
+        "source_ids": [
+          "watch-agpu-q3-release",
+          "watch-agpu-q3-2026"
+        ],
+        "date": "2026-11-17",
+        "time": "08:30",
+        "timezone": "America/New_York",
+        "event_type": "earnings",
+        "confirmed": true
+      },
+      {
+        "id": "agpu-later-consideration",
+        "label": "Georgia deferred purchase obligation",
+        "display": "$36.60M carrying value, net of discount",
+        "status": "reported",
+        "as_of": "2026-09-30",
+        "scope": "September balance sheet",
+        "note": "Included in financing obligations. Carrying value differs from original undiscounted consideration; secured by cluster, due earlier of September 30, 2027 or refinancing.",
+        "source_ids": [
+          "watch-agpu-q3-release",
+          "watch-agpu-q3-2026"
+        ]
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "AGPU",
+      "status": "source_access_incomplete",
+      "checked_at": "2026-11-24T05:39:36Z",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001446159.json",
+          "result": "SEC submissions read 2026-11-24T05:39:27 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://investors.axecompute.com/press-releases",
+          "result": "November 17 Q3 results remain the latest listed release."
+        },
+        {
+          "url": "https://investors.axecompute.com/financial-information/sec-filings",
+          "result": "November 19 Form 3 predates this window."
+        },
+        {
+          "url": "https://investors.axecompute.com/events-and-presentations",
+          "result": "Calendar access returned HTTP 403."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "No customer acceptance or revenue commencement in Georgia was verified. The issuer calendar was inaccessible.",
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "AGPU",
+          "status": "no_material_update",
+          "checked_at": "2026-11-23T05:19:45.142843+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001446159.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. Post-cutoff forms: 2026-11-19 3."
+            },
+            {
+              "url": "https://investors.axecompute.com/press-releases",
+              "result": "Reviewed company news. The November 17 quarterly release is already in the historical financial ledger."
+            },
+            {
+              "url": "https://investors.axecompute.com/events-and-presentations",
+              "result": "The November 17 results call is archived. No dated next call was listed."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007605/ownership.xml",
+              "result": "The November 19 Form 3 for director Guang Yang reports no securities owned as of the November 9 reporting event. It does not report a share issuance."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "December17 shareholder vote on plan expansion.",
+      "Georgia acceptance/service evidence in revisedQ4 2026/Q1 2027 window.",
+      "Next results: Build contribution, margins, funding and actual share issuance; date unverified."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-13",
+              "title": "CORRECTION: Axe Compute to Host Q3 2026 Financial Results Conference Call",
+              "url": "https://investors.axecompute.com/news-releases/news-release-details/correction-axe-compute-host-q3-2026-financial-results-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ff9c5fcd0cb829af92b7edef25fb2f5e05d0aff43fccef802d28ff60267b0842",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-13",
+                  "title": "CORRECTION: Axe Compute to Host Q3 2026 Financial Results Conference Call",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/correction-axe-compute-host-q3-2026-financial-results-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "e60866682b403254737f477520c5999fa60144489a2398ca5366d990027d2ed7"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-13",
+                  "title": "CORRECTION: Axe Compute to Host Q3 2026 Financial Results Conference Call",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/correction-axe-compute-host-q3-2026-financial-results-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "ef9daa498615dcb0c6308cd8e318fd77cb60c18702feff509715af4a11b17a58"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-17",
+              "title": "Axe Compute Inc. Reports Third Quarter 2026 Financial Results and Provides Business Update",
+              "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-third-quarter-2026-financial-results-and"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:716fd15c8da4fbb89571cbcf0dbc1eb39a15951370a0ccdc2ee4c2c64accf87b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-17",
+                  "title": "Axe Compute Inc. Reports Third Quarter 2026 Financial Results and Provides Business Update",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-third-quarter-2026-financial-results-and"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "732e06f844e13899283cfce33290a369b9aa7f6c4c00970e7c8240bdff209de6"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-17",
+                  "title": "Axe Compute Inc. Reports Third Quarter 2026 Financial Results and Provides Business Update",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-third-quarter-2026-financial-results-and"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "7ce4e5c776a994435c93030b8e88fa37934607a8b5bfa8b8183f3ae7727b3214"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "governance"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-13",
+              "title": "Axe Compute Appoints Guang Yang to Board of Directors",
+              "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-appoints-guang-yang-board-directors"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:3e6bd770d197ed8e8f1ce0315e6ca8403e4df71cf541fb096450ecc05506a238",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-13",
+                  "title": "Axe Compute Appoints Guang Yang to Board of Directors",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-appoints-guang-yang-board-directors"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "2af07917ff82b890c940c8e51487fba321308bd8d270907455e7b8f0e8f131d2"
+            },
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-13",
+                  "title": "Axe Compute Appoints Guang Yang to Board of Directors",
+                  "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-appoints-guang-yang-board-directors"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "67983a9bcb1044c49b8727080c8200fc53f006ec2ad696987ccb7a0ad5ca821d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "ARS",
+              "published": "2026-11-24",
+              "title": "ARS filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007695/ars_112326.pdf"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007695",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "ARS",
+                  "published": "2026-11-24",
+                  "title": "ARS filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007695/ars_112326.pdf"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "92bd27cf7056cf1df1e2916548bb28c363644738f681e7b6f15582bfd8950572"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "ARS",
+                  "published": "2026-11-24",
+                  "title": "ARS filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007695/ars_112326.pdf"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "66708d9159eb78dbc56d3ff21eccd3fdfe2475af6a5fd24150b9d50bb375ba0f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "governance"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "DEF 14A",
+              "published": "2026-11-24",
+              "title": "DEF 14A filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007694",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": "DEF 14A",
+                  "published": "2026-11-24",
+                  "title": "DEF 14A filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "fc83d55644b8b44103c245e33c5607e3825f08d3a9c354274a8b48d01e03ba95"
+            },
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": "DEF 14A",
+                  "published": "2026-11-24",
+                  "title": "DEF 14A filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "955c6df3f2bbb1944f752f5292ed0bf716d62514585c2951f4860ee0a57c02ce"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "3",
+              "published": "2026-11-19",
+              "title": "3 filed 2026-11-19",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007605/xslF345X06/ownership.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007605",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "3",
+                  "published": "2026-11-19",
+                  "title": "3 filed 2026-11-19",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007605/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "1ca1098facf12cf7c5e61b8c0ef6e23e1847548a6bcb22f92a8b7040ad3563f7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "3",
+                  "published": "2026-11-19",
+                  "title": "3 filed 2026-11-19",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007605/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "107fe7b16b305426615363bcdc33936be540b88cfb6eac9184baa10582406954"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "8-K",
+              "published": "2026-11-17",
+              "title": "8-K filed 2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/f8k_111726.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007509",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-17",
+                  "title": "8-K filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/f8k_111726.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "09f6428a6755b9b9dc52a8a0987109016a0bb41b8c4b7fe215dc3694e5aee9ed"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-17",
+                  "title": "8-K filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/f8k_111726.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ba31e18bfc786d6833d45a3bf670d14f525e27fe1b4bed7efcab7d5dd3aef3ad"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "10-Q",
+              "published": "2026-11-17",
+              "title": "10-Q filed 2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007507",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "10-Q",
+                  "published": "2026-11-17",
+                  "title": "10-Q filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "0f69c8c2cb125dbd6c703cab280ca201e8cc8eb1bf2b22232f688b52a98fea59"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "10-Q",
+                  "published": "2026-11-17",
+                  "title": "10-Q filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "1aaa1689666f76e48057bd0a0179ebb328c2341890481ebddae058c8ddaa109a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "NT 10-Q",
+              "published": "2026-11-17",
+              "title": "NT 10-Q filed 2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007490/nt10q_111626.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007490",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "NT 10-Q",
+                  "published": "2026-11-17",
+                  "title": "NT 10-Q filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007490/nt10q_111626.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "81efe19bfe8fe1758dac3232fa2bc97d2accba2d94b4561442e939c1dd4f1161"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": "NT 10-Q",
+                  "published": "2026-11-17",
+                  "title": "NT 10-Q filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007490/nt10q_111626.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "fadab7c1d86909001362044c3e559d142ba3bdeacaeb29d0fe1e6e15aa015e2a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "8-K",
+              "published": "2026-11-13",
+              "title": "8-K filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007416/f8k_111326.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000117184326007416",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "When does Georgia start billing, and at what cash margin?",
+              "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+            },
+            {
+              "input": "How much cash is available per fully diluted share after deployment?",
+              "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+            },
+            "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+            "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+            "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+          ],
+          "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-13",
+                  "title": "8-K filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007416/f8k_111326.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "72641d16389686b5640c183829700a7ce5670db8d70ff74e81e19c0dd1598fcb"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                }
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3a76a5884c475da1771a5a92413595b75b175bad922b7c043105a08bb4812331"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-13",
+                  "title": "8-K filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007416/f8k_111326.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+                "e940431f0e10122c0339cdbcb784b939212ba90f044452fb02c9406bd53300a0"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "When does Georgia start billing, and at what cash margin?",
+                  "source": "Look for public acceptance, the billing schedule and Build segment costs in the next issuer update and filed results."
+                },
+                {
+                  "input": "How much cash is available per fully diluted share after deployment?",
+                  "source": "Reconcile ATM sales, warrant exercises, grants, equipment payments and seller debt in the next filings."
+                },
+                "Current same-date common/prefunded/option/warrant/preferred rights and issued awards.",
+                "Numerical Build gross margin and billing cadence under amended364.6M contract.",
+                "Project capex/lease/service-fee overlap and available financing/refund/repayment cash timing."
+              ],
+              "report_hash": "aa95047aa8fb0800a6870dbd62e98a3246355d9c92a8fbeb6180c5334f4a494a",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "07d877f050a175d2399b0db7d57bb8174408c0cb96139e8cbbd630cab10dc36f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "AGPU"
+        }
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "Axe Compute Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "published": "2026-11-17",
+        "period": "Quarter/nine months ended September 30, 2026; cover common dated November 13",
+        "last_verified_at": "2026-11-26"
+      },
+      "proxy": {
+        "title": "Definitive proxy: equity awards and beneficial ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm",
+        "published": "2026-11-24",
+        "period": "November 6 record date; December 17 proposed vote",
+        "last_verified_at": "2026-11-26"
+      },
+      "georgia": {
+        "title": "Georgia acquisition and five-year customer contract release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "published": "2026-10-05",
+        "period": "September 30 acquisition; amended forward five-year contract",
+        "last_verified_at": "2026-11-26"
+      },
+      "q1": {
+        "title": "Original Georgia deployment and quarterly revenue expectation",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "published": "2026-05-15",
+        "period": "Original 36-month contract; Q3 deployment target",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Q3 release and revised deployment roadmap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "published": "2026-11-17",
+        "period": "Q3 actual and Q4 2026/Q1 2027 forward roadmap",
+        "last_verified_at": "2026-11-26"
+      },
+      "grant": {
+        "title": "Issuer announcement of October 15 inducement option grants",
+        "url": "https://www.globenewswire.com/news-release/2026/10/21/3385953/0/en/axe-compute-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+        "published": "2026-10-21",
+        "period": "October 15, 2026 grant",
+        "last_verified_at": "2026-11-26"
+      },
+      "consulting": {
+        "title": "Director departure consulting compensation 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007036/f8k_110226.htm",
+        "published": "2026-11-02",
+        "period": "October 27 departures and subsequent agreements",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "StockAnalysis split-adjusted daily market history",
+        "url": "https://stockanalysis.com/stocks/agpu/history/",
+        "published": "2026-11-25",
+        "period": "November 25 16:00 EST closing snapshot; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-agpu-q2-2026-20261117": {
+        "id": "call-agpu-q2-2026-20261117",
+        "title": "Axe Compute — Q2 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/agpu/transcripts/673678-q2-2026/",
+        "published_at": "2026-08-17",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "agpu",
+        "quarter_id": "agpu-2026-06-30",
+        "call_date": "2026-08-17",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-agpu-georgia-ownership": {
+        "id": "watch-agpu-georgia-ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "title": "Axe Compute Georgia cluster ownership issuer release",
+        "published_at": "2026-10-05",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q1-release": {
+        "id": "watch-agpu-q1-release",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "title": "Axe Compute first quarter 2026 issuer release",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-2026": {
+        "id": "watch-agpu-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+        "title": "Axe Compute June 2026 Form 10-Q",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-release": {
+        "id": "watch-agpu-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005555/exh_991.htm",
+        "title": "Axe Compute second quarter 2026 issuer release",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q3-2026": {
+        "id": "watch-agpu-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "title": "Axe September 2026 Form 10-Q",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-agpu-q3-release": {
+        "id": "watch-agpu-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "title": "Axe Q3 2026 results, November 17",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      }
+    }
+  }
+}

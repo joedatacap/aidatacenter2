@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "HUT",
+    "as_of": "2026-11-26",
+    "register": [
+      {
+        "customer": "Fluidstack",
+        "description": "River Bend 245 MW IT lease",
+        "stage": "Construction; substation energized",
+        "original_timing": "Initial hall Q2 CY2027",
+        "current_timing": "Q2 CY2027",
+        "recognition": "Stage rent after delivery. Google credit support has project scope. Options and ROFO excluded.",
+        "sources": [
+          "rb",
+          "release"
+        ],
+        "capacity_mw": 245,
+        "value_usd_m": 7000,
+        "duration_years": 15
+      },
+      {
+        "customer": "Undisclosed investment-grade tenant",
+        "description": "Beacon Point phase 1, 352 MW IT",
+        "stage": "Signed; development/construction",
+        "original_timing": "Q3 CY2027",
+        "current_timing": "Q3 CY2027",
+        "recognition": "Fifteen-year base leases, subject to phased handover. Utility power is distinct from billable critical IT MW.",
+        "sources": [
+          "bp",
+          "release"
+        ],
+        "capacity_mw": 352,
+        "value_usd_m": 9800,
+        "duration_years": 15
+      },
+      {
+        "customer": "Undisclosed investment-grade tenant",
+        "description": "Beacon Point phase 2, 352 MW IT",
+        "stage": "Signed; development/construction",
+        "original_timing": "Q2 CY2028",
+        "current_timing": "Q2 CY2028",
+        "recognition": "Fifteen-year base leases, subject to phased handover. Utility power is distinct from billable critical IT MW.",
+        "sources": [
+          "bp",
+          "release"
+        ],
+        "capacity_mw": 352,
+        "value_usd_m": 9800,
+        "duration_years": 15
+      }
+    ],
+    "previously_reviewed": [
+      {
+        "label": "River Bend tenant",
+        "display": "Fluidstack USA IV Inc.",
+        "scope": "Entire River Bend data center lease",
+        "source_ids": [
+          "v2-hut-q"
+        ],
+        "as_of": "2026-09-30",
+        "status": "reported",
+        "note": "Google backstops rent and specified lease obligations, not the notes. No parent guarantee of River Bend notes.",
+        "id": "hut-contracts-0"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "hut-riverbend-target",
+        "label": "River Bend initial data hall delivery",
+        "display": "Q2 2027 target",
+        "scope": "Project-specific AI campus; not all Hut 8 corporate capacity",
+        "as_of": "2026-11-04",
+        "source_ids": [
+          "watch-hut-release"
+        ],
+        "status": "reported",
+        "note": "Still a future management target. Google supports specified lease obligations, not all issuer or project debt.",
+        "classification": "pending",
+        "original": {
+          "as_of": "2026-11-04",
+          "target_window": "Q2 2027",
+          "source_ids": [
+            "watch-hut-release"
+          ]
+        },
+        "revisions": [],
+        "outcome": null
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "Hut 8 fiscal Q3 2026 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "published": "2026-11-04",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/hut/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/hut/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Hut 8 Q3 operating report",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+        "published": "2026-11-04",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "rb": {
+        "title": "River Bend lease and FY2025 results",
+        "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2025-results",
+        "published": "2026-02-25",
+        "period": "2025-12-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "bp": {
+        "title": "First Beacon Point lease",
+        "url": "https://www.hut8.com/news-insights/press-releases/hut-8-commercializes-first-phase-of-1-gw-beacon-point-ai-data-center-campus-with-15-year-352-mw",
+        "published": "2026-05-06",
+        "period": "2026-05-06",
+        "last_verified_at": "2026-11-26"
+      },
+      "split": {
+        "title": "December 2023 merger closing Form 8-K",
+        "url": "https://cdn.kscope.io/c32093c83e5b1cab3da24af563c25c8d.pdf",
+        "published": "2023-12-01",
+        "period": "2023-11-30",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-hut-q3-2026-20261117": {
+        "id": "call-hut-q3-2026-20261117",
+        "title": "Hut 8 — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/hut/transcripts/723632-q3-2026/",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "hut",
+        "quarter_id": "hut-2026-09-30",
+        "call_date": "2026-11-04",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-hut-finance-lease-fact": {
+        "id": "deep-cloud-hut-finance-lease-fact",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001964789.json",
+        "title": "Primary financing disclosure: hut-finance-lease-fact",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-hut-prior-issue": {
+        "id": "deep-cloud-hut-prior-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926053247/tm2613163d1_8k.htm",
+        "title": "Hut 8 May 1 2026 Form 8-K, River Bend 6.192% project notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-01",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-hut-q3": {
+        "id": "deep-cloud-hut-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "hut-q3-2026": {
+        "id": "hut-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "hut-selected-note": {
+        "id": "hut-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926053247/tm2613163d1_8k.htm",
+        "title": "Hut 8 May 1 2026 Form 8-K, River Bend 6.192% project notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-01",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-hut-snapshot": {
+        "id": "liquidity-hut-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "HUT liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands for financial rows; revolving-facility narrative USD billions",
+        "excerpt_note": "Selected balance-sheet rows compare September 30, 2026 with December 31, 2025. The revolving-facility passage is separate; its limit is not cash or verified availability."
+      },
+      "rate-hut-falconx": {
+        "id": "rate-hut-falconx",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-FalconX",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "The FalconX Term Loan bears a fixed interest rate of 7.0 % per annum and matures on April 30, 2027 ."
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-hut-q": {
+        "id": "v2-hut-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 Q3 2026 10-Q — project obligations",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-hut-2025q4": {
+        "id": "watch-hut-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019393/hut-20260225xex99d1.htm",
+        "title": "Watch Hut 2025Q4",
+        "published_at": "2026-02-25",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q1": {
+        "id": "watch-hut-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926055894/hut-20260506xex99d1.htm",
+        "title": "Watch Hut 2026Q1",
+        "published_at": "2026-05-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q2": {
+        "id": "watch-hut-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090025/hut-20260630x10q.htm",
+        "title": "Watch Hut 2026Q2",
+        "published_at": "2026-08-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q3": {
+        "id": "watch-hut-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Watch Hut 2026Q3",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-release": {
+        "id": "watch-hut-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+        "title": "Watch Hut Release",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "Project IT capacity and delivery targets",
+        "review_status": "primary_reviewed"
+      },
+      "rate-hut-tzrc": {
+        "id": "rate-hut-tzrc",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-TZRC",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "the interest rate on the TZRC Secured Promissory Note was 15.25 %.",
+          "The Company elected to apply the PIK payment option."
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-hut-riverbend": {
+        "id": "rate-hut-riverbend",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-RiverBend",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "River Bend Notes November 15, 2042 6.192 % 3,250,000 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-hut-beaconpoint": {
+        "id": "rate-hut-beaconpoint",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-BeaconPoint",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Beacon Point Notes November 30, 2042 6.129 % 4,250,000 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

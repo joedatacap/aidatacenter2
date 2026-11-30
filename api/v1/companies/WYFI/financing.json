@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WYFI",
+    "as_of": "2026-11-26",
+    "analysis": {
+      "gap_12m_usd_m": null,
+      "gap_24m_usd_m": null,
+      "reason": "October $70m borrowing and November $300m facility cannot be combined with September cash. The latter was undrawn and conditional; construction schedule and free parent cash after covenants remain unknown.",
+      "sources": [
+        "facility",
+        "q"
+      ]
+    },
+    "reported": {
+      "as_of": "2026-09-30",
+      "filed_at": "2026-11-10",
+      "scope": "Consolidated WhiteFiber",
+      "metrics": {
+        "debt": {
+          "id": "wyfi-debt",
+          "value": 402633000,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Borrowing carrying value excluding all leases",
+          "scope": "Consolidated WhiteFiber",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-wyfi-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Borrowing carrying value excluding all leases",
+          "note": "Borrowings = $11.873M current third-party debt + $29.989M related-party debt + $330.088M convertible carrying value + $30.683M noncurrent third-party debt. Includes accreted related-party MOIC; principal differs. $9.012M restricted cash excluded; cash is not proven parent-available. Subsequent $300M NC-1 commitment is not September drawn debt."
+        },
+        "cash": {
+          "id": "wyfi-cash",
+          "value": 138544000,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Cash and cash equivalents excluding separately classified restricted cash",
+          "scope": "Consolidated WhiteFiber",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-wyfi-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Cash and cash equivalents excluding separately classified restricted cash",
+          "note": "Borrowings = $11.873M current third-party debt + $29.989M related-party debt + $330.088M convertible carrying value + $30.683M noncurrent third-party debt. Includes accreted related-party MOIC; principal differs. $9.012M restricted cash excluded; cash is not proven parent-available. Subsequent $300M NC-1 commitment is not September drawn debt."
+        }
+      },
+      "notes": [
+        "Borrowings = $11.873M current third-party debt + $29.989M related-party debt + $330.088M convertible carrying value + $30.683M noncurrent third-party debt. Includes accreted related-party MOIC; principal differs. $9.012M restricted cash excluded; cash is not proven parent-available. Subsequent $300M NC-1 commitment is not September drawn debt."
+      ],
+      "liquidity": {
+        "takeaway": "Borrowings = $11.873M current third-party debt + $29.989M related-party debt + $330.088M convertible carrying value + $30.683M noncurrent third-party debt. Includes accreted related-party MOIC; principal differs. $9.012M restricted cash excluded; cash is not proven parent-available. Subsequent $300M NC-1 commitment is not September drawn debt.",
+        "cash_caveat": "Borrowings = $11.873M current third-party debt + $29.989M related-party debt + $330.088M convertible carrying value + $30.683M noncurrent third-party debt. Includes accreted related-party MOIC; principal differs. $9.012M restricted cash excluded; cash is not proven parent-available. Subsequent $300M NC-1 commitment is not September drawn debt.",
+        "facilities": [],
+        "excluded_balances": [
+          {
+            "label": "Restricted cash",
+            "value": 9012000,
+            "as_of": "2026-09-30",
+            "basis": "Separately classified cash supporting letters of credit, escrow and collateral; excluded from cash and equivalents",
+            "source_ids": [
+              "watch-wyfi-q3-2026"
+            ]
+          }
+        ],
+        "notes": []
+      }
+    },
+    "instruments": [],
+    "rates": [
+      {
+        "id": "WATCH-WYFI-2031",
+        "ticker": "WYFI",
+        "instrument": "2031 convertible senior notes",
+        "borrower": "WhiteFiber, Inc.",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-09-30",
+        "kind": "fixed_coupon",
+        "rate_percent": 4.5,
+        "formula": null,
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "Historical issuance principal $230M; $31.85M principal remains after induced conversion at September 30. Coupon is not market yield.",
+        "source_ids": [
+          "watch-wyfi-q3-2026"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      },
+      {
+        "id": "WATCH-WYFI-2032",
+        "ticker": "WYFI",
+        "instrument": "2032 convertible senior notes",
+        "borrower": "WhiteFiber, Inc.",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-09-30",
+        "kind": "fixed_coupon",
+        "rate_percent": 5,
+        "formula": null,
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "$310M principal; $299.217M carrying value at September 30. No current market yield verified.",
+        "source_ids": [
+          "watch-wyfi-q3-2026"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      },
+      {
+        "id": "WATCH-WYFI-ICELAND",
+        "ticker": "WYFI",
+        "instrument": "Iceland facility",
+        "borrower": "WhiteFiber Iceland ehf.",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-09-30",
+        "kind": "floating_formula",
+        "rate_percent": null,
+        "formula": "Three-month CME Term SOFR + 4.25 percentage points",
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "No dated benchmark fixing; no all-in cash interest rate inferred.",
+        "source_ids": [
+          "watch-wyfi-q3-2026"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "WhiteFiber fiscal Q3 Form 10-Q, capital, contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "facility": {
+        "title": "NC-1 term loan Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-11-09",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wyfi-q3-2026-20261117": {
+        "id": "call-wyfi-q3-2026-20261117",
+        "title": "WhiteFiber — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/wyfi/transcripts/731436-q3-2026/",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wyfi",
+        "quarter_id": "wyfi-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-wyfi-q1-2026": {
+        "id": "watch-wyfi-q1-2026",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-first-quarter-2026-results-302771681.html",
+        "title": "WhiteFiber first quarter 2026 issuer release",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q2-2026": {
+        "id": "watch-wyfi-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+        "title": "WhiteFiber June 2026 Form 10-Q",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-2026": {
+        "id": "watch-wyfi-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "title": "WhiteFiber September 2026 Form 10-Q",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-release": {
+        "id": "watch-wyfi-q3-release",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+        "title": "WhiteFiber third quarter 2026 issuer release",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q4-2025": {
+        "id": "watch-wyfi-q4-2025",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-fourth-quarter-and-full-year-2025-results-302725537.html",
+        "title": "WhiteFiber fourth quarter 2025 issuer release",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

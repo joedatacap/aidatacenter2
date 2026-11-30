@@ -1,0 +1,3398 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "IREN",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "iren-q1-change",
+        "label": "Delivery timing revised",
+        "display": "$4B operating ARR target moved into early 2027",
+        "scope": "AI Cloud operating target; separate from $228M recognized quarterly revenue",
+        "as_of": "2026-11-05",
+        "source_ids": [
+          "watch-iren-release",
+          "watch-iren-2027q1"
+        ],
+        "status": "reported",
+        "note": "Track commissioning and customer acceptance, not ARR as if it were revenue."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "IREN",
+      "status": "no_material_update",
+      "checked_at": "2026-11-24T05:39:23.528067+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001878848.json",
+          "result": "SEC submissions read 2026-11-24T05:39:23 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://iren.com/investors/news",
+          "result": "No newer earnings or material financing/buildout release identified."
+        },
+        {
+          "url": "https://iren.com/investors/reports",
+          "result": "Latest earnings report shown was November 5."
+        },
+        {
+          "url": "https://iren.com/investors/sec-filings",
+          "result": "November 18–19 ownership disclosures predate this review window."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "IREN",
+          "status": "no_material_update",
+          "checked_at": "2026-11-23T05:19:41.141273+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001878848.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. Post-cutoff forms: 2026-11-19 SCHEDULE 13G, 2026-11-18 SCHEDULE 13G."
+            },
+            {
+              "url": "https://iren.com/investors/news",
+              "result": "The latest results announcement listed was November 5."
+            },
+            {
+              "url": "https://iren.com/investors/sec-filings",
+              "result": "Reviewed November 18 and 19 beneficial ownership filings. The filers reported positions in IREN. Neither filing documents proceeds from a new IREN issuance."
+            },
+            {
+              "url": "https://iren.com/investors/reports",
+              "result": "Checked reports and presentations for a new earnings release or announcement."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1595888/000159588826000170/xslSCHEDULE_13G_X02/primary_doc.xml",
+              "result": "Jane Street reported beneficial ownership. Positions attributed to related entities must not be added together."
+            },
+            {
+              "url": "https://iren.gcs-web.com/static-files/f1b4e48d-359e-440e-976d-0514056e3052",
+              "result": "Citadel-related entities reported beneficial ownership. Positions attributed to related entities must not be added together."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "Evidence of January/February acceptance and recognized revenue ramp.",
+      "Committed terms for additional funding and disclosure of parent recourse.",
+      "Quarterly update separating restricted cash, prepayments and freely deployable cash."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "News Stay up to date with our latest news and announcements.",
+              "url": "https://iren.com/resources/news"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f5692e61a1b4b6792cc08bd27688551a97e2dcab71399c0d47e19cacf58439d1",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "News Stay up to date with our latest news and announcements.",
+                  "url": "https://iren.com/resources/news"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0029965e613320625e179a45d0af999ff30622a5b1b63c60296f6c73ad3ac7c0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "News Stay up to date with our latest news and announcements.",
+                  "url": "https://iren.com/resources/news"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ebcc730af350e3554717dbcc56367ff8e1df7c2eeb900075d3a000a1f4b2bc8d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Locations",
+              "url": "https://iren.com/data-centers"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ef76c2a7df2ea182918fee8dfddcb7a44c9d8659cacf68b2bac030d11fb93d29",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Locations",
+                  "url": "https://iren.com/data-centers"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "da5566afbfa711f2b2c8ca36778b2b2d84ddea65f805df57835f107b1288759c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Locations",
+                  "url": "https://iren.com/data-centers"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "91551dffd0dd298b36f5e0ab46fda7217f32ee9efd0b305782f2e182c6ebb4e4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Badajoz",
+              "url": "https://iren.com/data-centers/badajoz"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ee82d173781d3477d1f901902405a6ee11ab30423f4c6fcd8915c8e632774586",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Badajoz",
+                  "url": "https://iren.com/data-centers/badajoz"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fedcc97024fb045d440e6c6477181213cecc2b2b947f2481f614747b7353e6fa"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Badajoz",
+                  "url": "https://iren.com/data-centers/badajoz"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ae468ab8d88f7e0ee11d3cd7c309e3158de7c182c8c48a646a1ae97c8ebb4c76"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Contact",
+              "url": "https://iren.com/contact"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e8ebdb12119229514aaf0b1c3b954ab09c2d1e194d665eb750fdb64735018bb0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact",
+                  "url": "https://iren.com/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a1a31a518ceb45f4ecbe186920045dcdb4d5f6627561dd0063a3ae2282fca7d8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact",
+                  "url": "https://iren.com/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a6f192fce4b5ee0425f5f3e3bf2461f1df67757109a6c9344d06bd8f71aea75b"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Supplier Code of Conduct",
+              "url": "https://iren.com/legal/supplier-code-of-conduct"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:cc0d959d749f65a904b45200a542fc00ad0518956b6e7f6412e2d015837d35c0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Supplier Code of Conduct",
+                  "url": "https://iren.com/legal/supplier-code-of-conduct"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6481e5e5080eeb31239c581620668f3526decb31c6feba28c403e04095701428"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Supplier Code of Conduct",
+                  "url": "https://iren.com/legal/supplier-code-of-conduct"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e55efa81e2a867e56f9ef615de459585bcccc8a612caafe6c6cee4f59767a07c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Featured IREN Data Center Tour Step inside IREN’s data centers. Designed and built for high-performance computing.",
+              "url": "https://iren.com/resources/video/iren-data-center-tour"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ca6c3502b9670b15f4941a9f36a5135276a3406a6728178a2e04ffbc55996781",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Featured IREN Data Center Tour Step inside IREN’s data centers. Designed and built for high-performance computing.",
+                  "url": "https://iren.com/resources/video/iren-data-center-tour"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "37b7f68eec18c453592c328a5d67e2f519c5bad244d0c13707e42775b8d5ec14"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Featured IREN Data Center Tour Step inside IREN’s data centers. Designed and built for high-performance computing.",
+                  "url": "https://iren.com/resources/video/iren-data-center-tour"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5ffd0a7bdebb106e7bb450489a332b55a6cd4535856aea23cbf7956c4ddd5766"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Modern Slavery Statement",
+              "url": "https://iren.com/legal/modern-slavery-statement"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:c67ac41a84eed411a0102b17a732729b5c0226678dc6d630e109d2140a8a194a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Modern Slavery Statement",
+                  "url": "https://iren.com/legal/modern-slavery-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8b35079341c2eb43781925580703a87431646573fe815e72b8b9e846a7b190a8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Modern Slavery Statement",
+                  "url": "https://iren.com/legal/modern-slavery-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8300e51533d0f1782c5f6eedff9f650786ee953aeb8c4cf38de97c0c06c80a2d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Cookies Notice",
+              "url": "https://iren.com/legal/cookies-notice"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:b4d6cc5bff5c04d65f80c699d1fb97f9bcc340628b8d9290624b15f1f0a52a5f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cookies Notice",
+                  "url": "https://iren.com/legal/cookies-notice"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bed9e378d807bb1b868f61e73a53a4fdfb03d5fa5da508d9fd0a87c02f44fa8a"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cookies Notice",
+                  "url": "https://iren.com/legal/cookies-notice"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e4911d476b992e51475277b2eac56b3a5944fb045ca91438c53cc938c293e2e9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Canal Flats",
+              "url": "https://iren.com/data-centers/canal-flats"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ab98b37a38bfcbbf11daad958a4d7f0a064a7820ffb4c99e83c981f5e3c1a7d7",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Canal Flats",
+                  "url": "https://iren.com/data-centers/canal-flats"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5b6ba61ba865cc60a3fa6a2038d413df1dcbf5a6e12b070cf2bb85817e97c8be"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Canal Flats",
+                  "url": "https://iren.com/data-centers/canal-flats"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9a5e0c29a444b736a0f42869a3e688ac28c291fec16cae779d491d2b7d1a21b7"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Community Grants",
+              "url": "https://iren.com/company/community-grants"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a3a9bdc645660eb92cd6a7eb156c3c7efbc5cd236f519e7430d945e5d835cc45",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Community Grants",
+                  "url": "https://iren.com/company/community-grants"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "18086e745467b3030b7cbf22cecfd3dcd8ecafd9d843bc830e9afa5251a9d95f"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Community Grants",
+                  "url": "https://iren.com/company/community-grants"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "685436002deaea2b216fea039e60311ddd219ee824a3f5a7482518dc0e3d3602"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "All All resources",
+              "url": "https://iren.com/resources"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9bee9f8781e0c1fffeb6adbb416c6d08125f998613011476508e706430a7b429",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "All All resources",
+                  "url": "https://iren.com/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9565f29087f084b8b6e0c99741bab007983753541c63dc8e16c8f745529a8218"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "All All resources",
+                  "url": "https://iren.com/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6e309de74134fc0184b0434fcc477c5e8651a4b93e095cdf1d379372829f84e1"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "GPU Cloud Buyer’s Guide Our practical guide on cost, networking, SLAs, and scaling up.",
+              "url": "https://iren.com/resources/gpu-buyers-guide"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:970c402e6d847f260c7a7c0da3eaa1f53118ef338c0e20119c6295aa8c196fd0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "GPU Cloud Buyer’s Guide Our practical guide on cost, networking, SLAs, and scaling up.",
+                  "url": "https://iren.com/resources/gpu-buyers-guide"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3fbf590f25ee795d7647ff5b435209ac799f17751a878e747571cf9277149601"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "GPU Cloud Buyer’s Guide Our practical guide on cost, networking, SLAs, and scaling up.",
+                  "url": "https://iren.com/resources/gpu-buyers-guide"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "82017df0833366d6aaecd51b5d163bda2f067aa813d810b5ff86183b90ecaed9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Careers",
+              "url": "https://iren.com/company/careers"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:962ae10c21e33816900bfd8d944867d9fabc553a13033a56fc85f9def3ce56ed",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers",
+                  "url": "https://iren.com/company/careers"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "075007e28d98b0698c91baddd98bb4b8a1e60b4a6239a2a74a9b052aa1385869"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers",
+                  "url": "https://iren.com/company/careers"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "eb7c66f6f55303e798215edfaea9d851c3cfdca30eedf9b0cc04f5d5d2a599d4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Terms of Use",
+              "url": "https://iren.com/legal/terms-of-use"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:93210a86e8ff0a27b112a9fac76ca1d34c5731a03979321451c737c0b8f7dee6",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Terms of Use",
+                  "url": "https://iren.com/legal/terms-of-use"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "32bea9e64ab689d14dac957d4f4e091eac511956d0516802941f1391198622a0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Terms of Use",
+                  "url": "https://iren.com/legal/terms-of-use"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0b3e06d946af8db0dc821478264e65a9b9fdb59696b6b850dce8c23d9ce16cea"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Stock",
+              "url": "https://iren.com/investors/stock"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:92be99a97141b7c950a65dca45841ef2a028b859de8bf9846ac495f29e1c8ffb",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock",
+                  "url": "https://iren.com/investors/stock"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ec4845a67ab211967ba2407c48930e2321f05bf6f4e744a74482d62c0b34fd5d"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock",
+                  "url": "https://iren.com/investors/stock"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "59eee0851e5d9897c2b158a16d532ee4674d537f1ff129dd587cb66057cc8197"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Governance",
+              "url": "https://iren.com/investors/governance"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:87bb0da080283af36356477552859a6a12877c124cd599e5c336b3f2bbec0d49",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance",
+                  "url": "https://iren.com/investors/governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c0f3717aeabe1c4250813afee1f958472e9cb4e263b3ab43a9cc907da069412b"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance",
+                  "url": "https://iren.com/investors/governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fc3d6175bb9f69e9ba77aa4373e65f5356c81755a0c098cced50d4a101810f9d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "SEC Filings",
+              "url": "https://iren.com/investors/sec-filings"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:7fa27f31f33dbd768ed614fc94eef0d4e44a6b672cb3b284abfcf1a0ba31c897",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "SEC Filings",
+                  "url": "https://iren.com/investors/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "90a1ab377dccc53a93ca8577c64fff29732a7800f042c93ee39482f12912d2ee"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "SEC Filings",
+                  "url": "https://iren.com/investors/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "03a8ac290a3d62697ff5a37799cd06ec85e5ea56d3c35e038eb89851a8c9c41f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Privacy Policy",
+              "url": "https://iren.com/legal/privacy-policy"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:6e7e5a38e4daaf630df2b6e8b267c850e2c28687cdb48ef8e636b00b1ee6528e",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://iren.com/legal/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4302faa3d37f4f9176200833f1bf4d1e151b82f569a2b2e52ed09905fb03efb2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://iren.com/legal/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3ecdc46d88dc97e7634cf09e887fa544928c144cb1bdd388bbbf535cb77fed57"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Blogs Read insights and updates from our team and industry experts.",
+              "url": "https://iren.com/resources/blog"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:660237fdf916bc6c1d1f3f8a9eceaef638def81ff756f706dfed76b389f25d63",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Blogs Read insights and updates from our team and industry experts.",
+                  "url": "https://iren.com/resources/blog"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "799457a99a515a5c1a37aca569d68a09eed1410d7fef4f5c601ead1cd3b5d54f"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Blogs Read insights and updates from our team and industry experts.",
+                  "url": "https://iren.com/resources/blog"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7280f73ca1243663c533b05b963771c3795f8d01489ab4dc4693c90289c16d1e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Resources",
+              "url": "https://iren.com/investors/resources"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:64455dd83b7a6fb5aa5a218429ebfbf415b4d4efee54c5f648027ec0ca7901eb",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Resources",
+                  "url": "https://iren.com/investors/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f8df7b5b9bfa8647beba0a69e95c73ae127b6de2166cd5f5ad387caf4c8074e7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Resources",
+                  "url": "https://iren.com/investors/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "3c9f124778346a9fd0c767a90380bb996a3dd3c2ef1505c30790cd9a1468be77"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Contact",
+              "url": "https://iren.com/investors/contact"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:623c474f049708a6b35ba485b3cb4fd9341b91440a174fe82fe6ec5473c32bab",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact",
+                  "url": "https://iren.com/investors/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "39f5bd45cb65115fb962ab269a339a34945a26ce65857810bba6c0e79851c698"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact",
+                  "url": "https://iren.com/investors/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d387277b417c887267d9084f34447ae18f2acdc18bb593faefbcc1f766e7ca01"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Sweetwater",
+              "url": "https://iren.com/data-centers/sweetwater"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:5c486b80b6449ba7bc4508aaadaef5e4ece0aa0c1f193c1817f6cfbaed4cb15d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sweetwater",
+                  "url": "https://iren.com/data-centers/sweetwater"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a6cbe43e45b10a5af92e91793d35a18a28837a211b81a0f9242d201557a47b2c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sweetwater",
+                  "url": "https://iren.com/data-centers/sweetwater"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "13a04b4f39b6d5992aaec3a787e723b80720e67295967b47b6b8f1bb4c58232c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Prince George",
+              "url": "https://iren.com/data-centers/prince-george"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:4fed614e05cfbdbd50a374bda88a45e18dd9aa93f512ceedb5bef7cac9e1a77b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Prince George",
+                  "url": "https://iren.com/data-centers/prince-george"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "41820d83b3b4def446df8f365dd4abe3e1a00746dd7f451d489eb8f1c4a9012f"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Prince George",
+                  "url": "https://iren.com/data-centers/prince-george"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9f357f26782f117c18d9c6d2fbcee2f9f13f4c857a0ab7b6d5f5bfa43a7ebdcc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Analysts",
+              "url": "https://iren.com/investors/analysts"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:49cf80c4ffdfb52ca876919ce7bcdef29a949cb69d0355d31691dd3a7e9311e7",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Analysts",
+                  "url": "https://iren.com/investors/analysts"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "199dbdf1e3b611009ae7ebdb25d15eb846db8c20951c598ca6e92fb6208bae47"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Analysts",
+                  "url": "https://iren.com/investors/analysts"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7bf96bbba614cbf5b5d7fd426420988254631334b76217ebcee8fd33364ad314"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Our Team",
+              "url": "https://iren.com/company/team"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:45848289a2e7fac4a5831ed28d358549577cb89583e8cdb9010eeee5eef8bbbb",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Our Team",
+                  "url": "https://iren.com/company/team"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "633d073bd0f57cd1c3e1f7034a4fc1a6e01a807fb52b22dfaf1cc182c7b9c8f4"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Our Team",
+                  "url": "https://iren.com/company/team"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fc6fc95499927b662de8db205fd1761ba8622d803bb4d8beda0a8dbfd7323e91"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Bundey",
+              "url": "https://iren.com/data-centers/bundey"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:44505395169debe92812623ae6c04c61ae04e1bc512230552244dda94dcfb2ec",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Bundey",
+                  "url": "https://iren.com/data-centers/bundey"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e77054b530067c3f209d7b7a63e1f9b21ad797c208c8c4d4bf2cc5e5e43630a8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Bundey",
+                  "url": "https://iren.com/data-centers/bundey"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d7f259d7659671f8a99da8ae7f3837b5452cbba279d3afa91fee31231a99e880"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Media Enquiries",
+              "url": "https://iren.com/media-enquiries"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:3d6285ab3b4aeca98cc86b219857702a001faa2aa5918c5e0c30dedc128b153a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Media Enquiries",
+                  "url": "https://iren.com/media-enquiries"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f1872c839ad0769e74b0b13ab2db7e35f1fe6c509d81d25ddd71b1446fbb1551"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Media Enquiries",
+                  "url": "https://iren.com/media-enquiries"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ed4bdb1d58e397356c382c540f921bbd1d46e1cfe49e1dec3dcd142307034890"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Mackenzie",
+              "url": "https://iren.com/data-centers/mackenzie"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:29e103004e98a0aecf2302e660d91dfa6e5730e8c9dd558140361c2e9617b5ee",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Mackenzie",
+                  "url": "https://iren.com/data-centers/mackenzie"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0a829e637688a15cadf4b68b6eb8ea55d6801b6210994848f66694c9424350bf"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Mackenzie",
+                  "url": "https://iren.com/data-centers/mackenzie"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f0efeb4102f593211ce0ab444a55849327dc9c287f60ffdb137f367c9b5d28c6"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Oklahoma",
+              "url": "https://iren.com/data-centers/oklahoma"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1b620723800fec63a09aef1025777f3d171e9c0ecabd35f46ab42c8a475d8740",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Oklahoma",
+                  "url": "https://iren.com/data-centers/oklahoma"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e5a8eed9b99b81018f0eb863b35788118596095821cda9c255143d6631c2577e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Oklahoma",
+                  "url": "https://iren.com/data-centers/oklahoma"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2704cfca6030b8e7317e9e32e0c064faa10213e4bc936933d392fbbae3ac00b4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Videos Watch our latest interviews, presentations, and project updates.",
+              "url": "https://iren.com/resources/video"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1353cfae2482edd0bb600a5e1db01c69a9d20212606c6c0189e2deb083895080",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Videos Watch our latest interviews, presentations, and project updates.",
+                  "url": "https://iren.com/resources/video"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fc0f9e47efdabed5dfcaa0d77611609af7755be25fb5e995474479f4c1dde0d2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Videos Watch our latest interviews, presentations, and project updates.",
+                  "url": "https://iren.com/resources/video"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b44d5dee193441c6d971fed8230ab600bbb4e5745c57f217bc48f78bc94b350f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Presentations",
+              "url": "https://iren.com/investors/presentations"
+            },
+            {
+              "form": null,
+              "published": null,
+              "title": "Investor Hub",
+              "url": "https://iren.com/investors/presentations"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1097ec6523bb24e3ee9859a28b4edd813d1a5596386abe74c36acd0bd5588047",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Presentations",
+                  "url": "https://iren.com/investors/presentations"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b8449aa37a139e3ec39758755a1218639d12933ccbdd956cb299a95d52800a46"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Presentations",
+                  "url": "https://iren.com/investors/presentations"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investor Hub",
+                  "url": "https://iren.com/investors/presentations"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4a36e1f39fb7371f65f0990969788eda73efc4940517856c6d6528a3c5862382"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Presentations",
+                  "url": "https://iren.com/investors/presentations"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Investor Hub",
+                  "url": "https://iren.com/investors/presentations"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6b540c6aa86c1e4b5295c2707e6886fdbf78cef07f54ab92ebb78ee6a08c5ba2"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "AI Cloud",
+              "url": "https://iren.com/solutions/gpu-cloud/ai-cloud"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:0a18266d26284628e96a0b2409d5bca71585a02ecce2fd1a2809f2d92d41644a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI Cloud",
+                  "url": "https://iren.com/solutions/gpu-cloud/ai-cloud"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "639ad3b645aa475dce741722547c2e964dbf0df64fd194dfe9e51e9e0076a66d"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "AI Cloud",
+                  "url": "https://iren.com/solutions/gpu-cloud/ai-cloud"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "aa6337715f55c5295fbe0f401889a14612f52b630141e0ca99491a779e5234e0"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Childress",
+              "url": "https://iren.com/data-centers/childress"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:07d0d594d36efe0466303ab997b5da17f8d9696aab8662910dfb034109fa8608",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Childress",
+                  "url": "https://iren.com/data-centers/childress"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "05a0da307d9891bd4b3fad2251c2c495e27c4a1876e900d46e3777708f68642e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Childress",
+                  "url": "https://iren.com/data-centers/childress"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "37d43894400de57a4800936e0f23dd13f57a0d1360ace6b14101d91376a3f76f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G",
+              "published": "2026-11-18",
+              "title": "SCHEDULE 13G filed 2026-11-18",
+              "url": "https://www.sec.gov/Archives/edgar/data/1878848/000159588826000170/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000159588826000170",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-18",
+                  "title": "SCHEDULE 13G filed 2026-11-18",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000159588826000170/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "cbad55b098ea108e8a5181093f3c44e74ece8772b3d8086f422e490655be01a2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-18",
+                  "title": "SCHEDULE 13G filed 2026-11-18",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000159588826000170/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e305e082925be44e413593901da9cd4f52666dbbb57c40b478bfccb820f5b249"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G",
+              "published": "2026-11-16",
+              "title": "SCHEDULE 13G filed 2026-11-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/1878848/000144658026000110/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000144658026000110",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000144658026000110/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c6414b6893d9b417b0992590f5dff63d5154b2d555aa00e40f4f8577e4a33ace"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000144658026000110/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c8a2e5da53b9ba4b3b03520d867d5e7e0971fe356a110e0c5e358a718261132a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G",
+              "published": "2026-11-19",
+              "title": "SCHEDULE 13G filed 2026-11-19",
+              "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926130230",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Exact rolling12/24-month cash funding and debt-service bridge.",
+            "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+            "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+            "Primary TTM reconstruction and independent consensus snapshots."
+          ],
+          "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-19",
+                  "title": "SCHEDULE 13G filed 2026-11-19",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "f9d41deed18ca4b2675d91dace0e72074f665b0e37e13a70013e5e5a5aa38117",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9e24e9b8e26a5f1fcfe263da96ee6758d39476c789c3231545923a6d6a3ef792"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-19",
+                  "title": "SCHEDULE 13G filed 2026-11-19",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Exact rolling12/24-month cash funding and debt-service bridge.",
+                "Complete customer recognition waterfall, renewal/credit and availability clauses.",
+                "Contemporaneous diluted shares and principal-to-carrying debt bridge through valuation date.",
+                "Primary TTM reconstruction and independent consensus snapshots."
+              ],
+              "report_hash": "462b9eb86c6a389c6441b4a428bba799b080870139119bfd6446a65418cb0095",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "36ac72eb258eebc1ff69fbd668644b7470dede29c0ea83a10a4a9bcceb0c0bd9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "IREN"
+        }
+      ]
+    },
+    "sources": {
+      "q1": {
+        "title": "IREN Q1 FY2027 issuer results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published": "2026-11-05",
+        "period": "Three months ended 2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "filing": {
+        "title": "IREN Q1 FY2027 10-Q, issuer XBRL copy",
+        "url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published": "2026-11-05",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "cover": {
+        "title": "SEC filing cover and ordinary shares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published": "2026-11-05",
+        "period": "Shares as of 2026-10-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "fy26": {
+        "title": "IREN FY2026 issuer release",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+        "published": "2026-08-27",
+        "period": "FY2026 and forward operating targets",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "IREN historical regular-session closing price",
+        "url": "https://stockanalysis.com/stocks/iren/history/",
+        "published": null,
+        "period": "2026-11-25 regular close",
+        "last_verified_at": "2026-11-26"
+      },
+      "ownership": {
+        "title": "November 19 Schedule 13G filing index",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/0001104659-26-130230-index.html",
+        "published": "2026-11-19",
+        "period": "Beneficial ownership filing, not operating results",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-iren-q1-2027-20261117": {
+        "id": "call-iren-q1-2027-20261117",
+        "title": "IREN — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/iren/transcripts/740046-q1-2027/",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "iren",
+        "quarter_id": "iren-2026-09-30",
+        "call_date": "2026-11-05",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-iren-q2-note": {
+        "id": "deep-cloud-iren-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/R30.htm",
+        "title": "Primary financing disclosure: iren-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Percent / stated interest rates"
+      },
+      "deep-cloud-iren-q3": {
+        "id": "deep-cloud-iren-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-q1fy27": {
+        "id": "iren-q1fy27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-selected-note": {
+        "id": "iren-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-iren-snapshot": {
+        "id": "liquidity-iren-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11T10:27:12Z",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected September 30, 2026 availability passages. The first two amounts refer to DDTL and USPP notes; the $1,500M amount refers to GPU Financing 2.0. These commitments remain conditional."
+      },
+      "rate-iren-gpu2-fixed": {
+        "id": "rate-iren-gpu2-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 August 25, 2026 9.00 % $ 2,447"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-iren-horizon": {
+        "id": "v2-iren-horizon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm",
+        "title": "IREN Horizon 1 delivery announcement",
+        "published_at": "2026-08-13",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-iren-q": {
+        "id": "v2-iren-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN Q1 FY2027 10-Q",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-iren-2026q2": {
+        "id": "watch-iren-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000014/a991irenreportsq2fy26res.htm",
+        "title": "Watch Iren 2026Q2",
+        "published_at": "2026-02-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2026q4": {
+        "id": "watch-iren-2026q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+        "title": "Watch Iren 2026Q4",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2027q1": {
+        "id": "watch-iren-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Watch Iren 2027Q1",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-release": {
+        "id": "watch-iren-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "title": "Watch Iren Release",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD ARR; operating target",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-iren-selected-issue": {
+        "id": "deep-cloud-iren-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-iren-gpu2-effective": {
+        "id": "rate-iren-gpu2-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 May 31, 2029 10.70 % 947 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-fixed": {
+        "id": "rate-iren-gpu3-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bears a fixed annual interest rate of 9.51% implied by the scheduled payments"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-effective": {
+        "id": "rate-iren-gpu3-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 3.0 August 31, 2029 10.38 % 355 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-ddtl": {
+        "id": "rate-iren-ddtl",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-DDTL",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bearing interest at one-month Term SOFR plus 2.25%"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

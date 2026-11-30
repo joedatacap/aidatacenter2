@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "IREN",
+    "as_of": "2026-11-26",
+    "bridge": {
+      "unit": "USD millions except ratios",
+      "economic_shares_used_for_ev_m": 424.357381,
+      "ev_exceptions": [],
+      "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+      "common_equity_m": 5452.99234585,
+      "economic_diluted_equity_m": null,
+      "enterprise_value_m": 12138.99234585,
+      "status": "mixed_date_basic_reference",
+      "partial_ev_m": 12138.99234585,
+      "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+      "ev_missing": [],
+      "input_periods": {
+        "price": {
+          "period": "2026-11-25 16:00 EST",
+          "source": "price",
+          "unit": "USD/share"
+        },
+        "common_shares": {
+          "period": "2026-10-30",
+          "source": "cover",
+          "unit": "millions"
+        },
+        "diluted_shares": {
+          "period": "2026-11-26",
+          "source": "cover",
+          "unit": "millions"
+        },
+        "cash": {
+          "period": "2026-09-30",
+          "source": "filing",
+          "unit": "USD millions"
+        },
+        "debt": {
+          "period": "2026-09-30",
+          "source": "filing",
+          "unit": "USD millions"
+        },
+        "preferred": {
+          "period": "2026-09-30",
+          "source": "filing",
+          "unit": "USD millions"
+        },
+        "noncontrolling_interest": {
+          "period": "2026-09-30",
+          "source": "filing",
+          "unit": "USD millions"
+        }
+      },
+      "ttm_m": {
+        "revenue": 694.7,
+        "ebitda": null,
+        "net_income": null,
+        "fcf": null
+      },
+      "ev_revenue": 17.47371864956096,
+      "ev_ebitda": null,
+      "pe": null,
+      "fcf_yield_pct": null,
+      "forward": [
+        {
+          "year": 2027,
+          "period": "FY2027: 2026-07-01 through 2027-06-30",
+          "ev_revenue": 5.813693652227012,
+          "ev_ebitda": 15.756739805101246,
+          "partial_ev_revenue": 5.813693652227012,
+          "partial_ev_ebitda": 15.756739805101246
+        },
+        {
+          "year": 2028,
+          "period": "FY2028: 2027-07-01 through 2028-06-30",
+          "ev_revenue": 2.23966648447417,
+          "ev_ebitda": 3.998350575049407,
+          "partial_ev_revenue": 2.23966648447417,
+          "partial_ev_ebitda": 3.998350575049407
+        }
+      ]
+    },
+    "analysis": {
+      "status": "Conditional sensitivity, not an unconditional12-month price target",
+      "horizon": "2027-11-26 using forward FY2028 earnings proxy",
+      "method": "EV=FY2028 adjusted EBITDA*multiple; common equity=max(0,EV-assumed debt-finance leases + unrestricted cash - other claims); price=common equity/assumed diluted shares. Debt field already includes finance leases: subtract once.",
+      "scenarios": [
+        {
+          "scenario": "bear",
+          "forward_fy2028_adjusted_ebitda": 1763.2,
+          "ev_ebitda": 6,
+          "assumed_debt_and_finance_leases": 14000,
+          "assumed_unrestricted_cash": 1000,
+          "assumed_other_claims": 500,
+          "assumed_diluted_shares": 650,
+          "enterprise_value": 10579.2,
+          "raw_common_equity": -2920.8,
+          "common_equity": 0,
+          "price": 0.0,
+          "deficit": true
+        },
+        {
+          "scenario": "base",
+          "forward_fy2028_adjusted_ebitda": 3436.0,
+          "ev_ebitda": 8,
+          "assumed_debt_and_finance_leases": 16000,
+          "assumed_unrestricted_cash": 1500,
+          "assumed_other_claims": 500,
+          "assumed_diluted_shares": 550,
+          "enterprise_value": 27488.0,
+          "raw_common_equity": 12488.0,
+          "common_equity": 12488.0,
+          "price": 22.71,
+          "deficit": false
+        },
+        {
+          "scenario": "bull",
+          "forward_fy2028_adjusted_ebitda": 5374.0,
+          "ev_ebitda": 10,
+          "assumed_debt_and_finance_leases": 18000,
+          "assumed_unrestricted_cash": 2000,
+          "assumed_other_claims": 500,
+          "assumed_diluted_shares": 500,
+          "enterprise_value": 53740.0,
+          "raw_common_equity": 37240.0,
+          "common_equity": 37240.0,
+          "price": 74.48,
+          "deficit": false
+        }
+      ],
+      "multiple_basis": "Author6/8/10x scenarios, not observed peer multiples. Lower multiple reflects replacement capex/contract runoff and execution risk; upper requires durable utilization and refinancing. EBITDA capitalizes neither full GPU replacement nor contracted debt service: cross-check negative FCF. Standardized EBITDA in model metrics includes SBC; scenario multiples here are on separately disclosed adjusted EBITDA only.",
+      "capital_basis": "Debt, cash,500M other-claims buffer and500/550/650M diluted shares are explicit future sensitivities, not sourced forecasts. Financing rollforward is unresolved; no scenario probability or weighted target.",
+      "reverse": {
+        "price": 12.85,
+        "assumed_shares": 550,
+        "assumed_net_claims": 15000,
+        "ev_ebitda": 8,
+        "required_adjusted_ebitda": 2758.4375,
+        "method": "(price*assumed shares + debt16000 - cash1500 + claims500)/8; author capital basis, not market consensus."
+      },
+      "sources": [
+        "price",
+        "cover",
+        "q1"
+      ]
+    },
+    "sources": {
+      "q1": {
+        "title": "IREN Q1 FY2027 issuer results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published": "2026-11-05",
+        "period": "Three months ended 2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "filing": {
+        "title": "IREN Q1 FY2027 10-Q, issuer XBRL copy",
+        "url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published": "2026-11-05",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "cover": {
+        "title": "SEC filing cover and ordinary shares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published": "2026-11-05",
+        "period": "Shares as of 2026-10-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "fy26": {
+        "title": "IREN FY2026 issuer release",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+        "published": "2026-08-27",
+        "period": "FY2026 and forward operating targets",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "IREN historical regular-session closing price",
+        "url": "https://stockanalysis.com/stocks/iren/history/",
+        "published": null,
+        "period": "2026-11-25 regular close",
+        "last_verified_at": "2026-11-26"
+      },
+      "ownership": {
+        "title": "November 19 Schedule 13G filing index",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/0001104659-26-130230-index.html",
+        "published": "2026-11-19",
+        "period": "Beneficial ownership filing, not operating results",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-iren-q1-2027-20261117": {
+        "id": "call-iren-q1-2027-20261117",
+        "title": "IREN — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/iren/transcripts/740046-q1-2027/",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "iren",
+        "quarter_id": "iren-2026-09-30",
+        "call_date": "2026-11-05",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-iren-q2-note": {
+        "id": "deep-cloud-iren-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/R30.htm",
+        "title": "Primary financing disclosure: iren-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Percent / stated interest rates"
+      },
+      "deep-cloud-iren-q3": {
+        "id": "deep-cloud-iren-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-q1fy27": {
+        "id": "iren-q1fy27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-selected-note": {
+        "id": "iren-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-iren-snapshot": {
+        "id": "liquidity-iren-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11T10:27:12Z",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected September 30, 2026 availability passages. The first two amounts refer to DDTL and USPP notes; the $1,500M amount refers to GPU Financing 2.0. These commitments remain conditional."
+      },
+      "rate-iren-gpu2-fixed": {
+        "id": "rate-iren-gpu2-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 August 25, 2026 9.00 % $ 2,447"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-iren-horizon": {
+        "id": "v2-iren-horizon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm",
+        "title": "IREN Horizon 1 delivery announcement",
+        "published_at": "2026-08-13",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-iren-q": {
+        "id": "v2-iren-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN Q1 FY2027 10-Q",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-iren-2026q2": {
+        "id": "watch-iren-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000014/a991irenreportsq2fy26res.htm",
+        "title": "Watch Iren 2026Q2",
+        "published_at": "2026-02-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2026q4": {
+        "id": "watch-iren-2026q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+        "title": "Watch Iren 2026Q4",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2027q1": {
+        "id": "watch-iren-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Watch Iren 2027Q1",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-release": {
+        "id": "watch-iren-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "title": "Watch Iren Release",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD ARR; operating target",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-iren-selected-issue": {
+        "id": "deep-cloud-iren-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-iren-gpu2-effective": {
+        "id": "rate-iren-gpu2-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 May 31, 2029 10.70 % 947 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-fixed": {
+        "id": "rate-iren-gpu3-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bears a fixed annual interest rate of 9.51% implied by the scheduled payments"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-effective": {
+        "id": "rate-iren-gpu3-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 3.0 August 31, 2029 10.38 % 355 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-ddtl": {
+        "id": "rate-iren-ddtl",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-DDTL",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bearing interest at one-month Term SOFR plus 2.25%"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

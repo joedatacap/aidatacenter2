@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "research_as_of": "2026-11-27",
+    "source_freshness": {
+      "CRWV": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-27",
+        "last_filing_check": "2026-11-24T05:39:21.965245+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement.",
+        "underwriting_cutoff": "2026-11-27T09:00:00Z"
+      },
+      "NBIS": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-27",
+        "last_filing_check": "2026-11-24T05:39:22.803612+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement.",
+        "underwriting_cutoff": "2026-11-27T09:00:00Z"
+      },
+      "IREN": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:23.528067+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "APLD": {
+        "statement_period_end": "2026-08-31",
+        "statement_age_days_at_build": 91,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:24.174198+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "HUT": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:24.837361+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "WULF": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:25.556392+00:00",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "WYFI": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:36Z",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "SHAZ": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:36Z",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      },
+      "AGPU": {
+        "statement_period_end": "2026-09-30",
+        "statement_age_days_at_build": 61,
+        "research_reviewed": "2026-11-26",
+        "last_filing_check": "2026-11-24T05:39:36Z",
+        "evaluated_on": "2026-11-30",
+        "scope": "A newer retrieval or market session does not refresh a statement."
+      }
+    },
+    "cohort": [
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "cik": "1769628",
+        "business_model": "Consolidated GPU cloud: capital-intensive contracted service revenue; debt/project financing and prepayments fund hardware before delivery. Enterprise growth must be translated through replacement costs and common-equity claims.",
+        "resource": "/api/v1/companies/CRWV.json"
+      },
+      {
+        "ticker": "NBIS",
+        "name": "Nebius Group",
+        "cik": "1513845",
+        "business_model": "Integrated AI cloud: owned and colocated GPU infrastructure, cloud software and managed inference; dedicated hyperscaler contracts plus third-party cloud customers. Consolidated Avride/TripleTen and investment stakes require separate treatment.",
+        "resource": "/api/v1/companies/NBIS.json"
+      },
+      {
+        "ticker": "IREN",
+        "name": "IREN",
+        "cik": "1878848",
+        "business_model": "Vertically integrated GPU cloud: owned power/data centers plus financed compute; residual Bitcoin operations transitioning out.",
+        "resource": "/api/v1/companies/IREN.json"
+      },
+      {
+        "ticker": "APLD",
+        "name": "Applied Digital",
+        "cik": "1144879",
+        "business_model": "HPC data-center landlord / hosting",
+        "resource": "/api/v1/companies/APLD.json"
+      },
+      {
+        "ticker": "HUT",
+        "name": "Hut 8",
+        "cik": "1964789",
+        "business_model": "Power infrastructure / compute / Bitcoin",
+        "resource": "/api/v1/companies/HUT.json"
+      },
+      {
+        "ticker": "WULF",
+        "name": "TeraWulf",
+        "cik": "1083301",
+        "business_model": "HPC infrastructure / Bitcoin mining",
+        "resource": "/api/v1/companies/WULF.json"
+      },
+      {
+        "ticker": "WYFI",
+        "name": "WhiteFiber",
+        "cik": "2042022",
+        "business_model": "GPU cloud / colocation",
+        "resource": "/api/v1/companies/WYFI.json"
+      },
+      {
+        "ticker": "SHAZ",
+        "name": "SharonAI Holdings",
+        "cik": "2068385",
+        "business_model": "Emerging GPU cloud / infrastructure",
+        "resource": "/api/v1/companies/SHAZ.json"
+      },
+      {
+        "ticker": "AGPU",
+        "name": "Axe Compute",
+        "cik": "1446159",
+        "business_model": "Transition from Access GPU-capacity resale and ATH treasury exposure to owned Build clusters. Public information only; historical Access economics do not establish future Build margins.",
+        "resource": "/api/v1/companies/AGPU.json"
+      }
+    ],
+    "benchmarks": [
+      "QQQ",
+      "NVDA"
+    ],
+    "reference_price_date": "2026-11-25",
+    "market_history_status": "unavailable",
+    "data_policy": "Dated issuer evidence, independent scenario estimates and analyst judgment. Full source registers accompany company records."
+  }
+}

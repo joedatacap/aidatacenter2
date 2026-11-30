@@ -1,0 +1,1138 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "APLD",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "apld-delivery-change",
+        "label": "Campus delivery update",
+        "display": "Polaris Forge 1 live critical IT capacity reaches 250 MW",
+        "scope": "Post-August-quarter delivery disclosure",
+        "as_of": "2026-10-07",
+        "source_ids": [
+          "watch-apld-release"
+        ],
+        "status": "reported",
+        "note": "Recognized consolidated revenue includes fit-out services and ChronoScale; campus MW is not a revenue run rate."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "APLD",
+      "status": "updated",
+      "checked_at": "2026-11-24T05:39:24.174198+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001144879.json",
+          "result": "SEC submissions read 2026-11-24T05:39:24 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://ir.applieddigital.com/news-events/press-releases",
+          "result": "November 23 bridge and hyperscaler lease announcements reviewed separately. Latest results release remains October 7."
+        },
+        {
+          "url": "https://ir.applieddigital.com/news-events/ir-calendar",
+          "result": "No future earnings date listed."
+        },
+        {
+          "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings",
+          "result": "Issuer filing index checked alongside SEC submissions."
+        }
+      ],
+      "events": [
+        {
+          "title": "Delta Forge 1 closes a $300 million delayed-draw bridge",
+          "publication_date": "2026-11-23",
+          "observation_date": "2026-11-23",
+          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured",
+          "detail": "The Louisiana project facility has a 364-day term at SOFR plus 300 basis points, secured by project assets. Draws depend on construction milestones, approvals, lender consent and covenants. The drawn amount is undisclosed. Applied Digital expects to seek further completion financing.",
+          "category": "financing",
+          "supporting_passages": [
+            "The bridge facility consists of a $300 million delayed draw term loan with a 364-day maturity, bearing interest at the Secured Overnight Financing Rate (“SOFR”) plus 300 basis points.",
+            "The loan is prepayable at any time without premium and is secured by the assets of the project."
+          ]
+        },
+        {
+          "title": "Applied Digital signs an 18-year lease for 150 MW",
+          "publication_date": "2026-11-23",
+          "observation_date": "2026-11-23",
+          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
+          "detail": "An unnamed investment-grade hyperscaler contracted for 150 MW of critical IT capacity. Applied Digital estimates $5.4 billion of base-term contracted revenue. Delivery is targeted to begin in the first half of 2028, subject to development milestones, utility arrangements and approvals. Customer acceptance and recognized revenue have not been reported for this lease.",
+          "category": "contract_and_buildout",
+          "supporting_passages": [
+            "The lease provides for approximately $5.4 billion in base-term contracted revenue",
+            "Delivery of the capacity is currently anticipated to begin in the first half of calendar 2028, subject to applicable development milestones, utility arrangements and regulatory approvals."
+          ]
+        }
+      ],
+      "gaps": [
+        "The bridge release does not establish the amount drawn. The lessee is unnamed and delivery depends on milestones, utilities and approvals.",
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "APLD",
+          "status": "updated",
+          "checked_at": "2026-11-23T05:19:41.772176+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001144879.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. Post-cutoff forms: 2026-11-20 SCHEDULE 13D/A, 2026-11-20 4."
+            },
+            {
+              "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings",
+              "result": "Reviewed the November 20 Schedule 13D/A and Form 4 on Applied Digital’s investment in ChronoScale."
+            },
+            {
+              "url": "https://ir.applieddigital.com/news-events/press-releases",
+              "result": "Reviewed issuer releases for new earnings, financing and buildout disclosures."
+            },
+            {
+              "url": "https://ir.applieddigital.com/news-events/ir-calendar",
+              "result": "Reviewed the issuer calendar for a confirmed results date."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226052998/form8-k.htm",
+              "result": "ChronoScale’s November 18 Form 8-K sets out conditions on its Odessa partnership, financing and GPU services agreement."
+            }
+          ],
+          "events": [
+            {
+              "title": "Applied Digital funds a $97M convertible loan to ChronoScale",
+              "publication_date": "2026-11-20",
+              "observation_date": "2026-11-18",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053589/xslSCHEDULE_13D_X02/primary_doc.xml",
+              "detail": "Applied Digital reported funding the full $97 million unsecured, non-interest-bearing note to ChronoScale. Conversion into 12,125,000 ChronoScale common shares at $8 requires the specified approval to take effect. Otherwise the principal matures December 31, 2026. Applied Digital is the lender. The reported transaction does not revise its historical consolidated debt or cash balance.",
+              "category": "investment_financing",
+              "supporting_passages": [
+                "providing for an unsecured loan in the aggregate principal amount of $97.0 million (the \"Principal Amount\"), the entire amount of which has been funded.",
+                "Upon the effectiveness of the Stockholder Approval (as defined below), the outstanding Principal Amount will automatically convert into 12,125,000 shares of Common Stock, equal to the Principal Amount divided by $8.00 per share, subject to adjustment for stock splits, combinations and reclassifications.",
+                "No interest accrues or is payable on the Principal Amount, including during the existence of any event of default.",
+                "If not otherwise converted pursuant to its terms as described above into shares of Common Stock, the outstanding Principal Amount will mature on December 31, 2026 (the \"Maturity Date\")."
+              ]
+            },
+            {
+              "title": "ChronoScale signs agreements for a phased Odessa deployment",
+              "publication_date": "2026-11-18",
+              "observation_date": "2026-11-18",
+              "source_url": "https://ir.chronoscale.com/press-releases/detail/796/chronoscale-announces-new-development-partnership-to",
+              "detail": "ChronoScale, which Applied Digital controls, announced agreements for a 50/50 development partnership with STN. The customer ordered a 65 MW first phase targeted for the first half of 2027. ChronoScale estimates up to $7.5 billion of partnership contract value over six years, subject to performance and delivery. Later phases are potential orders. No operating capacity, customer acceptance or Applied Digital revenue is recorded from this announcement.",
+              "category": "contract_and_buildout",
+              "supporting_passages": [
+                "entered into definitive agreements to form a 50/50 development partnership with STN, Inc. to develop its Odessa, Texas site",
+                "The agreement contemplates AI infrastructure capacity across three phases with the first phase ordered and scheduled for deployment in the first half of calendar year 2027.",
+                "the expected up to $7.5 billion TCV of the confirmed 65 MW first phase",
+                "up to $7.5 billion in total contract value (“TCV”) to the partnership over six years."
+              ]
+            }
+          ],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "Remaining 25 MW against year-end delivery schedule.",
+      "Project financing targeted Q1 CY2027 at Delta Forge 1 and Polaris Forge 3."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "delivery"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-24",
+              "title": "Applied Digital Achieves Initial 25 MW Ready for Service in Harwood, North Dakota, for Hyperscaler, Completes Base-Build Commissioning of First 75 MW",
+              "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e6abf35ad1b68e32d9ed8836ec2d5bb1782c9a4a00a02ea083c0b0fb47f56a45",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-24",
+                  "title": "Applied Digital Achieves Initial 25 MW Ready for Service in Harwood, North Dakota, for Hyperscaler, Completes Base-Build Commissioning of First 75 MW",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+              ],
+              "revision_id": "482f49b4992f98fc26466adeca1c7ef58e12d909cafe0c3d8cf51c7f0df47a80"
+            },
+            {
+              "categories": [
+                "delivery"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-24",
+                  "title": "Applied Digital Achieves Initial 25 MW Ready for Service in Harwood, North Dakota, for Hyperscaler, Completes Base-Build Commissioning of First 75 MW",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+              ],
+              "revision_id": "5d73833423dcdd4f58e3211a2f91ae3b73eb26fb593265b13da41b529dd49391"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "delivery",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-23",
+              "title": "Applied Digital Secures New 150 MW, 18-Year Lease with Tier-One Investment-Grade Hyperscaler, Bringing Contracted Base-Term Revenue Above $41 Billion",
+              "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ce818cdced927a38e8827b14da495cab6855addfc2438316f066363adc6ecbf2",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-23",
+                  "title": "Applied Digital Secures New 150 MW, 18-Year Lease with Tier-One Investment-Grade Hyperscaler, Bringing Contracted Base-Term Revenue Above $41 Billion",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "045d54e1daddfd77e054af7e727321c55ef39cb82755a4dd0958c86363c1b86f"
+            },
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-23",
+                  "title": "Applied Digital Secures New 150 MW, 18-Year Lease with Tier-One Investment-Grade Hyperscaler, Bringing Contracted Base-Term Revenue Above $41 Billion",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "118a87fa4923be8929caf2214abfbbe46d417527181bc191a5b941488f2c633f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "financing"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": "2026-11-23",
+              "title": "Applied Digital Announces $300 Million Senior Secured Bridge Facility Led by a Leading Global Financial Institution",
+              "url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a95827bb7273566d023fa74299842526ed0ee4c68d1423b92c2838c2dafa1a47",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-23",
+                  "title": "Applied Digital Announces $300 Million Senior Secured Bridge Facility Led by a Leading Global Financial Institution",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "3ec4d63573bb81d506f6597b8da69ae29f159f82fc0806038ae492fc4a0b4e98"
+            },
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": "2026-11-23",
+                  "title": "Applied Digital Announces $300 Million Senior Secured Bridge Facility Led by a Leading Global Financial Institution",
+                  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "18382b1213621d63f770843c4c0009bf1ab37360390be451491b43a59d82a2fb"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-12",
+              "title": "SCHEDULE 13G/A filed 2026-11-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588826000168/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000159588826000168",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-12",
+                  "title": "SCHEDULE 13G/A filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588826000168/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "79708cd421ea890b0f4f6fee641b0552407df36f1c545b0091d0caba4dc1d1e3"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-12",
+                  "title": "SCHEDULE 13G/A filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588826000168/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5d40782ab8b7f278f8559df53726b86bcafcecee49e4421504362eabd4f2f29d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "8-K",
+              "published": "2026-11-24",
+              "title": "8-K filed 2026-11-24",
+              "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000149315226054002",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-24",
+                  "title": "8-K filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "1378969ec3d9fcd6c00eeefe1f2cd9e9efb22683e734f823c8337257d16c590a"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "8-K",
+                  "published": "2026-11-24",
+                  "title": "8-K filed 2026-11-24",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0308f97aea9f880f50bfb692cb854784f66cb0e4855aa41514c9411ae4e7c700"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13D/A",
+              "published": "2026-11-20",
+              "title": "SCHEDULE 13D/A filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053589/xslSCHEDULE_13D_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000149315226053589",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13D/A",
+                  "published": "2026-11-20",
+                  "title": "SCHEDULE 13D/A filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053589/xslSCHEDULE_13D_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a4efbacbb054a0472431f3ebca2617af6f9d760ec325bf066898d9a20da373e7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13D/A",
+                  "published": "2026-11-20",
+                  "title": "SCHEDULE 13D/A filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053589/xslSCHEDULE_13D_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "87c97dfc966cbbd53f73afbee35e4e5c5489a31c3e8bce44d154886555f84e12"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "known_document",
+          "ticker": "APLD"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-20",
+              "title": "4 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053504/xslF345X06/ownership.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000149315226053504",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            {
+              "input": "How many shares will new financing create?",
+              "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+            },
+            {
+              "input": "How much rent will reach common shareholders?",
+              "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+            },
+            "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+          ],
+          "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-20",
+                  "title": "4 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053504/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "fcfcf478a65bff756bd27cdb6a4e0550935daece13f7b420afa851e333f20445"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                }
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "329be6a1d27f2f9ee1b372c695c0d7116a2bece46a9ff1f72cae6eda042cd6ab"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-20",
+                  "title": "4 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226053504/xslF345X06/ownership.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+                "7645acee21c24f8888fa4daf3fe94413c5cc8c7d0b533c4c8387bf8687a4db9c"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                {
+                  "input": "How many shares will new financing create?",
+                  "source": "Reconcile Series G issuance and conversion terms in 8-Ks to the next 10-Q share count."
+                },
+                {
+                  "input": "How much rent will reach common shareholders?",
+                  "source": "Trace project debt, remaining build costs and preferred distributions in the next financing exhibits and 10-Q."
+                },
+                "Common-holder cash waterfall, parent-only liquidity and actual Series G issuance."
+              ],
+              "report_hash": "ab7bd9caa58c71fa5ff13fd9860b5c2fcccbb5c7f944b9cea32fbace2d2e9973",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2339d6b7a3c68eed9892fc4ccde1f1e020473862a51f1ee758e671ac50a5e24f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "APLD"
+        }
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "Applied Digital fiscal Q1 2027 Form 10-Q, lease Notes 9, 12 and 15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "published": "2026-10-07",
+        "period": "2026-08-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/apld/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/apld/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "lease": {
+        "title": "New 18-year hyperscaler lease",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
+        "published": "2026-11-23",
+        "period": "2026-11-23",
+        "last_verified_at": "2026-11-26"
+      },
+      "pf2": {
+        "title": "Polaris Forge 2 first ready-for-service tranche",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
+        "published": "2026-11-24",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      },
+      "qpr": {
+        "title": "Fiscal first-quarter results and delivery outlook",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results",
+        "published": "2026-10-07",
+        "period": "2026-08-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "seriesg": {
+        "title": "Form 8-K Series G amendment",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm",
+        "published": "2026-11-24",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      },
+      "split": {
+        "title": "Applied Digital SEC financial statements: business and organization",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487923000101/R7.htm",
+        "published": "2023-04-06",
+        "period": "2022-04-12",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "apld-balance": {
+        "id": "apld-balance",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Corp. Form10-Q 2026-08-31",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "apld-coupon": {
+        "id": "apld-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital — selected note terms",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "call-apld-q1-2027-20261117": {
+        "id": "call-apld-q1-2027-20261117",
+        "title": "Applied Digital — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/apld/transcripts/716233-q1-2027/",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "apld",
+        "quarter_id": "apld-2026-08-31",
+        "call_date": "2026-10-07",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-transition-apld-925-close": {
+        "id": "deep-transition-apld-925-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225024479/form8-k.htm",
+        "title": "Primary financing disclosure: apld-925-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-11-20",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "586dc20bf7e3e903db9f746e12a600f2a0f5d0bf28a8a4ad620b4578b63651bb",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-q": {
+        "id": "deep-transition-apld-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Corp. Form10-Q 2026-08-31",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "8d85420f1c01d417955b9470eda812dbb90c317c9144dfc665535196dd84ad33",
+        "source_unit": "USD thousands"
+      },
+      "liquidity-apld-snapshot": {
+        "id": "liquidity-apld-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "APLD liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Balance-sheet rows are USD thousands. Credit-facility phrases use USD millions. Structured amounts elsewhere are converted to USD.",
+        "excerpt_note": "Selected current-period table labels and values, with narrative fragments. These are separate extracted passages or cells, not continuous prose; intervening columns may be omitted."
+      },
+      "rate-apld-reported-termloan-average": {
+        "id": "rate-apld-reported-termloan-average",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Financing rate reference: apld-reported-termloan-average",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "weighted-average interest rate for the Company's term loans:",
+          "Weighted-average interest rate 7.3 %"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "v2-apld-q": {
+        "id": "v2-apld-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Applied Digital Q1 FY2027 10-Q",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-apld-2026q2": {
+        "id": "watch-apld-2026q2",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/142/applied-digital-reports-fiscal-second-quarter-2026-results",
+        "title": "Watch Apld 2026Q2",
+        "published_at": "2026-01-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2026q3": {
+        "id": "watch-apld-2026q3",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/148/applied-digital-reports-fiscal-third-quarter-2026-results",
+        "title": "Watch Apld 2026Q3",
+        "published_at": "2026-04-08",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2026q4": {
+        "id": "watch-apld-2026q4",
+        "url": "https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year",
+        "title": "Watch Apld 2026Q4",
+        "published_at": "2026-07-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-2027q1": {
+        "id": "watch-apld-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+        "title": "Watch Apld 2027Q1",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-apld-release": {
+        "id": "watch-apld-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000057/apldq127earningsrelease.htm",
+        "title": "Watch Apld Release",
+        "published_at": "2026-10-07",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "MW critical IT load; named campus",
+        "review_status": "primary_reviewed"
+      },
+      "deep-transition-apld-675-close": {
+        "id": "deep-transition-apld-675-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm",
+        "title": "Primary financing disclosure: apld-675-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-10",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "4c6ffe8123437be27749436a1894c057b181c4e3605f7c4662876ae32f17b327",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-700-close": {
+        "id": "deep-transition-apld-700-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226028899/form8-k.htm",
+        "title": "Primary financing disclosure: apld-700-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-06-16",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "17bc6f9c1d8757cb2560520d8ba33573b2466966d6dd70c097631e4e9a076b23",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-apld-275-close": {
+        "id": "deep-transition-apld-275-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224043604/form8-k.htm",
+        "title": "Primary financing disclosure: apld-275-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2024-11-05",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "03749ce9651e684f36fc18c3e5ced1c52455b533554ce6c3d2213d8dbfd5707e",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-apld-2030-925-coupon": {
+        "id": "rate-apld-2030-925-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225024479/form8-k.htm",
+        "title": "Financing rate reference: APLD-2030-925-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-11-20",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "9.250% Senior Secured Notes due 2030"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "rate-apld-2031-675-coupon": {
+        "id": "rate-apld-2031-675-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm",
+        "title": "Financing rate reference: APLD-2031-675-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-10",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "6.750% Senior Secured Notes due 2031"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      }
+    }
+  }
+}

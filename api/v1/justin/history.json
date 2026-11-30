@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": [
+    {
+      "company": "agpu",
+      "version_id": "101388874bc4b3d8ccb74ee12f123cfb1ea6676a9685d979ea439d6aead7e1a9",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "released",
+      "release": {
+        "published_at": "2026-11-26T05:43:17.065908+00:00",
+        "recorded_at": "2026-11-26T10:22:43.620679+00:00",
+        "source_url": "https://neocloud-watch.gpuchips.chatgpt.site/terminal/#/justin/agpu",
+        "version_id": "101388874bc4b3d8ccb74ee12f123cfb1ea6676a9685d979ea439d6aead7e1a9"
+      },
+      "rating": "Hold",
+      "horizon": "tactical",
+      "tactical_objective": {
+        "condition": "A daily close above $7.04 plus a public update confirming Georgia customer acceptance or service.",
+        "method": "Retest of the $7.91 November 17 earnings-session high. The prior session also reached $7.93.",
+        "price": 7.91,
+        "trigger": 7.04
+      },
+      "target_12m": null,
+      "thesis": "Georgia’s GPUs have power. Customer acceptance, billing and the cash margin on that work are still the steps that matter for shareholders.",
+      "invalidation": {
+        "price": 5.52,
+        "reason": "A daily close below the November 20 low breaks the rebound setup. A contract impairment would warrant an earlier review."
+      }
+    },
+    {
+      "company": "agpu",
+      "version_id": "9232699f984acbb587d90d9f5cf54001a7b2b2727fce2a815b153aec5a3f32d2",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold / evidence-gated speculative exposure; new capital waits for acceptance and funding economics",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Public contract size is material, but its conversion into per-share cash is unresolved. Q3 operating result excluding digital gains was−3.652074M. Larger common-equivalent exposure, customer funding obligations and Duos concentration matter more than a basic-market-cap-versus-cash shortcut.",
+      "invalidation": [
+        "Documented failed acceptance or new adverse roadmap revision.",
+        "Funding/actual dilution that destroys modeled per-share cash; renegotiated customer or cost coverage.",
+        "No automatic missed revised deadline beforeMarch31 2027 merely because30–90days passes."
+      ]
+    },
+    {
+      "company": "apld",
+      "version_id": "8256a0c3c84aea2265044764911ba59e33825a9442249af2b6486dadd6dd2f1e",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "released",
+      "release": {
+        "published_at": "2026-11-26T05:43:17.065908+00:00",
+        "recorded_at": "2026-11-26T10:22:43.625310+00:00",
+        "source_url": "https://neocloud-watch.gpuchips.chatgpt.site/terminal/#/justin/apld",
+        "version_id": "8256a0c3c84aea2265044764911ba59e33825a9442249af2b6486dadd6dd2f1e"
+      },
+      "rating": "Hold",
+      "horizon": "tactical",
+      "tactical_objective": {
+        "condition": "A daily close above $12.50 with the delivery timetable and funding plan intact.",
+        "method": "One November 25 trading range ($1.72) above that day’s high ($12.50), rounded to $14.20.",
+        "price": 14.2,
+        "trigger": 12.5
+      },
+      "target_12m": null,
+      "thesis": "Another 25 MW would close the gap to the year-end delivery target. The equity case depends on how much rent reaches common shareholders after construction and financing costs.",
+      "invalidation": {
+        "price": 10.78,
+        "reason": "A daily close below the November 25 low breaks the setup. An announced delivery delay or funding gap would trigger an earlier review."
+      }
+    },
+    {
+      "company": "crwv",
+      "version_id": "432eb334db14b8152c4ab50073510c76ce0ae37ae961990003b257ca09be90a7",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold / no new fundamental Buy until financing and replacement economics are verified",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Contracted revenue supports a multi-year operating ramp, but a cash-intensive delivery model can increase debt faster than cash generation. The question is not whether backlog is large; it is how much sustainable unlevered cash survives hardware replacement and then belongs to common shareholders.",
+      "invalidation": [
+        "Bear concern weakens if verified collections plus executable financing cover delivery without disproportionate dilution and replacement economics support sustainable cash conversion.",
+        "Positive long-term thesis fails if recognition delays persist, financing cannot close, or annual cash capex fails to moderate without harming contracted delivery."
+      ]
+    },
+    {
+      "company": "crwv",
+      "version_id": "ddfeb6ba706c418000cee5c656f669ca1eb456d790113002ebbf4b1f3f9e1363",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "released",
+      "release": {
+        "published_at": "2026-11-26T05:43:17.065908+00:00",
+        "recorded_at": "2026-11-26T10:22:43.629860+00:00",
+        "source_url": "https://neocloud-watch.gpuchips.chatgpt.site/terminal/#/justin/crwv",
+        "version_id": "ddfeb6ba706c418000cee5c656f669ca1eb456d790113002ebbf4b1f3f9e1363"
+      },
+      "rating": "Hold",
+      "horizon": "tactical",
+      "tactical_objective": {
+        "condition": "A daily close above $43.10 plus issuer confirmation of customer cash receipts or financing.",
+        "method": "Retest of the November 23 close of $48.33, rounded to $48.",
+        "price": 48,
+        "trigger": 43.1
+      },
+      "target_12m": null,
+      "thesis": "Interest expense could absorb all of Q4 adjusted operating profit. A financing update would give the rebound a reason to last.",
+      "invalidation": {
+        "price": 37.4,
+        "reason": "A daily close below the November 25 low breaks the rebound thesis. A delivery cut or materially worse financing terms would also change the call."
+      }
+    },
+    {
+      "company": "iren",
+      "version_id": "c64914b5753ed176b83fcd7cf7383277f7319afd499b10455122d7126305f25e",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Watch / financing- and acceptance-dependent",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "The investable question is how much accepted GPU revenue survives hardware financing, replacement capex and dilution. Revenue growth can be strong while common-share cash generation remains negative.",
+      "invalidation": [
+        "Base FY27 revenue case fails if January-March quarterly revenue materially trails650M assumed here.",
+        "FY28 base requires100 average incremental productive MW with18M annual revenue perMW and90% capture; uncontracted or unfinanced deployment invalidates it.",
+        "No investable price target until future financing and diluted-share bridge reconcile."
+      ]
+    },
+    {
+      "company": "nbis",
+      "version_id": "1a956b2fc570f1bd6e87db393ac4f0f75c6d0a0b570810919f5fd41d38d388df",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:22:33.483236+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Long-term business opportunity is credible; funding and delivery determine whether it becomes attractive per-share value. Prefer conditional ownership over chasing the reported contract total. The base model grows strongly but remains materially cash-consuming through2028; require cash-funded construction and per-share economics before upgrading to Buy.",
+      "invalidation": [
+        "Further material delivery slippage without protected customer economics.",
+        "2027 funding coverage falls below management75% lower bound without a credible funded alternative.",
+        "Prepayments or receivable collections fail to match the construction schedule."
+      ]
+    },
+    {
+      "company": "agpu",
+      "version_id": "26fc661ca2586259358f4ee11b7b274e5aad064dc45a8795bbf2c9db6af74d67",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold / evidence-gated speculative exposure; new capital waits for acceptance and funding economics",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Public contract size is material, but its conversion into per-share cash is unresolved. Q3 operating result excluding digital gains was−3.652074M. Larger common-equivalent exposure, customer funding obligations and Duos concentration matter more than a basic-market-cap-versus-cash shortcut.",
+      "invalidation": [
+        "Documented failed acceptance or new adverse roadmap revision.",
+        "Funding/actual dilution that destroys modeled per-share cash; renegotiated customer or cost coverage.",
+        "No automatic missed revised deadline beforeMarch31 2027 merely because30–90days passes."
+      ]
+    },
+    {
+      "company": "apld",
+      "version_id": "edf4cf991888b00299ace95ab3117cdb9b84b54293b62fa99b3269ad89ecc1d7",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Under review",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Quarter-end project cash and contracted rent are substantial. The amount available to APLD common still depends on construction costs, debt service and Macquarie preferred distributions.",
+      "invalidation": [
+        "Tenant delivery slips or project financing requires material equity."
+      ]
+    },
+    {
+      "company": "crwv",
+      "version_id": "b0530b59ccea37ea98d31ff1851ed00921f5a4c9a1d46cfc2681a3a6ee2b0f93",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold / no new fundamental Buy until financing and replacement economics are verified",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Contracted revenue supports a multi-year operating ramp, but a cash-intensive delivery model can increase debt faster than cash generation. The question is not whether backlog is large; it is how much sustainable unlevered cash survives hardware replacement and then belongs to common shareholders.",
+      "invalidation": [
+        "Bear concern weakens if verified collections plus executable financing cover delivery without disproportionate dilution and replacement economics support sustainable cash conversion.",
+        "Positive long-term thesis fails if recognition delays persist, financing cannot close, or annual cash capex fails to moderate without harming contracted delivery."
+      ]
+    },
+    {
+      "company": "hut",
+      "version_id": "7e3c9ec08f6e2406a16c18f97d29f7688a273b2fb54c74daf359adb878dd2987",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Under review",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "The strongest evidence is the signed lease base. The test is whether first halls deliver on schedule while restricted project assets remain sufficient to finish them.",
+      "invalidation": [
+        "Initial service misses issuer dates or project funding requires parent recourse."
+      ]
+    },
+    {
+      "company": "iren",
+      "version_id": "90b327b29e0c459f777cf760b9c70b714dabec77db0e7941fc47f956eb3e61b8",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Watch / financing- and acceptance-dependent",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "The investable question is how much accepted GPU revenue survives hardware financing, replacement capex and dilution. Revenue growth can be strong while common-share cash generation remains negative.",
+      "invalidation": [
+        "Base FY27 revenue case fails if January-March quarterly revenue materially trails650M assumed here.",
+        "FY28 base requires100 average incremental productive MW with18M annual revenue perMW and90% capture; uncontracted or unfinanced deployment invalidates it.",
+        "No investable price target until future financing and diluted-share bridge reconcile."
+      ]
+    },
+    {
+      "company": "nbis",
+      "version_id": "31deb9cfe250501e3c22c0ae0a0eb89119487b6c456aea413f7bc5e9456c62ec",
+      "current_edition": false,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Long-term business opportunity is credible; funding and delivery determine whether it becomes attractive per-share value. Prefer conditional ownership over chasing the reported contract total. The base model grows strongly but remains materially cash-consuming through2028; require cash-funded construction and per-share economics before upgrading to Buy.",
+      "invalidation": [
+        "Further material delivery slippage without protected customer economics.",
+        "2027 funding coverage falls below management75% lower bound without a credible funded alternative.",
+        "Prepayments or receivable collections fail to match the construction schedule."
+      ]
+    },
+    {
+      "company": "shaz",
+      "version_id": "76c600cafe17b09b2aefa648eacea5cd01f781fecbc7743c11e350184904a9d0",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Under review",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "September RPO and its disclosed conversion timetable are stronger evidence for revenue than November TCV. The much larger capital commitments make the financing terms and customer go-lives decisive for common equity.",
+      "invalidation": [
+        "January ARR or early recognition diverges materially from the timetable.",
+        "Project debt reprices or requires more parent equity than disclosed."
+      ]
+    },
+    {
+      "company": "wulf",
+      "version_id": "d3ebc447bf56677146eb324892c939c3235fe1507cf18aca5121b98fd10cfa18",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Under review",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "Lake Mariner has a measured rent stream. Justified has a tenant and construction contract, but rent depends on 2027–28 deliveries. Warrant remeasurement makes net income an unreliable check on cash conversion.",
+      "invalidation": [
+        "CB-4/CB-5 miss revised phases or Justified permanent financing fails to close on acceptable terms."
+      ]
+    },
+    {
+      "company": "wyfi",
+      "version_id": "c44f1b90332087ea21fc8b1a08cec4d34cee2376559ddf8f44d949a0ebb75f5d",
+      "current_edition": true,
+      "recorded_at": "2026-11-26T10:28:33.613688+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Under review",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": null,
+      "thesis": "NC-1 reached 40 MW, but project-funding conditions and refundable prepayments make signed capacity a poor guide to freely available cash.",
+      "invalidation": [
+        "Long-stop refund becomes due or full facility draw requires fresh equity."
+      ]
+    },
+    {
+      "company": "crwv",
+      "version_id": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd",
+      "current_edition": true,
+      "recorded_at": "2026-11-27T09:21:04.048194+00:00",
+      "publication_status": "released",
+      "release": {
+        "published_at": "2026-11-28T02:22:12+00:00",
+        "recorded_at": "2026-11-28T02:22:44.418570+00:00",
+        "source_url": "https://github.com/joedatacap/aidatacenter2/issues/30#issuecomment-7232315969",
+        "version_id": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd"
+      },
+      "rating": "Hold / no new fundamental Buy",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": 48.601636089625664,
+      "thesis": "Hold / no new fundamental Buy at the $42.57 reference close. The illustrative base value is $48.60 (+14.2%), below a 30% analyst risk-margin hurdle. Its cash path still needs $26.08 billion of gross new borrowing plus $7.90 billion of gross equity, neither assured. This is a conditional scenario, not a firm fair-value target.",
+      "invalidation": [
+        "A Buy case needs confirmed collection of the approximately $9 billion deposits expected by roughly February 2027, sufficient closed project financing to replace the hypothetical debt draws, and a credible replacement-capex burden. Failure to obtain that funding or cash conversion invalidates the base rather than creating an automatic equity rescue."
+      ]
+    },
+    {
+      "company": "nbis",
+      "version_id": "e1b5d4f4156dc4b75b1b7c9708b7abbf1063cd19262e941470e2b2c9385539a0",
+      "current_edition": false,
+      "recorded_at": "2026-11-27T09:21:04.048194+00:00",
+      "publication_status": "publication_pending",
+      "release": null,
+      "rating": "Hold / high risk",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": 95.49642456585103,
+      "thesis": "Hold at the verified $84.99 close. The base scenario values a share at $95.50, only 12.4% upside, while modeled existing-holder dilution reaches 34.7%.",
+      "invalidation": [
+        "Upgrade only when a refreshed model offers at least 25% upside and no more than 25% dilution, supported by documented funding for at least 75% of planned capex and remaining New Jersey delivery by Q2 2027. Downgrade if funding coverage falls below 75% without replacement, or further delivery delays impair customer economics."
+      ]
+    },
+    {
+      "company": "nbis",
+      "version_id": "e11f77a70d6ee5692e15fe56d7a3544f7fb3c6266e4aa6c75e37cd251d5b6fc2",
+      "current_edition": true,
+      "recorded_at": "2026-11-28T02:14:55.852290+00:00",
+      "publication_status": "released",
+      "release": {
+        "published_at": "2026-11-28T02:22:12+00:00",
+        "recorded_at": "2026-11-28T02:22:44.418570+00:00",
+        "source_url": "https://github.com/joedatacap/aidatacenter2/issues/30#issuecomment-7232315969",
+        "version_id": "e11f77a70d6ee5692e15fe56d7a3544f7fb3c6266e4aa6c75e37cd251d5b6fc2"
+      },
+      "rating": "Hold / high risk",
+      "horizon": "investment",
+      "tactical_objective": null,
+      "target_12m": 95.49642456585103,
+      "thesis": "Hold at the verified $84.99 close. The base scenario values a share at $95.50, only 12.4% upside, while modeled existing-holder dilution reaches 34.7%.",
+      "invalidation": [
+        "Upgrade only when a refreshed model offers at least 25% upside and no more than 25% dilution, supported by documented funding for at least 75% of planned capex and remaining New Jersey delivery by Q2 2027. Downgrade if funding coverage falls below 75% without replacement, or further delivery delays impair customer economics."
+      ]
+    }
+  ]
+}

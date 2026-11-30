@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "SHAZ",
+    "as_of": "2026-11-26",
+    "analysis": {
+      "gap_12m_usd_m": null,
+      "gap_24m_usd_m": null,
+      "reason": "Timing of $5.3bn commitments plus $50m post-quarter additions is incomplete. Do not net them mechanically against $1.34bn of cash or treat $356m committed as cash drawn. Restricted deposits support contracts.",
+      "sources": [
+        "q",
+        "release",
+        "spv",
+        "indenture"
+      ],
+      "latest_change": "November 24 supplemental indenture removed the repayment covenant on the 4.75% June 2032 notes. Bondholder consent improves flexibility; it generates no additional cash."
+    },
+    "reported": {
+      "as_of": "2026-09-30",
+      "filed_at": "2026-11-16",
+      "scope": "Consolidated SharonAI Holdings",
+      "metrics": {
+        "debt": {
+          "id": "shaz-debt",
+          "value": 1007776066,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Borrowing carrying value; convertible notes include fair-value measurement",
+          "scope": "Consolidated SharonAI",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-shaz-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Borrowing carrying value; convertible notes include fair-value measurement",
+          "note": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+        },
+        "cash": {
+          "id": "shaz-cash",
+          "value": 1341257049,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Cash and cash equivalents; excludes separately classified restricted certificates",
+          "scope": "Consolidated SharonAI",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-shaz-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Cash and cash equivalents; excludes separately classified restricted certificates",
+          "note": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+        }
+      },
+      "notes": [
+        "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt."
+      ],
+      "liquidity": {
+        "takeaway": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt.",
+        "cash_caveat": "September 30 balance sheet. Borrowings exclude leases and contract liabilities; restricted cash and certificates are separate. Later facility commitments do not establish drawn debt.",
+        "facilities": [],
+        "excluded_balances": [
+          {
+            "label": "Restricted cash and equivalents",
+            "value": 158687424,
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-shaz-q3-2026"
+            ]
+          },
+          {
+            "label": "Noncurrent certificates of deposit",
+            "value": 162752568,
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "watch-shaz-q3-2026"
+            ]
+          }
+        ],
+        "notes": []
+      }
+    },
+    "instruments": [],
+    "rates": [
+      {
+        "id": "WATCH-SHAZ-FACILITY-A",
+        "ticker": "SHAZ",
+        "instrument": "Subsidiary Facility A",
+        "borrower": "SAI AU No.1 / No.3 Pty Ltd",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-09-28",
+        "kind": "contractual_loan_rate",
+        "rate_percent": 7.25,
+        "formula": null,
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "Initial fixed cash-pay rate steps up to 9.95% on specified dates. Facility A commitment up to $150M; drawn amount not established. Parent guarantee is limited and releasable, not assumed already released.",
+        "source_ids": [
+          "watch-shaz-facility"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      },
+      {
+        "id": "WATCH-SHAZ-FACILITY-B",
+        "ticker": "SHAZ",
+        "instrument": "Subsidiary Facility B",
+        "borrower": "SAI AU No.1 / No.3 Pty Ltd",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-09-28",
+        "kind": "contractual_loan_rate",
+        "rate_percent": 9.95,
+        "formula": null,
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "Fixed cash-pay rate; commitment up to $206M, drawn amount not established. Security and conditional guarantee are project-specific.",
+        "source_ids": [
+          "watch-shaz-facility"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "SharonAI Holdings third-quarter 10-Q: RPO, capital and commitments",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/shaz/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/shaz/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "November earnings and contract update",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/ex99-1.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30 with subsequent issuer updates",
+        "last_verified_at": "2026-11-26"
+      },
+      "spv": {
+        "title": "GPU-backed project finance announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+        "published": "2026-10-01",
+        "period": "2026-10-01",
+        "last_verified_at": "2026-11-26"
+      },
+      "indenture": {
+        "title": "SharonAI supplemental prospectus reproducing November 24 Form 8-K/indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+        "published": "2026-11-25",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-shaz-q2-2026-20261117": {
+        "id": "call-shaz-q2-2026-20261117",
+        "title": "SharonAI Holdings — Q2 2026 earnings call transcript",
+        "url": "https://www.roic.ai/quote/SHAZ/transcripts/2026-year/2-quarter",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "shaz",
+        "quarter_id": "shaz-2026-06-30",
+        "call_date": "2026-08-06",
+        "publisher": "Roic AI — earnings call transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-shaz-acceptance": {
+        "id": "watch-shaz-acceptance",
+        "url": "https://sharonai.com/press-releases/sharon-ai-successfully-delivers-ai-cloud-deployment-for-global-technology-customer/",
+        "title": "Sharon AI customer acceptance announcement",
+        "published_at": "2026-08-20",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q1-presentation": {
+        "id": "watch-shaz-q1-presentation",
+        "url": "https://sharonai.com/wp-content/uploads/2026/05/Sharon-AI-1Q26-Earnings-Call-Presentation-15-MAY-FINAL.pdf",
+        "title": "Sharon AI first quarter 2026 earnings presentation",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands; rounded",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-2026": {
+        "id": "watch-shaz-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036377/form10-q.htm",
+        "title": "SharonAI June 2026 Form 10-Q",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-release": {
+        "id": "watch-shaz-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036254/ex99-1.htm",
+        "title": "Sharon AI second quarter 2026 issuer release",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-2026": {
+        "id": "watch-shaz-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "title": "SharonAI September 2026 Form 10-Q",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-q3-calendar": {
+        "id": "watch-shaz-q3-calendar",
+        "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results/",
+        "title": "Sharon AI third quarter 2026 reporting announcement",
+        "published_at": "2026-11-02",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-release": {
+        "id": "watch-shaz-q3-release",
+        "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results/",
+        "title": "Sharon AI Q3 2026 results and operating update",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-facility": {
+        "id": "watch-shaz-facility",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
+        "title": "SharonAI subsidiary GPU financing facility",
+        "published_at": "2026-10-01",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

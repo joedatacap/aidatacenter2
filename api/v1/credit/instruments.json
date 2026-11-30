@@ -1,0 +1,1286 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-30",
+  "data": {
+    "schema_version": "1.0",
+    "review_date": "2026-11-30",
+    "instruments": [
+      {
+        "schema_version": "1.0",
+        "id": "crwv-dalton",
+        "issuer": "CRWV",
+        "name": "Dalton, Georgia — proposed Meta-linked GPU financing",
+        "review_date": "2026-11-30",
+        "terms": {
+          "borrower": {
+            "value": null,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "CoreWeave is the reported sponsor. No executed document establishing the exact legal borrower or SPV was verified."
+          },
+          "collateral": {
+            "value": "Reported GPU-backed financing for a Meta-serving data center in Dalton, Georgia",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "This is the reported proposed collateral story. Final security interests, perfection, eligible asset pool and collateral coverage are unverified."
+          },
+          "offtaker_support": {
+            "value": "Reported linkage to a Meta customer contract",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "Contract-supported project lending is not proof of an unconditional Meta debt guarantee. The credit agreement, direct agreement, termination protection and payment waterfall were not verified."
+          },
+          "parent_recourse": {
+            "value": null,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "Parent guarantees and carve-outs were not disclosed in the reviewed proposal report. Do not inherit DDTL 4.0 limited recourse or DDTL 5.5 full parent recourse."
+          },
+          "pricing": {
+            "value": "Initial discussion of 7%–7.5% yield",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "Unpriced market talk from November 25, reproduced November 26. This is neither a signed coupon nor a verified SOFR spread, effective accounting rate, trade yield or future company-wide borrowing cost."
+          },
+          "facility_size": {
+            "value": "Approximately $4.5B proposed",
+            "source_ids": [
+              "bloomberg-original",
+              "bloomberg-syndication"
+            ],
+            "note": "Preliminary marketed size, not a signed commitment, drawn principal or cash received."
+          },
+          "arrangers": {
+            "value": "Morgan Stanley and MUFG, as reported",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "Reported preparation of a loan sale does not establish the banks’ final legal commitment or allocation."
+          },
+          "use_of_proceeds": {
+            "value": "Reported escrow-funded GPU purchases for Dalton",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "The report describes purpose-restricted access to an escrow account. No actual funded escrow or draw was verified; no unrestricted parent cash is inferred."
+          },
+          "amortization": {
+            "value": "Reported gradual repayment over the loan life",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "No executed repayment calendar or maturity date was verified."
+          },
+          "maturity": {
+            "value": null,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "The reviewed market report does not establish a contractual tenor or maturity."
+          },
+          "rating": {
+            "value": "Investment-grade rating expected in market reporting; no assigned Dalton rating verified",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "The proposed rating agency, rated borrower and final rated instrument remain unverified. An expected rating is not a rating action."
+          },
+          "launch_timing": {
+            "value": "Reported as possible as soon as the week of November 30, 2026",
+            "source_ids": [
+              "bloomberg-original",
+              "bloomberg-syndication"
+            ],
+            "note": "Timing was being finalized and could change. The calendar reaching that week does not prove launch, commitment, closing or cash receipt."
+          },
+          "investor_interest": {
+            "value": "Reported indications of interest approximately matching the proposed size",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "Nonbinding indications are not subscriptions, signed loan commitments or settled proceeds."
+          },
+          "amount_drawn": {
+            "value": null,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "No Dalton draw amount or draw date was verified. Missing data remain unknown, not a reported zero."
+          },
+          "fees_and_net_proceeds": {
+            "value": null,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "note": "No original-issue discount, upfront fees, net proceeds or actual unrestricted-cash contribution was verified."
+          },
+          "existing_rated_facility_context": {
+            "value": "Existing DDTL 4.0 is an $8.5B CCAC VIII facility, rated A (low)/Stable by DBRS on April 3",
+            "source_ids": [
+              "ddtl4-rating",
+              "crwv-q3-10q"
+            ],
+            "note": "DBRS explicitly names Meta in that existing facility’s MSA. This is a comparator, not legal evidence that Dalton is the same instrument, shares its borrower or has the same recourse, price or rating."
+          }
+        },
+        "events": [
+          {
+            "id": "crwv-dalton-market-proposal-20261125",
+            "kind": "proposal",
+            "date": "2026-11-25",
+            "amount_usd_m": 4500,
+            "source_ids": [
+              "bloomberg-original"
+            ],
+            "description": "Bloomberg reported banks preparing a possible $4.5B Meta-linked loan sale. The original dated headline was located; details were checked in its November 26 syndication. This is a reported proposal, not signed funding."
+          },
+          {
+            "id": "crwv-dalton-proposal-detail-20261126",
+            "kind": "proposal",
+            "date": "2026-11-26",
+            "amount_usd_m": 4500,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds."
+          }
+        ],
+        "sources": {
+          "bloomberg-syndication": {
+            "title": "Bloomberg via The Business Times — proposed Meta-linked Dalton GPU financing",
+            "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+            "published": "2026-11-26",
+            "locator": "Published November 26 at 07:58 Singapore; financing, escrow, initial-yield discussion and unfinished-terms paragraphs. Original dispatch reported November 25.",
+            "source_kind": "secondary_market_report",
+            "note": "Accessible syndicated report, citing unnamed people; not an issuer credit agreement, lender commitment or executed trade."
+          },
+          "bloomberg-original": {
+            "title": "Bloomberg — CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+            "published": "2026-11-25",
+            "locator": "Dated headline and search metadata; original article full text unavailable to review client. Details checked in accessible Bloomberg syndication.",
+            "source_kind": "secondary_market_report"
+          },
+          "crwv-q3-10q": {
+            "title": "CoreWeave Q3 2026 Form 10-Q — existing debt at September 30",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+            "published": "2026-11-12",
+            "locator": "Note 10, debt obligations table and Delayed Draw Term Loans subsections; September 30 balance column.",
+            "source_kind": "primary_filing",
+            "note": "DDTL 4.0 $4,583M principal, DDTL 5.0 $2,749M and DDTL 5.5 $1,555M are existing balances, not the later Dalton proposal."
+          },
+          "ddtl4-rating": {
+            "title": "Morningstar DBRS assigns A (low)/Stable to CCAC VIII and its existing $8.5B DDTL",
+            "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+            "published": "2026-04-03",
+            "locator": "Rating assignment and borrower description; $8.5B facility with Meta MSA, two tranches, three sites.",
+            "source_kind": "primary_rating_action",
+            "note": "An actual rating action identifying the existing DDTL 4.0 borrower and $8.5B commitment. No verified legal mapping ties it to the proposed $4.5B Dalton package; do not transfer that rating."
+          },
+          "sec-nov27-index": {
+            "title": "SEC daily master index — November 27, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+            "published": "2026-11-27",
+            "locator": "CIK 1769628 filter on the latest completed US-session index before the early November 30 review.",
+            "source_kind": "primary_filing_index",
+            "note": "Parent research read this index directly and found no entry for CoreWeave CIK 1769628. This covers that daily index, not every intervening date or later November 30 filings."
+          }
+        },
+        "review": {
+          "checked": [
+            {
+              "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+              "finding": "Read the accessible November 26 Singapore syndication on November 30. Its state is preparation/price talk; no binding commitment, assigned rating or actual draw is established."
+            },
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+              "finding": "SEC submissions endpoint opened through web on November 30. The research client exposed raw JSON without a parsed complete recent-filing list, so this alone does not establish that no later filing exists."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+              "finding": "Direct SEC daily-index review by the integrating agent found no CIK 1769628 entry on November 27, the latest completed US filing session before this early November 30 check. This does not assert complete later-filing absence across every date."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+              "finding": "Primary November 12 filing is accessible. Existing September principal balances and Note 10 terms are precedents, not evidence of cash drawn on the subsequently reported Dalton loan."
+            },
+            {
+              "url": "https://investors.coreweave.com/news/",
+              "finding": "Issuer news index opened November 30, but dynamic announcement rows did not render. Targeted issuer searches did not identify a Dalton signed or closed financing announcement; issuer-index coverage is incomplete."
+            },
+            {
+              "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+              "finding": "Read the primary April 3 DBRS action identifying CCAC VIII and its existing $8.5B DDTL. No verified legal mapping connects that rating to the proposed $4.5B Dalton package. No Dalton-specific rating action was located in bounded DBRS, Moody’s and S&P searches."
+            },
+            {
+              "url": "https://ratings.moodys.com/ratings-news/467127",
+              "finding": "Existing CoreWeave rating page opened with no readable body. Its title/search context does not verify an assigned Dalton rating."
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+              "finding": "November 25 headline/metadata located in search; full article access failed. Used accessible syndication for detailed claims. Dated November 27–28 secondary follow-ups still describe an unpriced proposed package, not new primary closing evidence."
+            }
+          ],
+          "gap": "Review is a bounded public-source check early on November 30, before the US Monday session. Exact borrower, recourse, final pricing, assigned rating, signed commitments, escrow funding and draw records remain unverified. The November 27 SEC daily index has no CoreWeave entry; dynamic issuer rows and the complete parsed submissions history were unavailable in this research client. Keep the facility proposed until matching primary agreement/closing/rating evidence appears; only a documented cash draw may change debt/cash, with purpose-restricted escrow distinguished from unrestricted cash. No live or simulated draw event has been inserted."
+        },
+        "pricing_observations": [
+          {
+            "kind": "indicative_yield_range",
+            "as_of": "2026-11-26",
+            "low": 7,
+            "high": 7.5,
+            "unit": "percent",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "Initial yield discussion reported by Bloomberg. No executed coupon or secondary trade was identified."
+          },
+          {
+            "kind": "fixed_coupon",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "percent",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "No executed fixed coupon established."
+          },
+          {
+            "kind": "floating_spread",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "bp",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "No contractual benchmark spread established."
+          },
+          {
+            "kind": "market_yield",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "percent",
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "No timestamped secondary yield for a uniquely identified Dalton instrument."
+          }
+        ],
+        "projection": {
+          "status": "proposed",
+          "has_documented_draw": false,
+          "proposed_usd_m": 4500,
+          "committed_usd_m": null,
+          "drawn_usd_m": null,
+          "seller_claim_usd_m": null,
+          "event_history": [
+            {
+              "id": "crwv-dalton-market-proposal-20261125",
+              "kind": "proposal",
+              "date": "2026-11-25",
+              "amount_usd_m": 4500,
+              "source_ids": [
+                "bloomberg-original"
+              ],
+              "description": "Bloomberg reported banks preparing a possible $4.5B Meta-linked loan sale. The original dated headline was located; details were checked in its November 26 syndication. This is a reported proposal, not signed funding.",
+              "scope_id": "crwv-dalton",
+              "economic_id": "crwv-dalton-market-proposal-20261125",
+              "available_date": "2026-11-25"
+            },
+            {
+              "id": "crwv-dalton-proposal-detail-20261126",
+              "kind": "proposal",
+              "date": "2026-11-26",
+              "amount_usd_m": 4500,
+              "source_ids": [
+                "bloomberg-syndication"
+              ],
+              "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds.",
+              "scope_id": "crwv-dalton",
+              "economic_id": "crwv-dalton-proposal-detail-20261126",
+              "available_date": "2026-11-26"
+            }
+          ],
+          "replay": {
+            "schema_version": "1.0",
+            "scope_id": "crwv-dalton",
+            "as_of": "2026-11-30",
+            "balance_as_of": null,
+            "included_event_ids": [],
+            "balances": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "known_net_movements": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0,
+              "debt_usd_m": 0.0,
+              "customer_advance_liability_usd_m": 0.0
+            },
+            "gross_cash_inflows": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0
+            },
+            "applied_event_ids": [],
+            "already_in_opening_event_ids": [],
+            "duplicate_observation_ids": [],
+            "unknown_event_ids": [],
+            "history": [
+              {
+                "event_id": "crwv-dalton-market-proposal-20261125",
+                "economic_id": "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal",
+                "date": "2026-11-25",
+                "available_date": "2026-11-25",
+                "kind": "proposal",
+                "treatment": "evidence_only_no_cash_or_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              },
+              {
+                "event_id": "crwv-dalton-proposal-detail-20261126",
+                "economic_id": "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal",
+                "date": "2026-11-26",
+                "available_date": "2026-11-26",
+                "kind": "proposal",
+                "treatment": "evidence_only_no_cash_or_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              }
+            ],
+            "observations": {
+              "crwv-dalton/crwv-dalton-market-proposal-20261125": "4a0d6a892f105df93d31980feb04e06a12b2a54362af32e66955abf8a1590a7d",
+              "crwv-dalton/crwv-dalton-proposal-detail-20261126": "29b7402bfa77b823678b375a89ac56f6d53f9cf598f7e9f2321c4ca3bba2dbbb"
+            },
+            "economic_events": {
+              "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal": "6b2cd97c1c430536d2b32ea81317c108e610b30e50ec830fd64f277c204ad985",
+              "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal": "c81b83fa5e27cce3798a67dd21d59b909e86ba74a844ecd360775b6703818945"
+            },
+            "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity."
+          },
+          "scope_note": "Instrument-specific evidence. Proposed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total."
+        }
+      },
+      {
+        "schema_version": "1.0",
+        "id": "lambda-compute-i",
+        "issuer": "LAMBDA",
+        "name": "Lambda Compute I — October 2026 fixed-rate delayed-draw facility",
+        "review_date": "2026-11-30",
+        "terms": {
+          "borrower": {
+            "value": "Lambda Compute I LLC",
+            "source_ids": [
+              "dbrs-action"
+            ]
+          },
+          "facility_status": {
+            "value": "Facility closed October 1, 2026; actual drawings unverified",
+            "source_ids": [
+              "issuer-oct"
+            ]
+          },
+          "facility_size": {
+            "value": "USD 1,008 million committed facility",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "Commitment, not a confirmed outstanding balance or cash received.",
+            "amount_usd_m": 1008
+          },
+          "instrument_type": {
+            "value": "Senior secured fixed-rate delayed-draw term loan",
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "note": "DBRS also uses the shorthand “Senior Secured Notes”; do not silently recast this as a traded bond."
+          },
+          "collateral": {
+            "value": "Funded GPU servers, related infrastructure and contracted cash flows",
+            "source_ids": [
+              "issuer-oct"
+            ]
+          },
+          "offtaker_support": {
+            "value": "Take-or-pay contracts with two unnamed investment-grade counterparties",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "Contract support is not proof that either customer guarantees the debt. Do not identify them from separate Lambda contracts."
+          },
+          "offtaker_debt_guarantee": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "No express offtaker debt guarantee verified in the public sources reviewed."
+          },
+          "parent_recourse": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "Full parent guarantee, limited carve-outs and legal recourse package not verified. SPV borrower and investment-grade facility rating do not establish nonrecourse or a parent investment-grade rating."
+          },
+          "pricing": {
+            "value": "6.78% fixed; semiannual coupon basis",
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "note": "Contractual facility interest rate. Not a current yield, spread, original issue price or companywide borrowing cost.",
+            "rate_kind": "fixed_contractual_coupon",
+            "rate_percent": 6.78
+          },
+          "original_issue_price": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "note": "No issue price verified for this October facility; August’s 99.5 issue price belongs to another loan."
+          },
+          "current_market_yield": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "note": "No dated secondary trade, executable quote or current yield verified."
+          },
+          "maturity": {
+            "value": "May 30, 2033",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ]
+          },
+          "amortization": {
+            "value": "Fully amortizing; each tranche starts after stabilization",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ]
+          },
+          "minimum_dscr": {
+            "value": "1.20x",
+            "source_ids": [
+              "dbrs-action"
+            ],
+            "note": "Amortization design, not a verified current actual DSCR."
+          },
+          "draw_conditions": {
+            "value": "Draws aligned to cluster commissioning milestones",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "Conditions apply; acceptance of equipment before closing does not verify a cash draw."
+          },
+          "drawn_balance": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "No current principal drawn, individual draw date or funded amount verified."
+          },
+          "cash_access": {
+            "value": null,
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "note": "No verified unrestricted-versus-restricted cash amount or parent-available proceeds. No funded cash event recorded."
+          },
+          "arranger": {
+            "value": "J.P. Morgan: sole coordinating lead arranger, structuring agent and bookrunner",
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "note": "Arranger is not automatically the final lender or holder."
+          },
+          "rating": {
+            "value": "Morningstar DBRS A (low), Stable; Moody’s Baa1 per issuer",
+            "source_ids": [
+              "dbrs-action",
+              "issuer-oct"
+            ],
+            "note": "DBRS applies to this borrower and loan. Moody’s primary action was not independently retrieved; issuer attribution remains explicit."
+          },
+          "rating_as_of": {
+            "value": "October 1, 2026 action; October 19 public summary repeats A (low)/Stable",
+            "source_ids": [
+              "dbrs-action",
+              "dbrs-report"
+            ],
+            "note": "No newer instrument-specific rating action verified. An inconsistent April/A widget row is not adopted."
+          },
+          "reserve": {
+            "value": "Debt-service reserve below methodology standard; amount undisclosed",
+            "source_ids": [
+              "dbrs-action"
+            ]
+          },
+          "step_in": {
+            "value": "Lender step-in rights for offtake continuity",
+            "source_ids": [
+              "dbrs-action"
+            ]
+          },
+          "installation_support": {
+            "value": "Part of installation cost funded by Lambda equity",
+            "source_ids": [
+              "dbrs-action"
+            ],
+            "note": "Funding dependence does not by itself prove a legally enforceable parent guarantee."
+          },
+          "parent_credit_scope": {
+            "value": "DBRS describes indirect parent Lambda AI as non-investment-grade",
+            "source_ids": [
+              "dbrs-action"
+            ],
+            "note": "Agency credit-profile assessment, not a newly assigned public parent rating."
+          },
+          "equipment_and_sites": {
+            "value": "Over 30,000 GB300/VR200 GPUs; Seattle, Kansas City, Dallas",
+            "source_ids": [
+              "dbrs-action"
+            ]
+          },
+          "separate_facility": {
+            "value": "August 27 USD 926 million term loan B excluded",
+            "source_ids": [
+              "issuer-aug"
+            ],
+            "note": "Different facility, rate, maturity and offtake scope. Do not sum into this instrument’s committed or drawn amount."
+          }
+        },
+        "events": [
+          {
+            "id": "oct-facility-closing",
+            "kind": "commitment",
+            "date": "2026-10-01",
+            "amount_usd_m": 1008,
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "description": "Issuer announces the closing of the delayed-draw facility. This event records the commitment, not USD 1,008 million cash drawn."
+          },
+          {
+            "id": "oct-dbrs-rating",
+            "kind": "rating",
+            "date": "2026-10-01",
+            "amount_usd_m": 1008,
+            "source_ids": [
+              "dbrs-action"
+            ],
+            "description": "Morningstar DBRS assigns A (low)/Stable to the borrower and facility; amount is rated facility size, not a draw."
+          },
+          {
+            "id": "oct-moodys-rating-issuer-report",
+            "kind": "rating",
+            "date": "2026-10-01",
+            "amount_usd_m": null,
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "description": "Lambda reports Moody’s Baa1 for this facility. Agency action text and exact agency action date were not independently verified; date is issuer publication.",
+            "verification": "issuer_reported_not_agency_confirmed"
+          }
+        ],
+        "sources": {
+          "issuer-oct": {
+            "title": "Lambda closes $1 billion senior secured fixed rate financing",
+            "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-fixed-rate-financing",
+            "published": "2026-10-01",
+            "locator": "Opening announcement; Facility highlights; arranger paragraph",
+            "excerpt": "$1.008 billion delayed draw term loan; 6.78% fixed interest rate on a semi-annual coupon basis",
+            "unit": "USD; displayed commitment in USD millions; annual coupon percent"
+          },
+          "dbrs-action": {
+            "title": "Morningstar DBRS assigns A (low) ratings to Lambda Compute I LLC",
+            "url": "https://dbrs.morningstar.com/research/490455/morningstar-dbrs-assigns-credit-ratings-of-a-low-to-lambda-compute-i-llc",
+            "published": "2026-10-01",
+            "locator": "Opening action; Key Credit Rating Considerations; Financial Outlook; Credit Rating Rationale",
+            "excerpt": "assigned an Issuer Rating of A (low) to Lambda Compute I LLC",
+            "unit": "USD; DSCR times; rating is agency opinion, not rate"
+          },
+          "dbrs-report": {
+            "title": "Lambda Compute I LLC: Credit Rating Report — public summary",
+            "url": "https://dbrs.morningstar.com/research/491612/lambda-compute-i-llc-credit-rating-report",
+            "published": "2026-10-19",
+            "locator": "Public Summary paragraph; full report requires All Access",
+            "excerpt": "All trends are Stable.",
+            "unit": "USD facility; agency rating/trend"
+          },
+          "issuer-aug": {
+            "title": "Lambda closes $926 million senior secured term loan B facility",
+            "url": "https://lambda.com/blog/lambda-closes-926-million-senior-secured-term-loan-b-facility",
+            "published": "2026-08-27",
+            "locator": "Opening announcement and pricing/maturity paragraphs; exclusion reference only",
+            "excerpt": "$926 million senior secured term loan B facility",
+            "unit": "USD; separate instrument excluded"
+          }
+        },
+        "review": {
+          "checked": [
+            {
+              "url": "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-fixed-rate-financing",
+              "finding": "Issuer page re-read: October facility closing and pricing; no dated draw balance."
+            },
+            {
+              "url": "https://lambda.com/investors",
+              "finding": "Latest financing entry visible is October 1; August and May transactions are separately listed. No subsequent facility draw/update found on this index."
+            },
+            {
+              "url": "https://dbrs.morningstar.com/research/490455/morningstar-dbrs-assigns-credit-ratings-of-a-low-to-lambda-compute-i-llc",
+              "finding": "Instrument-specific October 1 A (low)/Stable action and conditional funding structure reviewed."
+            },
+            {
+              "url": "https://dbrs.morningstar.com/research/491612/lambda-compute-i-llc-credit-rating-report",
+              "finding": "October 19 public summary repeats A (low)/Stable. Full report is access-gated; no access bypass attempted."
+            },
+            {
+              "url": "https://dbrs.morningstar.com/issuers/34204/lambda-compute-i-llc",
+              "finding": "Widget displays April 17 “Confirmed A”, conflicting with instrument-specific release and summary. Not adopted as a new rating or upgrade; reconciliation remains open."
+            },
+            {
+              "url": "https://codema.ai/articles/gpu-lenders-who-finances-ai-chips.html",
+              "finding": "November 28 secondary explainer still lists the October USD 1.008B commitment and says headline sizes are not draws. No new cash or loan amendment is evidenced; not used to establish legal terms."
+            },
+            {
+              "url": "https://www.davispolk.com/experience/lambda-1-billion-senior-secured-delayed-draw-term-loan-financing",
+              "finding": "Primary legal-adviser page surfaced in search, dated October 1; full retrieval returned403. Not used for additional terms."
+            },
+            {
+              "url": "https://ratings.moodys.com/",
+              "finding": "Targeted public searches for Lambda Compute I/Baa1 did not retrieve the Moody’s primary action. Baa1 remains attributed only to Lambda."
+            },
+            {
+              "url": "https://lambda.com/blog/lambda-closes-926-million-senior-secured-term-loan-b-facility",
+              "finding": "Re-read to distinguish the separate August USD 926M floating-rate term loan B. No August pricing, maturity or draw is imported."
+            }
+          ],
+          "gap": "Bounded public-source review through November 30, 2026. Closed commitment and published coupon are verified; current draw balance, cash restriction/access, exact recourse and guarantees, lender allocations, current yield, and a newer rating action remain unverified. No proposal, seller claim or actual draw was fabricated. Rating-page widget conflict and full rating-report access limit are explicit; absence of a found update is not proof that no private amendment or funding occurred."
+        },
+        "pricing_observations": [
+          {
+            "kind": "fixed_coupon",
+            "as_of": "2026-10-01",
+            "low": 6.78,
+            "high": 6.78,
+            "unit": "percent",
+            "source_ids": [
+              "issuer-oct"
+            ],
+            "description": "Fixed annual coupon on the October delayed-draw facility; semiannual interest payments."
+          },
+          {
+            "kind": "floating_spread",
+            "as_of": "2026-10-01",
+            "low": null,
+            "high": null,
+            "unit": "bp",
+            "source_ids": [
+              "issuer-oct",
+              "issuer-aug"
+            ],
+            "description": "October facility is fixed. The separate August floating loan has its own pricing."
+          },
+          {
+            "kind": "market_yield",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "percent",
+            "source_ids": [
+              "issuer-oct",
+              "dbrs-action"
+            ],
+            "description": "No dated secondary transaction or current yield for this facility established."
+          }
+        ],
+        "projection": {
+          "status": "conditional_commitment",
+          "has_documented_draw": false,
+          "proposed_usd_m": null,
+          "committed_usd_m": 1008,
+          "drawn_usd_m": null,
+          "seller_claim_usd_m": null,
+          "event_history": [
+            {
+              "id": "oct-dbrs-rating",
+              "kind": "rating",
+              "date": "2026-10-01",
+              "amount_usd_m": 1008,
+              "source_ids": [
+                "dbrs-action"
+              ],
+              "description": "Morningstar DBRS assigns A (low)/Stable to the borrower and facility; amount is rated facility size, not a draw.",
+              "scope_id": "lambda-compute-i",
+              "economic_id": "oct-dbrs-rating",
+              "available_date": "2026-10-01"
+            },
+            {
+              "id": "oct-facility-closing",
+              "kind": "commitment",
+              "date": "2026-10-01",
+              "amount_usd_m": 1008,
+              "source_ids": [
+                "issuer-oct"
+              ],
+              "description": "Issuer announces the closing of the delayed-draw facility. This event records the commitment, not USD 1,008 million cash drawn.",
+              "scope_id": "lambda-compute-i",
+              "economic_id": "oct-facility-closing",
+              "available_date": "2026-10-01"
+            },
+            {
+              "id": "oct-moodys-rating-issuer-report",
+              "kind": "rating",
+              "date": "2026-10-01",
+              "amount_usd_m": null,
+              "source_ids": [
+                "issuer-oct"
+              ],
+              "description": "Lambda reports Moody’s Baa1 for this facility. Agency action text and exact agency action date were not independently verified; date is issuer publication.",
+              "verification": "issuer_reported_not_agency_confirmed",
+              "scope_id": "lambda-compute-i",
+              "economic_id": "oct-moodys-rating-issuer-report",
+              "available_date": "2026-10-01"
+            }
+          ],
+          "replay": {
+            "schema_version": "1.0",
+            "scope_id": "lambda-compute-i",
+            "as_of": "2026-11-30",
+            "balance_as_of": null,
+            "included_event_ids": [],
+            "balances": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "known_net_movements": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0,
+              "debt_usd_m": 0.0,
+              "customer_advance_liability_usd_m": 0.0
+            },
+            "gross_cash_inflows": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0
+            },
+            "applied_event_ids": [],
+            "already_in_opening_event_ids": [],
+            "duplicate_observation_ids": [],
+            "unknown_event_ids": [],
+            "history": [
+              {
+                "event_id": "oct-dbrs-rating",
+                "economic_id": "lambda-compute-i/oct-dbrs-rating/rating",
+                "date": "2026-10-01",
+                "available_date": "2026-10-01",
+                "kind": "rating",
+                "treatment": "evidence_only_no_cash_or_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              },
+              {
+                "event_id": "oct-facility-closing",
+                "economic_id": "lambda-compute-i/oct-facility-closing/commitment",
+                "date": "2026-10-01",
+                "available_date": "2026-10-01",
+                "kind": "commitment",
+                "treatment": "evidence_only_no_cash_or_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              },
+              {
+                "event_id": "oct-moodys-rating-issuer-report",
+                "economic_id": "lambda-compute-i/oct-moodys-rating-issuer-report/rating",
+                "date": "2026-10-01",
+                "available_date": "2026-10-01",
+                "kind": "rating",
+                "treatment": "evidence_only_no_cash_or_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              }
+            ],
+            "observations": {
+              "lambda-compute-i/oct-dbrs-rating": "e1bef5d281ac87ab62b6c300c8d349996c42dd3c2dd78cea4f1d56459b350557",
+              "lambda-compute-i/oct-facility-closing": "e849f739198a316f06014cbfc7d8acb4e82632aa24a969b3291306539fb75f4b",
+              "lambda-compute-i/oct-moodys-rating-issuer-report": "526462daa5dc19c289803ae08ffc2345287989bff873dbf76d7f69587598a6e4"
+            },
+            "economic_events": {
+              "lambda-compute-i/oct-dbrs-rating/rating": "229ceebf48514569a8e080fd624ca987d7e7c71371be23864df24ae6774b3dbd",
+              "lambda-compute-i/oct-facility-closing/commitment": "0bcad409487be50c4b068ec919c3b6e28c461181a0c792517b8b7795343087e1",
+              "lambda-compute-i/oct-moodys-rating-issuer-report/rating": "a7582a8dc1e8f4d0f0549edbe1a0274a5bb4608f9dbc95ae59e37387819bf403"
+            },
+            "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity."
+          },
+          "scope_note": "Instrument-specific evidence. Proposed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total."
+        }
+      },
+      {
+        "schema_version": "1.0",
+        "id": "agpu-georgia",
+        "issuer": "AGPU",
+        "name": "Georgia cluster secured seller financing",
+        "review_date": "2026-11-30",
+        "terms": {
+          "borrower": {
+            "value": "Axe Compute Inc. is the disclosed purchaser/payment obligor; acquired SPV is Axe Compute Acquisition Co. I, LLC (formerly Duos Edge AI – GPUaaS, LLC).",
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-georgia-epa",
+              "agpu-q3-dpp"
+            ],
+            "note": "The agreement permits a designated wholly owned acquisition subsidiary as Buyer. Do not substitute the operating facility owner Duos for Axe’s seller-credit obligation."
+          },
+          "seller_creditor": {
+            "value": "Duos Technologies Group, Inc.",
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-q3-dpp"
+            ]
+          },
+          "collateral": {
+            "value": "Duos holds a security interest in the Georgia GPU Cluster until the deferred purchase price is paid in full.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Cluster comprises 288 Supermicro NVIDIA B300 NVL8 servers with 2,304 GPUs. The reviewed description does not establish a first-priority lien or a lien on Duos-owned land/facility."
+          },
+          "offtaker_support": {
+            "value": "Current Georgia counterparty is Duos Edge AI, Inc., which resells capacity to Meta 1 Network Group Limited; no direct Axe recourse against Meta 1 after direct MSA termination.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Duos group combines reseller, facility/power provider and secured-creditor roles. Meta 1 Network Group Limited is not identified as Meta Platforms. No hyperscaler guarantee or independently rated offtaker support is established."
+          },
+          "parent_recourse": {
+            "value": "Direct Axe payment obligation; no nonrecourse limitation established. Separately, Axe unconditionally guarantees unpaid amounts of certain Duos Edge customers under agreements Axe approves in writing.",
+            "source_ids": [
+              "agpu-georgia-epa",
+              "agpu-q3-dpp"
+            ],
+            "note": "Note 8 values the Guarantee Side Letter at approximately $1.2M at inception under ASC 460. This accounting liability is not a $1.2M contractual guarantee cap; maximum exposure and triggers require full supporting agreements."
+          },
+          "pricing": {
+            "value": "No stated interest on seller face amount; 17.71% is an accounting imputed discount over an expected twelve-month term, not an executed replacement borrowing rate.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ]
+          },
+          "pricing_stated_coupon": {
+            "value": "No stated interest.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Do not present this as an economically costless facility or a whole-company average borrowing rate."
+          },
+          "pricing_accounting_discount": {
+            "value": "17.71% imputed interest rate; approximately $6.3M discount accreted using the effective-interest method over the expected twelve-month term.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Management selected a rate it believed available for similar GPU-secured financing, using collateral, term and credit judgment. This is an issuer accounting estimate, not a market yield, lender quote or verified current executable rate."
+          },
+          "pricing_replacement_rate": {
+            "value": null,
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Unknown: no current authenticated lender quote, executed replacement facility rate or traded instrument yield was established in the bounded November 30 primary/source search. Do not substitute the 17.71% imputed rate, the separate insurance-note APR or operating-lease discount rate."
+          },
+          "pricing_fees": {
+            "value": null,
+            "source_ids": [
+              "agpu-georgia-epa",
+              "agpu-q3-dpp"
+            ],
+            "note": "A complete replacement-facility fee/OID, lender economics, advance-rate and covenant package is not established. Acquisition closing fees are not automatically seller-loan fees."
+          },
+          "face_amount": {
+            "value": "$42.9M contractual deferred purchase price at September 30, 2026.",
+            "source_ids": [
+              "agpu-q3-dpp",
+              "agpu-georgia-8k"
+            ],
+            "note": "Noncash seller consideration created in the acquisition; not proceeds received, an unused commitment or a second loan draw."
+          },
+          "carrying_amount": {
+            "value": "$36,597,577 at September 30, 2026, net of discount.",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "Historical carrying value from balance sheet; not current principal or payoff. Existing terminal fact ID agpu-georgia-dpp-carrying."
+          },
+          "repayment": {
+            "value": "$715,000 monthly installments over an initial sixty-month schedule, with all remaining unpaid amounts mandatorily due by September 30, 2027 or earlier cluster-secured financing by Axe or an affiliate.",
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-georgia-epa",
+              "agpu-q3-dpp"
+            ],
+            "note": "The early mandatory date overrides treating this as a five-year loan. Note 8 schedules approximately $2.1M remaining 2026 and $40.8M in 2027 at September 30, subject to acceleration; these are historical scheduled amounts, not confirmed payments."
+          },
+          "legacy_payoff": {
+            "value": "Approximately $87.8M cash paid at September 30 closing to retire SPV pre-existing borrowings and related closing obligations.",
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-q3-dpp"
+            ],
+            "note": "Debt retirement/cash use, not a new Georgia facility draw or unrestricted liquidity. Do not add the retired facility to the remaining $42.9M seller face balance."
+          },
+          "funded_cash": {
+            "value": null,
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-q3-dpp"
+            ],
+            "note": "No new seller-financing cash disbursement or replacement-loan draw is verified. Seller consideration is noncash; group cash includes customer prepayments with associated deployment obligations and cannot be labeled freely available project proceeds."
+          },
+          "original_counterparty_description": {
+            "value": "April 22 announcement: unnamed enterprise customer; approximately $260M for thirty-six months, 2,304 B300 GPUs, Q3 2026 target, take-or-pay with deposit/prepayment/monthly advance payments.",
+            "source_ids": [
+              "agpu-original-contract"
+            ],
+            "note": "This was a signed customer-contract announcement, not a financing draw or actual accepted deployment. The Q3 filing later discloses termination of the prior direct Meta 1 MSA in October; it does not supply the exact day or validate every earlier marketing characterization."
+          },
+          "amended_counterparty_description": {
+            "value": "October 5 announcement of September 30 transaction: customer term extended to five years through 2031; issuer expects $364.6M lifetime revenue. November 17 filing identifies Duos reseller and October termination of direct Meta 1 MSA.",
+            "source_ids": [
+              "agpu-georgia-acquisition",
+              "agpu-q3-dpp"
+            ],
+            "note": "Keep announcement date October 5 separate from acquisition effective date September 30 and October MSA termination (day undisclosed). Lifetime revenue expectation is not GAAP revenue, collected cash, guaranteed credit support or a level annual billing schedule."
+          },
+          "facility_support": {
+            "value": "Duos continues to own and operate Columbus, Georgia facility and agrees to bear colocation and energy costs for the five-year customer term.",
+            "source_ids": [
+              "agpu-georgia-acquisition",
+              "agpu-q3-dpp"
+            ],
+            "note": "This is concentrated contractual performance/cost support, not evidence of a third-party parent guarantee, fixed numerical margin or cash posted as collateral."
+          },
+          "acceptance_status": {
+            "value": "November 17 disclosure: energized and provisioned, with customer acceptance underway; revised roadmap Q4 2026/Q1 2027 for acceptance and service entry.",
+            "source_ids": [
+              "agpu-q3-georgia"
+            ],
+            "note": "Not accepted/billable or verified operating Build revenue merely because the GPUs are owned or energized. No subsequent acceptance completion was located during this bounded review."
+          },
+          "rating": {
+            "value": null,
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "note": "No named public credit rating for this seller obligation was verified. The issuer states it has limited borrowing history and no rated debt; do not infer a rating from a customer description."
+          },
+          "existing_record_ids": {
+            "value": "agpu-georgia; terminal facts agpu-georgia-dpp-carrying, agpu-dpp-face and agpu-dpp-rate; existing sources agpu-q3-dpp / agpu-georgia-acquisition.",
+            "source_ids": [
+              "agpu-q3-dpp",
+              "agpu-georgia-acquisition"
+            ],
+            "note": "Preserves the existing Georgia instrument and evidence identity rather than creating a second exposure. The separate WATCH-AGPU-INSURANCE instrument does not describe Georgia pricing."
+          }
+        },
+        "events": [
+          {
+            "id": "agpu-georgia-seller-face-20260930",
+            "kind": "seller_claim",
+            "date": "2026-09-30",
+            "amount_usd_m": 42.9,
+            "source_ids": [
+              "agpu-georgia-8k",
+              "agpu-georgia-acquisition",
+              "agpu-q3-dpp"
+            ],
+            "description": "Acquisition closed September 30; first announced October 5. Axe assumed a $42.9M deferred purchase-price claim payable to Duos, secured by the GPU cluster. This is noncash seller consideration, recorded at $36.597577M after discount, not a cash draw or unrestricted funded facility. The separate approximately $87.8M closing payment retired legacy debt; any future cluster-secured refinancing accelerates the remaining seller balance."
+          }
+        ],
+        "sources": {
+          "agpu-original-contract": {
+            "title": "Axe Compute announces original three-year 2,304-GPU enterprise contract",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326002636/exh_991.htm",
+            "published": "2026-04-22",
+            "locator": "Contract Highlights: approximately $260M over 36 months; Q3 2026 targeted deployment; deposit, prepayment and monthly in-advance take-or-pay structure. Customer described as enterprise customer, not named."
+          },
+          "agpu-georgia-acquisition": {
+            "title": "Axe Compute acquires Georgia cluster SPV and extends customer term",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+            "published": "2026-10-05",
+            "locator": "September 30 acquisition; approximately $87.8M loan payoff; $42.9M deferred consideration; $715,000 installments and accelerated final balance; expected $364.6M five-year customer agreement through 2031; Duos facility/power obligations."
+          },
+          "agpu-georgia-8k": {
+            "title": "Axe Compute Form 8-K: September 30 Georgia acquisition",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/f8k_100526.htm",
+            "published": "2026-10-05",
+            "locator": "Item 1.01: Axe Compute acquires 100% SPV interests; repays approximately $87.8M pre-existing debt; sixty $715,000 installments subject to earlier twelve-month or Company/affiliate cluster-financing repayment."
+          },
+          "agpu-q3-dpp": {
+            "title": "Axe Compute Q3 2026 Form 10-Q: Georgia secured deferred purchase financing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+            "published": "2026-11-17",
+            "locator": "Note 1 Acquisition of Axe Compute Acquisition Co. I, LLC; Note 8 Deferred Purchase Price and Guarantee Side Letter; MD&A Deferred Purchase Price and Critical Accounting Estimates; Item 1A Georgia reseller/secured-creditor concentration. September 30 carrying value $36,597,577; face $42.9M; 17.71% imputed discount; no stated interest."
+          },
+          "agpu-georgia-epa": {
+            "title": "September 30 Equity Purchase Agreement, filed with Q3 Form 10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
+            "published": "2026-11-17",
+            "locator": "Preamble identifies Axe Compute (or designated wholly owned acquisition subsidiary) as Buyer and Duos Technologies Group as Seller; Deferred Purchase Price definition and section 2.3(f) payment acceleration. Agreement effective September 30, 2026."
+          },
+          "agpu-q3-georgia": {
+            "title": "Axe Compute Q3 2026 results and revised Georgia deployment roadmap",
+            "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+            "published": "2026-11-17",
+            "locator": "Acquired Georgia Cluster; 288 servers / 2,304 B300 GPUs at Duos-operated facility; energized/provisioned with customer acceptance underway. Roadmap Q4 2026/Q1 2027 acceptance and service entry; all Q3 revenue delivered through Access."
+          },
+          "agpu-sec-review": {
+            "title": "SEC daily master index for November 27, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+            "published": "2026-11-27",
+            "locator": "Entire daily index filtered for issuer CIK 1446159: no matching filing. Review occurred November 30 03:29 UTC, before that day’s ordinary SEC acceptance window."
+          }
+        },
+        "review": {
+          "checked": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+              "finding": "Direct public SEC retrieval succeeded November 30. Verified obligor, security, face/carrying distinction, no stated interest, imputed rate, acceleration and Guarantee Side Letter; disclosed current Duos reseller/Meta 1 recourse chain."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/f8k_100526.htm",
+              "finding": "Direct SEC retrieval succeeded. October 5 filing describes September 30 closing, legacy debt repayment and accelerated seller installment obligation."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
+              "finding": "Direct SEC exhibit retrieval succeeded. Verified dated buyer/seller agreement and deferred consideration definition; contract effective date differs from November 17 filing publication."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326002636/exh_991.htm",
+              "finding": "Direct SEC retrieval succeeded. Historical contract announcement gives original unnamed enterprise description and thirty-six-month scope; not a signed financing commitment."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+              "finding": "Direct SEC retrieval succeeded. Verified five-year amended lifetime expectation and Duos power/colocation terms without treating projected margin improvements as realized results."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+              "finding": "Entire November 27 SEC master index retrieved successfully and filtered for CIK 1446159; no issuer filing found. Review at 2026-11-30 03:29 UTC precedes November 30 normal filing/trading session; not a real-time no-filing certificate."
+            },
+            {
+              "url": "https://investors.axecompute.com/press-releases",
+              "finding": "Issuer index opened successfully through the search/browser retrieval service on November 30; latest displayed release November 17 Q3 results. Direct shell request was denied once. Bounded searches for Georgia refinancing/pricing found the same acquisition/Q3 disclosures, without a later executable replacement-rate quote or completed draw."
+            }
+          ],
+          "gap": "No current executed refinancing terms, third-party loan quote, new funded cash/draw, post-September repayment roll-forward, completed customer acceptance or public seller-obligation rating verified. Exact October MSA termination day, complete guarantee exposure/conditions, lien priority and a current payoff statement remain unresolved. The review is bounded to publicly accessible issuer/SEC evidence as of November 30 03:29 UTC and cannot establish private lender terms or later-in-day updates."
+        },
+        "pricing_observations": [
+          {
+            "kind": "stated_cash_interest",
+            "as_of": "2026-09-30",
+            "low": 0,
+            "high": 0,
+            "unit": "percent",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "description": "No stated interest on the seller obligation; zero contractual cash interest."
+          },
+          {
+            "kind": "accounting_discount",
+            "as_of": "2026-09-30",
+            "low": 17.71,
+            "high": 17.71,
+            "unit": "percent",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "description": "Accounting estimate used to discount the seller obligation at acquisition."
+          },
+          {
+            "kind": "replacement_rate",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "percent",
+            "source_ids": [
+              "agpu-q3-dpp",
+              "agpu-sec-review"
+            ],
+            "description": "No signed replacement facility or executable lender rate was identified."
+          },
+          {
+            "kind": "floating_spread",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "bp",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "description": "No benchmark spread established for a replacement facility."
+          },
+          {
+            "kind": "market_yield",
+            "as_of": "2026-11-30",
+            "low": null,
+            "high": null,
+            "unit": "percent",
+            "source_ids": [
+              "agpu-q3-dpp"
+            ],
+            "description": "No timestamped trade yield for this seller claim was identified."
+          }
+        ],
+        "projection": {
+          "status": "seller_claim",
+          "has_documented_draw": false,
+          "proposed_usd_m": null,
+          "committed_usd_m": null,
+          "drawn_usd_m": null,
+          "seller_claim_usd_m": 42.9,
+          "event_history": [
+            {
+              "id": "agpu-georgia-seller-face-20260930",
+              "kind": "seller_claim",
+              "date": "2026-09-30",
+              "amount_usd_m": 42.9,
+              "source_ids": [
+                "agpu-georgia-8k",
+                "agpu-georgia-acquisition",
+                "agpu-q3-dpp"
+              ],
+              "description": "Acquisition closed September 30; first announced October 5. Axe assumed a $42.9M deferred purchase-price claim payable to Duos, secured by the GPU cluster. This is noncash seller consideration, recorded at $36.597577M after discount, not a cash draw or unrestricted funded facility. The separate approximately $87.8M closing payment retired legacy debt; any future cluster-secured refinancing accelerates the remaining seller balance.",
+              "scope_id": "agpu-georgia",
+              "economic_id": "agpu-georgia-seller-face-20260930",
+              "available_date": "2026-11-17"
+            }
+          ],
+          "replay": {
+            "schema_version": "1.0",
+            "scope_id": "agpu-georgia",
+            "as_of": "2026-11-30",
+            "balance_as_of": null,
+            "included_event_ids": [],
+            "balances": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "known_net_movements": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0,
+              "debt_usd_m": 0.0,
+              "customer_advance_liability_usd_m": 0.0
+            },
+            "gross_cash_inflows": {
+              "unrestricted_cash_usd_m": 0.0,
+              "restricted_cash_usd_m": 0.0
+            },
+            "applied_event_ids": [],
+            "already_in_opening_event_ids": [],
+            "duplicate_observation_ids": [],
+            "unknown_event_ids": [],
+            "history": [
+              {
+                "event_id": "agpu-georgia-seller-face-20260930",
+                "economic_id": "agpu-georgia/agpu-georgia-seller-face-20260930/seller_claim",
+                "date": "2026-09-30",
+                "available_date": "2026-11-17",
+                "kind": "seller_claim",
+                "treatment": "seller_claim_separate_from_funded_debt",
+                "before": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                },
+                "after": {
+                  "unrestricted_cash_usd_m": null,
+                  "restricted_cash_usd_m": null,
+                  "debt_usd_m": null,
+                  "customer_advance_liability_usd_m": null
+                }
+              }
+            ],
+            "observations": {
+              "agpu-georgia/agpu-georgia-seller-face-20260930": "bf9a6e8907b9f51b294051811e84d33dd51eedd8378f0e44260f03ec376e5a98"
+            },
+            "economic_events": {
+              "agpu-georgia/agpu-georgia-seller-face-20260930/seller_claim": "ecff8d3e812c2022ab7631d4ca5ed4d89cf95eff8750f72b0906c812aa43b1a5"
+            },
+            "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity."
+          },
+          "scope_note": "Instrument-specific evidence. Proposed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3884 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "HUT",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "hut-scope-change",
+        "label": "Parent versus project funding",
+        "display": "River Bend initial delivery remains targeted for Q2 2027",
+        "scope": "Project delivery and financing scope",
+        "as_of": "2026-11-04",
+        "source_ids": [
+          "watch-hut-release"
+        ],
+        "status": "reported",
+        "note": "Restricted construction balances and conditional facilities remain separate from parent-available cash."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "HUT",
+      "status": "no_material_update",
+      "checked_at": "2026-11-24T05:39:24.837361+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001964789.json",
+          "result": "SEC submissions read 2026-11-24T05:39:24 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://www.hut8.com/news-insights/press-releases",
+          "result": "Latest release listed was November 4 Q3 results."
+        },
+        {
+          "url": "https://www.hut8.com/investors/events-presentations",
+          "result": "No next earnings date identified."
+        },
+        {
+          "url": "https://www.hut8.com/investors/sec-filings",
+          "result": "No new material filing appeared in the review window."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "HUT",
+          "status": "no_material_update",
+          "checked_at": "2026-11-23T05:19:42.395077+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001964789.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. No subsequent filing was listed."
+            },
+            {
+              "url": "https://www.hut8.com/news-insights/press-releases",
+              "result": "No new material issuer release was identified after the cutoff."
+            },
+            {
+              "url": "https://www.hut8.com/investors/events-presentations",
+              "result": "Reviewed the issuer event calendar. No future earnings release date found."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "River Bend initial hall in Q2 2027; Beacon Phase 1 in Q3 2027."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Dec 17, 2025 Press Release Hut 8 Announces AI Infrastructure Partnership with Anthropic and Fluidstack Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-announces-ai-infrastructure-partnership-with-anthropic-and-fluidstack"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:fc8ce2dbc9a9c55f544d9a3dbb7481f8ba6867543a484699de1fcc7cee02c1f9",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Dec 17, 2025 Press Release Hut 8 Announces AI Infrastructure Partnership with Anthropic and Fluidstack Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-announces-ai-infrastructure-partnership-with-anthropic-and-fluidstack"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "434886bb41cc6cb5ab8504ebe30968f452397dbc747f6f5bfc65eab16a848e0b"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Dec 17, 2025 Press Release Hut 8 Announces AI Infrastructure Partnership with Anthropic and Fluidstack Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-announces-ai-infrastructure-partnership-with-anthropic-and-fluidstack"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "a779842ecc85945b130bb3b69548f8c378ac941f04cc39c5983a78539461fddc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "delivery",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Jul 20, 2026 Press Release Hut 8 Fully Commercializes 1 GW Beacon Point AI Data Center Campus with Second 352 MW IT Lease, Bringing Campus-Level Base-Term Contract Value to $19.6 Billion Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-fully-commercializes-1-gw-beacon-point-ai-data-center-campus-with-second-352-mw-it-lease"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:fb13a74a776a37974165b3aae5aec7d2285609cfedaa7f62302f9217e39f1db3",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Jul 20, 2026 Press Release Hut 8 Fully Commercializes 1 GW Beacon Point AI Data Center Campus with Second 352 MW IT Lease, Bringing Campus-Level Base-Term Contract Value to $19.6 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-fully-commercializes-1-gw-beacon-point-ai-data-center-campus-with-second-352-mw-it-lease"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "85028ff2b84c71a4a68d71ce9c5b3c14ceb9c76d0013e531e549b8c23c01a7f6"
+            },
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Jul 20, 2026 Press Release Hut 8 Fully Commercializes 1 GW Beacon Point AI Data Center Campus with Second 352 MW IT Lease, Bringing Campus-Level Base-Term Contract Value to $19.6 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-fully-commercializes-1-gw-beacon-point-ai-data-center-campus-with-second-352-mw-it-lease"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "2ec84092cdd3c84867fc9e645f98551a872c7ce5807c22e299063929b214afc9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Resources",
+              "url": "https://www.hut8.com/news-insights/resources"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f464b9a947d3b7f2dbbdefb1162637c051f1ba7d62b6e4ac94ba3dc9e983287b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Resources",
+                  "url": "https://www.hut8.com/news-insights/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6239e3d6a83910f46bd2e8da8e0abc44de8fef28f535c0dd4f1b2dcef9dccfe2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Resources",
+                  "url": "https://www.hut8.com/news-insights/resources"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c1d19e1392d90161acc758796e0a7fe3cdda9337cca0665dcadc31db4221d472"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "delivery"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Power",
+              "url": "https://www.hut8.com/power"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f1e64f20ad034eafce4c87af85990dd00f6b7c79bcc94ee1045d7280e57aab44",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Power",
+                  "url": "https://www.hut8.com/power"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+              ],
+              "revision_id": "46240216f9f9d4d8ca815321395343f1f19b3eee335f24817be0790272640055"
+            },
+            {
+              "categories": [
+                "delivery"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Power",
+                  "url": "https://www.hut8.com/power"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise."
+              ],
+              "revision_id": "ebff49f70fa1f23c293f541f4c10301c8fee21d09e2f59207f77c054b441a0e8"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2024-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ee3a394035c637dcc94274d4029e76b4aba34bfe9fb373e5c83b8431e9359633",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "115a1dbc2d9d243e8093493a08030af413245dbba8c115205e90df7892fa5af6"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "d2e1edb2aadef05dda7a5897f322e33a9d0aa2b4c4c204f9ca4fb9e726903b17"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2024-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e827ff1a26ff167f097dca4291051a13b86dd2bb7a4ebca5fbdb6e659803048f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "c433450579b32c7eb5725714a979451d13ad97f5d26674c34e470fe80de8dde5"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "7a53e88c9470591073350188a1f0457542462d017ae99bf374ef256e9df3e344"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "May 6, 2026 Press Release Hut 8 Reports First Quarter 2026 Results Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+            },
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e5cefbc55a243eb4f457c08d8550c3a079f0db4d05e88891ed4d7eb1ab6e34e2",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "May 6, 2026 Press Release Hut 8 Reports First Quarter 2026 Results Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "63827082e07b2dd3a7d69d5397387128a362166f48ebea0bd11b88b61efd932b"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "May 6, 2026 Press Release Hut 8 Reports First Quarter 2026 Results Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "65019cedfa93012366a4a42932cb7f4d5908608e2849160dd2e69b1b9970307a"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "May 6, 2026 Press Release Hut 8 Reports First Quarter 2026 Results Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2a441b790419f626c4a90b091e947f19f24c005cd37a90903ba54cec43f45e5c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Aug 4, 2026 Hut 8 Reports Second Quarter 2026 Results",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+            },
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e47b9702c723b1fe1036731d01491afc55a8725e0b007cc73b9abe530d573901",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Aug 4, 2026 Hut 8 Reports Second Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "a66a99e0d2fb290ce602e8edc7c077325766c71faea7ad28faee09dcde2a97db"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Aug 4, 2026 Hut 8 Reports Second Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "06bc5830572574ab62740975c9137794ac2e3d2c8d14a1175996bbd646eb039a"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Aug 4, 2026 Hut 8 Reports Second Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "48d52e4a487c8bc979c2965351cf8d0ac42f4a594b42f0960e8624a3a635819d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "About Us About Us",
+              "url": "https://www.hut8.com/about-us"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:d9261f6ede6500b81d778c816f3a9a089f8b436937cf341a7ef91601af26140e",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "About Us About Us",
+                  "url": "https://www.hut8.com/about-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "279ac96b6c9ac922bd9c6b49cba02314987e78a908b900ed86814a7d258bfbc4"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "About Us About Us",
+                  "url": "https://www.hut8.com/about-us"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "490bd56afa790126a5b3132c8fbe692d4a53f956ae24303b14f1a2c87885b172"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Contact Us",
+              "url": "https://www.hut8.com/investors/contact"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:d0d58118d8be2c6e16047e464e6cdd6e7f81ef84a611c48e202450627deada6f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact Us",
+                  "url": "https://www.hut8.com/investors/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c7f01842912bb9d29ec599a9b7654a4ac8d0d873d7b0d7d8300fb620cf84736d"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Contact Us",
+                  "url": "https://www.hut8.com/investors/contact"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c8cefa37f3d9a05dccd71d644c854360941a7488289fd25641ddece256b6b507"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Home Home",
+              "url": "https://www.hut8.com"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ccde3e34f706d010e65b5b00a84b9b1634c806d6df4b207d3ca3fa5c21045cff",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Home Home",
+                  "url": "https://www.hut8.com"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4c00494f336d010df96bdb3f19439e1c2be122c9504aae7590f15af7f23a6d52"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Home Home",
+                  "url": "https://www.hut8.com"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f1dc6b8383a0c9569e768817e328c9e406bd7770ab66df56c1ad5e5f8c50d347"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2024-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:bc87160a255d59de3d656545a123f4b8634c4360168bb29ace139e96eec721c4",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "6600ac5bd8f63122fac93b519a52d2da088728a38d91e2fe873d18583d0ac35a"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "5d02f2c09125b48de75c4fd58f846998d3cab51b0571f9e9bd8609f2c9f19057"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "delivery",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Dec 17, 2025 Press Release Hut 8 Signs 15-Year, 245 MW AI Data Center Lease at River Bend Campus with Total Contract Value of $7.0 Billion Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ae656812643af406ff85eb3ea8917379f265ee193fe9b9224caa087d29ee6536",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Dec 17, 2025 Press Release Hut 8 Signs 15-Year, 245 MW AI Data Center Lease at River Bend Campus with Total Contract Value of $7.0 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "4167efddb60f30b47331f1cd7bcac284d83af5e82f9876175c35ee2e9f72e25c"
+            },
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Dec 17, 2025 Press Release Hut 8 Signs 15-Year, 245 MW AI Data Center Lease at River Bend Campus with Total Contract Value of $7.0 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "22b20cdc77e7bcd864749f15f237b5fc70305793e1b0bf6a1b4a24ac59b5b448"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Aug 10, 2026 Hut 8 Affirms Commitment to Responsible Data Center Development Following Directive from Texas Governor Greg Abbott",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-affirms-commitment-to-responsible-data-center-development-following-directive-from-texas"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9ea6017a3762ee91fb673b905e9564e90873274481515f8aa4aea193eba00c62",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Aug 10, 2026 Hut 8 Affirms Commitment to Responsible Data Center Development Following Directive from Texas Governor Greg Abbott",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-affirms-commitment-to-responsible-data-center-development-following-directive-from-texas"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ddefd5b939fac6a990a5571a5ec08303156d380b90199791d1c9bdc439cbab4e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Aug 10, 2026 Hut 8 Affirms Commitment to Responsible Data Center Development Following Directive from Texas Governor Greg Abbott",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-affirms-commitment-to-responsible-data-center-development-following-directive-from-texas"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ca30ec78674666aeb0354c13d86122f343e258756f61405efebe15f70aee9627"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2025-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9d3c88e58bd504621b3c1fd8a467b06425f8c5de8623de827eb0e06390165081",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "8c90b786e7805c609f02422ac0cfbeedbcfbfb634c9133a9517920b5d530d4a0"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-second-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "debf82675e7ee8372d654f2c37dfb1399c0b0f21cd12067831e6df809079d7fc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2024-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9b04f97b84b48042fe91af93df4eab6328885db48f404dff3595ca7c6fef9822",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "5b82b215df9642b92a89dfe3ee7233a81ec84f8395ae2561495b20f747334128"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2024-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "a4525d3a32e6ad92b2b6983d76cdd047605e864f7c3dcf75c23838cc78e14545"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "financing"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Sep 28, 2026 Hut 8 Expands Corporate Liquidity with $1.07 Billion Senior Secured Revolving Credit Facility",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-expands-corporate-liquidity-with-usd1-07-billion-senior-secured-revolving-credit-facility"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:982f879ee1cc9557b4e05c52b4b015a3b0af8829a748356c53b12850e9a01ae2",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sep 28, 2026 Hut 8 Expands Corporate Liquidity with $1.07 Billion Senior Secured Revolving Credit Facility",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-expands-corporate-liquidity-with-usd1-07-billion-senior-secured-revolving-credit-facility"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "4df50003fe808e7eef983529557eea1bdfde4a62e85ddfb8e92fd5a134a2c4c8"
+            },
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sep 28, 2026 Hut 8 Expands Corporate Liquidity with $1.07 Billion Senior Secured Revolving Credit Facility",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-expands-corporate-liquidity-with-usd1-07-billion-senior-secured-revolving-credit-facility"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "f68085f9e16da96b67d047f7c2260b78ef4f3dfb9ee5a5ef586a4fe6b1753add"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Digital Infrastructure",
+              "url": "https://www.hut8.com/digital-infrastructure"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:96370c20513440421ffa4eb6e07abc8e0164567be36e60eef0b62a1b3566db98",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Digital Infrastructure",
+                  "url": "https://www.hut8.com/digital-infrastructure"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "629d88889871310764462d91d893d7bcf99a8a10e78357361232fa4fde314868"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Digital Infrastructure",
+                  "url": "https://www.hut8.com/digital-infrastructure"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f07a6aa8943e805855c921284cb60a5519e7dd58758b4461845322b6703911b8"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "FAQ",
+              "url": "https://www.hut8.com/investors/faq"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:857793180201d7032855bff9796eaf315d9e3bad325785e68caf10ff954430de",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "FAQ",
+                  "url": "https://www.hut8.com/investors/faq"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0217e16185f23e9b499616b7598540a3f0d47ea8f3f90777463c203434f4345c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "FAQ",
+                  "url": "https://www.hut8.com/investors/faq"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "1d0095e2e795efd7bd4800ea58941eb9de88f54fd206b1f72d1adc30b973827d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Careers",
+              "url": "https://www.hut8.com/careers/open-positions"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:746d2527619b581daec11f4b33ed2bd5e1a119dbe9fb15f441826080632deaf0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers",
+                  "url": "https://www.hut8.com/careers/open-positions"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "557a9a1971eee81ac6f8e250130e504299cbced1cf635fd4aec2e663da493adf"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers",
+                  "url": "https://www.hut8.com/careers/open-positions"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5db1023bd281c3ed0e7985d58246591343fd12723cbcad05770e5e3fd38a069e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Compute",
+              "url": "https://www.hut8.com/compute"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:6b031fd8a09961dbc2804fd67436667ae8527d9cb163913293e1e2994dd92b51",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Compute",
+                  "url": "https://www.hut8.com/compute"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bbb0d5136765e210c4fe52ba2e137ee6cf65649be7a62c9fcae34e1b7f38c8c9"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Compute",
+                  "url": "https://www.hut8.com/compute"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "68d1de26e2852b3ee7f55a2b6b9586979be39a42c010f63840b307af671e61eb"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Stock Information",
+              "url": "https://www.hut8.com/investors/stock-info"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:691d972e33a6f9d785ba71e45ab4674b36c7142c3deeb31f55c9a71431ef6435",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock Information",
+                  "url": "https://www.hut8.com/investors/stock-info"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "026b1a5af2a3699e79e82f0feb6c1e633e01e11c2e620e233490d504ad951d82"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock Information",
+                  "url": "https://www.hut8.com/investors/stock-info"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b9091f3684a54f879864e05b18429cf21d18ecbbc994f778c51a332963d1cf4d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Careers Careers",
+              "url": "https://www.hut8.com/careers"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:647aa5761f68da7c6b875e3c67b60d29e3db813c1be2104fe52684dc6751418a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers Careers",
+                  "url": "https://www.hut8.com/careers"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d2fc243b6c66b248a0dcaba812ed3550a96fe0f93c7c0cbdd61460c4c996d848"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Careers Careers",
+                  "url": "https://www.hut8.com/careers"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a16622f4484acabe2c1cc550393fb3b6579ab31cadbd74e850611139e2b0b44c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Our Platform Our Platform",
+              "url": "https://www.hut8.com/our-platform"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:60b5f7ce8ad8c0d299e6920647c0a51485ba0692d380b5195d10febd6af61d79",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Our Platform Our Platform",
+                  "url": "https://www.hut8.com/our-platform"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "1ba510b61ff1b0650d8da7b3aa2f785f5ce4c9d514f7831430c3b53e9177a4b3"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Our Platform Our Platform",
+                  "url": "https://www.hut8.com/our-platform"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "29d77fa69aa5bec7fbca077c9e986aac11d8b531b46c4fdff73db3f95fdca41d"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Terms of Use",
+              "url": "https://www.hut8.com/terms"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:5ec7063d2cffe8cd74be97f0e0314c60511ff5c964945062d91278d06edaf34d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Terms of Use",
+                  "url": "https://www.hut8.com/terms"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "207706b72337e497947fcf8c31d40b5a7d7ebbb9467f00632af49465c6ca1de9"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Terms of Use",
+                  "url": "https://www.hut8.com/terms"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e5c786db38e8937e0569189c64373b09aad15fbec60a2fc91e8508781639a2ba"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Governance",
+              "url": "https://www.hut8.com/investors/governance"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:5e01802836f0ac9c4bd38db39bf00ecdd9a95814653789e29ec32d643be19d37",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance",
+                  "url": "https://www.hut8.com/investors/governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ae42c3b3c018b966cb7a964805004602296dcf1b73490a94c20c658590ced6c1"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance",
+                  "url": "https://www.hut8.com/investors/governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "65012fe4a945b6b844467b42c103fb080c6053eb413fcf29589aaa751d9cc8a8"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Jun 9, 2026 Press Release Hut 8 Closes $4.25 Billion of Investment-Grade Senior Secured Notes for Beacon Point Data Center Project Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-closes-usd4-25-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:55eb103e3c577a7112e8a511fe4e96e4f7ad1df2994ad60e9882e5911c93e983",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Jun 9, 2026 Press Release Hut 8 Closes $4.25 Billion of Investment-Grade Senior Secured Notes for Beacon Point Data Center Project Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-closes-usd4-25-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "8d03d167aa7ed22f91cae86f035ee978a8b36c02407f9394af32d26de02fa6f0"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Jun 9, 2026 Press Release Hut 8 Closes $4.25 Billion of Investment-Grade Senior Secured Notes for Beacon Point Data Center Project Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-closes-usd4-25-billion-of-investment-grade-senior-secured-notes-for-beacon-point-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "0e299df52bad68e073f1d5c3a52c57f372401fe036e09fdb9fc005c51ce145fc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Nov 4, 2026 Hut 8 Reports Third Quarter 2026 Results",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+            },
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:50033ed05574e878c87c9fb3f577d2b0d41965a375c0104bef2df50ee3b5b7be",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Nov 4, 2026 Hut 8 Reports Third Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "3de3db96b333414a7bf97576eda6e9d0cbe51abd0428050c6cc950c73c8beb17"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Nov 4, 2026 Hut 8 Reports Third Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2d625c1230158d924bd64a2f9269c02f7b556859c1e50a760c8e54f5f96019f3"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Nov 4, 2026 Hut 8 Reports Third Quarter 2026 Results",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+                },
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "93d29c2d73f1925df78c9f085b05e1ad2419ef70ead08fa32bdf0ec589b401d4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2025-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:4fcca03c628c6b5747bbd5a3e468f50e69a18eea16112a7b26cebb47f6e46ec4",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "3db75860f83b1cc86f4f1ab20cb8dbfcfb8f8631b0fb011c8c02d8a431aa6cd5"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-third-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "9d426820948bdc880b23b1a8249799dbd151f04f7a48d6acc6fba0f0a788d7bf"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Overview",
+              "url": "https://www.hut8.com/news-insights"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:483b332d624d306ae09d5d5ac503229ea77e7ab0424fcbdfb8b93cc7fefcf3e8",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://www.hut8.com/news-insights"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "89b93b88684a8550b7a3867bc4045cf1f90753e352bd19f093cfe9caf76a3bf7"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://www.hut8.com/news-insights"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "37792f959f7989e97af1333b4c8dce552bffd49ad30dccdeee5eb3977f232bae"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2025-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:409b62e295e194688aa39a1c0e66abf431acd2763ec2ac6b695309bba20939f5",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2af95f75be9e3880ebe37b0be3d80baf76a0eca054f8c32cb2e536c98535c5e5"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-first-quarter-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "c08b09e7734b6e9213b3c0f28606e20ad04a4bd92b89dee9c3639aa3ad285e29"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "financing"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Financials",
+              "url": "https://www.hut8.com/investors/financials"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:3c0daae5ed369e478087d5023cbd68e9bdfbfd80d8a2a443affbe6cfb3f28a9b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Financials",
+                  "url": "https://www.hut8.com/investors/financials"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "2d8c15def9fcd1188637124046e1c2cf8e1782e3d43e17925589552f56109ac0"
+            },
+            {
+              "categories": [
+                "financing"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Financials",
+                  "url": "https://www.hut8.com/investors/financials"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis."
+              ],
+              "revision_id": "e06830c1ad6cef8cb155713bbe773c128870a76d5c88f2389b4adaacfcb0e2f2"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Overview",
+              "url": "https://www.hut8.com/investors"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:2b66376d2dda8e44ee24ddba3a500e49130a6684b6a17bd6c6ed34ac9fccd7f1",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://www.hut8.com/investors"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "78d7758e50053c74b627238946f44594486fc39f0da29c2f212a887a26a43a70"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://www.hut8.com/investors"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "72f72bebf65da58c17b9ade916c7339d1f23b35cc547e2894d87e3ef17d3c353"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "In the News",
+              "url": "https://www.hut8.com/news-insights/in-the-news"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:28f4cd96a5c4f389a2cc9328093032683eb6a5f62d433b592eb9a155fc2b5e2d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "In the News",
+                  "url": "https://www.hut8.com/news-insights/in-the-news"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "be087b4d77d34840131216da5333363ff5ffadd091c47e010ecdb6afdee9660b"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "In the News",
+                  "url": "https://www.hut8.com/news-insights/in-the-news"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ca4e0c40b6177486aee4160b8b7b4d27f2445b140f34f5eb07662af972082b16"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Privacy Policy",
+              "url": "https://www.hut8.com/privacy-policy"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:23fb5b3d89890476283c9749c1a1daccd42a20ef25519ce62e1a4212a31eb3c8",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://www.hut8.com/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4d0d0a532e8dacdb6e3c49e05bb5ad0fef963fe99580ea6deb55fa86022ebade"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Privacy Policy",
+                  "url": "https://www.hut8.com/privacy-policy"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "37a49ed216ec0ff0cc96b9eccc74d0bb4f0d5973b28d555c819f3ab11125f2a1"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Oct 8, 2026 Hut 8 Schedules Third Quarter 2026 Earnings Release and Conference Call",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-schedules-third-quarter-2026-earnings-release-and-conference-call"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1812dec54a76b1e56952c336c773234590b38ef92af6775b5540fca1fe2b8d05",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Oct 8, 2026 Hut 8 Schedules Third Quarter 2026 Earnings Release and Conference Call",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-schedules-third-quarter-2026-earnings-release-and-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "6709691bc32861bcc82f393530d66e3f42b0a29698d83256b7fca31f58e4321b"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Oct 8, 2026 Hut 8 Schedules Third Quarter 2026 Earnings Release and Conference Call",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-schedules-third-quarter-2026-earnings-release-and-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "473461a7ecde76b7952cf8db071b3caa58f52688af7b137e6cd1479817a4b6a1"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "SEC Filings",
+              "url": "https://www.hut8.com/investors/sec-filings"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:0ed91b610bf75285f9da3a581a07ea88f4101a9026cf426c0f93ab49105806a8",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "SEC Filings",
+                  "url": "https://www.hut8.com/investors/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "00eadc5221ee06fb6b2ebeded533a62a2bc8a99e4507ce964b08b7898bf7c5e8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "SEC Filings",
+                  "url": "https://www.hut8.com/investors/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6b2c7c6b5e9b5b4601de6536d21bf645bcc90fae149a9c27f2a229d60428c352"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Earnings Release",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2025-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:0e4a65a3a44b7dde5fa6befcfc38e56bb8311f3b0bc4dd2bf2e93509f056678f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "d2672eeeb54f391bf65f00b4d6b57cff76028bff50cf02223936b41b1e86489c"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Earnings Release",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2025-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "3bdd537f0913c40e8eb7529863a18e088c5f11183eb7e45b678f9d5565c47f76"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "delivery",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "May 6, 2026 Press Release Hut 8 Commercializes First Phase of 1 GW Beacon Point AI Data Center Campus with 15-Year, 352 MW IT Lease with Base-Term Contract Value of $9.8 Billion Explore",
+              "url": "https://www.hut8.com/news-insights/press-releases/hut-8-commercializes-first-phase-of-1-gw-beacon-point-ai-data-center-campus-with-15-year-352-mw"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:0624d9e3819560777b6f30b1cbbc9049e50cfd0a1f9afd013cdc5a84479019a0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "May 6, 2026 Press Release Hut 8 Commercializes First Phase of 1 GW Beacon Point AI Data Center Campus with 15-Year, 352 MW IT Lease with Base-Term Contract Value of $9.8 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-commercializes-first-phase-of-1-gw-beacon-point-ai-data-center-campus-with-15-year-352-mw"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "39e489cf69a9dda803d719076e6558f52fe16847acc1136a6740e4f8c97601bf"
+            },
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "May 6, 2026 Press Release Hut 8 Commercializes First Phase of 1 GW Beacon Point AI Data Center Campus with 15-Year, 352 MW IT Lease with Base-Term Contract Value of $9.8 Billion Explore",
+                  "url": "https://www.hut8.com/news-insights/press-releases/hut-8-commercializes-first-phase-of-1-gw-beacon-point-ai-data-center-campus-with-15-year-352-mw"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "f424d7bf316fa8962f179072f98d2d06a8367858323f953cadcfdbe9601eb801"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13D/A",
+              "published": "2026-11-13",
+              "title": "SCHEDULE 13D/A filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127278/xslSCHEDULE_13D_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926127278",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13D/A",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13D/A filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127278/xslSCHEDULE_13D_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bdf9f40d1d53cb5b6923839edf5597cff657908c8036d0f88050afbb75748fd8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13D/A",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13D/A filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127278/xslSCHEDULE_13D_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8d821ce7044a817545a576f1a46dfe3dca5a1dfdb8d26728b8adfec6c115f99f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-13",
+              "title": "4 filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127277/xslF345X06/tm2628968-2_4seq1.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926127277",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127277/xslF345X06/tm2628968-2_4seq1.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7cb6dca4fe5d463a5897d686aab92fc4aa4692c0957de70ca974bda30c44088e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926127277/xslF345X06/tm2628968-2_4seq1.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8d73117b0eaf7b9c8e618a5332b7bc80fcf23e15cd04b0f68e3bb6e425f22d8a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-16",
+              "title": "SCHEDULE 13G/A filed 2026-11-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964789/000091957426008120/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000091957426008120",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000091957426008120/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "88f94c80a07be67dd58927b2cf31a3a0cef14d6c9d2d79296ff9663c113e6b22"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000091957426008120/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "39666e99de7d6332271e3b51bcfcdc8da7c01102038545b70a1adc670e01a2d0"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G",
+              "published": "2026-11-13",
+              "title": "SCHEDULE 13G filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1964789/000089542126000326/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000089542126000326",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+          ],
+          "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13G filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000089542126000326/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "525ff06f40181be55ce52983b636d34341e4f34aa8e6424bc89a1b60cfc6972e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "10e4cb950a447214a788fc533b39ccad0a4f838512ca3cf04e502b8eec28f566"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13G filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000089542126000326/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Phased billable MW, project capital to complete, project distributions and parent liquidity."
+              ],
+              "report_hash": "704cab5b4d2e44c88b6d80710a1596717b193254ce166ea38a7dc66a1444cc49",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "eb63fd6a0157a01e2335ab84fe2f0af3265e088e94da29ce7784356bf0f96440"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "HUT"
+        }
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "Hut 8 fiscal Q3 2026 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "published": "2026-11-04",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/hut/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/hut/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Hut 8 Q3 operating report",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+        "published": "2026-11-04",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "rb": {
+        "title": "River Bend lease and FY2025 results",
+        "url": "https://www.hut8.com/news-insights/press-releases/hut-8-reports-fourth-quarter-and-full-year-2025-results",
+        "published": "2026-02-25",
+        "period": "2025-12-31",
+        "last_verified_at": "2026-11-26"
+      },
+      "bp": {
+        "title": "First Beacon Point lease",
+        "url": "https://www.hut8.com/news-insights/press-releases/hut-8-commercializes-first-phase-of-1-gw-beacon-point-ai-data-center-campus-with-15-year-352-mw",
+        "published": "2026-05-06",
+        "period": "2026-05-06",
+        "last_verified_at": "2026-11-26"
+      },
+      "split": {
+        "title": "December 2023 merger closing Form 8-K",
+        "url": "https://cdn.kscope.io/c32093c83e5b1cab3da24af563c25c8d.pdf",
+        "published": "2023-12-01",
+        "period": "2023-11-30",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-hut-q3-2026-20261117": {
+        "id": "call-hut-q3-2026-20261117",
+        "title": "Hut 8 — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/hut/transcripts/723632-q3-2026/",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "hut",
+        "quarter_id": "hut-2026-09-30",
+        "call_date": "2026-11-04",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-hut-finance-lease-fact": {
+        "id": "deep-cloud-hut-finance-lease-fact",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001964789.json",
+        "title": "Primary financing disclosure: hut-finance-lease-fact",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-hut-prior-issue": {
+        "id": "deep-cloud-hut-prior-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926053247/tm2613163d1_8k.htm",
+        "title": "Hut 8 May 1 2026 Form 8-K, River Bend 6.192% project notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-01",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-hut-q3": {
+        "id": "deep-cloud-hut-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "hut-q3-2026": {
+        "id": "hut-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "hut-selected-note": {
+        "id": "hut-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926053247/tm2613163d1_8k.htm",
+        "title": "Hut 8 May 1 2026 Form 8-K, River Bend 6.192% project notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-01",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-hut-snapshot": {
+        "id": "liquidity-hut-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "HUT liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands for financial rows; revolving-facility narrative USD billions",
+        "excerpt_note": "Selected balance-sheet rows compare September 30, 2026 with December 31, 2025. The revolving-facility passage is separate; its limit is not cash or verified availability."
+      },
+      "rate-hut-falconx": {
+        "id": "rate-hut-falconx",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-FalconX",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "The FalconX Term Loan bears a fixed interest rate of 7.0 % per annum and matures on April 30, 2027 ."
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-hut-q": {
+        "id": "v2-hut-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Hut 8 Q3 2026 10-Q — project obligations",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-hut-2025q4": {
+        "id": "watch-hut-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019393/hut-20260225xex99d1.htm",
+        "title": "Watch Hut 2025Q4",
+        "published_at": "2026-02-25",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q1": {
+        "id": "watch-hut-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926055894/hut-20260506xex99d1.htm",
+        "title": "Watch Hut 2026Q1",
+        "published_at": "2026-05-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q2": {
+        "id": "watch-hut-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090025/hut-20260630x10q.htm",
+        "title": "Watch Hut 2026Q2",
+        "published_at": "2026-08-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-2026q3": {
+        "id": "watch-hut-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Watch Hut 2026Q3",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-hut-release": {
+        "id": "watch-hut-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+        "title": "Watch Hut Release",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "Project IT capacity and delivery targets",
+        "review_status": "primary_reviewed"
+      },
+      "rate-hut-tzrc": {
+        "id": "rate-hut-tzrc",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-TZRC",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "the interest rate on the TZRC Secured Promissory Note was 15.25 %.",
+          "The Company elected to apply the PIK payment option."
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-hut-riverbend": {
+        "id": "rate-hut-riverbend",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-RiverBend",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "River Bend Notes November 15, 2042 6.192 % 3,250,000 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-hut-beaconpoint": {
+        "id": "rate-hut-beaconpoint",
+        "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+        "title": "Financing rate reference: HUT-BeaconPoint",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-04",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Beacon Point Notes November 30, 2042 6.129 % 4,250,000 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

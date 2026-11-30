@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "SHAZ",
+    "as_of": "2026-11-26",
+    "bridge": {
+      "unit": "USD millions except ratios",
+      "economic_shares_used_for_ev_m": 38.478328,
+      "ev_exceptions": [],
+      "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+      "common_equity_m": 642.97286088,
+      "economic_diluted_equity_m": null,
+      "enterprise_value_m": null,
+      "status": "incomplete_claims",
+      "partial_ev_m": 309.49187787999995,
+      "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+      "ev_missing": [
+        "preferred"
+      ],
+      "input_periods": {
+        "price": {
+          "period": "2026-11-25",
+          "source": "quote",
+          "unit": "USD"
+        },
+        "common_shares": {
+          "period": "2026-11-10",
+          "source": "q",
+          "unit": "million shares"
+        },
+        "cash": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "debt": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "noncontrolling_interest": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        },
+        "diluted_shares": {
+          "period": "2026-11-25",
+          "source": "q",
+          "unit": "million shares"
+        },
+        "preferred": {
+          "period": "2026-09-30",
+          "source": "q",
+          "unit": "USD millions"
+        }
+      },
+      "ttm_m": {
+        "revenue": 12.51,
+        "ebitda": null,
+        "net_income": null,
+        "fcf": null
+      },
+      "ev_revenue": null,
+      "ev_ebitda": null,
+      "pe": null,
+      "fcf_yield_pct": null,
+      "forward": [
+        {
+          "year": 2027,
+          "period": "CY2027 ending 2027-12-31",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        },
+        {
+          "year": 2028,
+          "period": "CY2028 ending 2028-12-31",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        }
+      ]
+    },
+    "analysis": {
+      "target_12m": null,
+      "reason": "RPO buckets establish a partial revenue bridge. Incremental equity, GPU depreciation and gross margins dominate per-share value.",
+      "basis": "Cash flows attributable to parent common after debt, preferred and minority claims. No external consensus is authenticated in this edition.",
+      "sources": [
+        "q",
+        "quote",
+        "ps",
+        "release",
+        "spv"
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "SharonAI Holdings third-quarter 10-Q: RPO, capital and commitments",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/shaz/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/shaz/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "November earnings and contract update",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/ex99-1.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30 with subsequent issuer updates",
+        "last_verified_at": "2026-11-26"
+      },
+      "spv": {
+        "title": "GPU-backed project finance announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+        "published": "2026-10-01",
+        "period": "2026-10-01",
+        "last_verified_at": "2026-11-26"
+      },
+      "indenture": {
+        "title": "SharonAI supplemental prospectus reproducing November 24 Form 8-K/indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+        "published": "2026-11-25",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-shaz-q2-2026-20261117": {
+        "id": "call-shaz-q2-2026-20261117",
+        "title": "SharonAI Holdings — Q2 2026 earnings call transcript",
+        "url": "https://www.roic.ai/quote/SHAZ/transcripts/2026-year/2-quarter",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "shaz",
+        "quarter_id": "shaz-2026-06-30",
+        "call_date": "2026-08-06",
+        "publisher": "Roic AI — earnings call transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-shaz-acceptance": {
+        "id": "watch-shaz-acceptance",
+        "url": "https://sharonai.com/press-releases/sharon-ai-successfully-delivers-ai-cloud-deployment-for-global-technology-customer/",
+        "title": "Sharon AI customer acceptance announcement",
+        "published_at": "2026-08-20",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q1-presentation": {
+        "id": "watch-shaz-q1-presentation",
+        "url": "https://sharonai.com/wp-content/uploads/2026/05/Sharon-AI-1Q26-Earnings-Call-Presentation-15-MAY-FINAL.pdf",
+        "title": "Sharon AI first quarter 2026 earnings presentation",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands; rounded",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-2026": {
+        "id": "watch-shaz-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036377/form10-q.htm",
+        "title": "SharonAI June 2026 Form 10-Q",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-release": {
+        "id": "watch-shaz-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036254/ex99-1.htm",
+        "title": "Sharon AI second quarter 2026 issuer release",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-2026": {
+        "id": "watch-shaz-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "title": "SharonAI September 2026 Form 10-Q",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-q3-calendar": {
+        "id": "watch-shaz-q3-calendar",
+        "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results/",
+        "title": "Sharon AI third quarter 2026 reporting announcement",
+        "published_at": "2026-11-02",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-release": {
+        "id": "watch-shaz-q3-release",
+        "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results/",
+        "title": "Sharon AI Q3 2026 results and operating update",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-facility": {
+        "id": "watch-shaz-facility",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
+        "title": "SharonAI subsidiary GPU financing facility",
+        "published_at": "2026-10-01",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

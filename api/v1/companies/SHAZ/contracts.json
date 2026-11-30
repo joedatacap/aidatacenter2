@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "SHAZ",
+    "as_of": "2026-11-26",
+    "register": [
+      {
+        "customer": "Portfolio of contracted customers",
+        "description": "September 30 accounting RPO. Portfolio aggregate overlaps subsequent contract descriptions.",
+        "stage": "Undelivered or partially delivered",
+        "original_timing": "35% of RPO in first 24 months; 40% in the next 24; balance by month 78.",
+        "current_timing": "September recognition schedule remains the last verified GAAP bucket.",
+        "recognition": "Customer consumes GPU services over time. Credits and delays affect consideration. Do not add headline TCV or the individual contracts below to RPO.",
+        "sources": [
+          "q"
+        ],
+        "value_usd_m": 3800
+      },
+      {
+        "customer": "Undisclosed global AI lab",
+        "description": "Five-year take-or-pay GPU agreement",
+        "stage": "Signed; individual acceptance milestone not established",
+        "original_timing": "Detailed acceptance calendar not disclosed",
+        "current_timing": "November update identified $1.32bn TCV.",
+        "recognition": "Only actual provision of service supports recognition. Avoid adding to overlapping portfolio totals.",
+        "sources": [
+          "release"
+        ],
+        "value_usd_m": 1320,
+        "duration_years": 5
+      },
+      {
+        "customer": "ESDS and global technology customer",
+        "description": "Deployments underpin January ARR outlook",
+        "stage": "Global tech customer accepted approximately 1,000 B300s; other deployments still commissioning",
+        "original_timing": "December 2026 to January 2027 commissioning, testing and verification",
+        "current_timing": "Issuer targets January ARR of $400–450m across the business.",
+        "recognition": "ARR is a run rate. Acceptance and recurring billing govern the quarter.",
+        "sources": [
+          "release"
+        ]
+      },
+      {
+        "customer": "NVIDIA AI Compute Program",
+        "description": "Management includes the program floor for approximately 40,000 GB300 GPUs targeted online in 2027 in portfolio TCV.",
+        "stage": "Contracted floor; hardware deployment and financing required.",
+        "original_timing": "CY2027",
+        "current_timing": "CY2027 according to the November 16 update; quarterly acceptance and number operational not established.",
+        "recognition": "Scope overlaps portfolio TCV. No separate dollar estimate without a disclosed floor and deployed service periods. Management's prospective shorter-duration pricing does not establish revenue.",
+        "sources": [
+          "release"
+        ]
+      }
+    ],
+    "previously_reviewed": [
+      {
+        "id": "shaz-q3-tcv",
+        "label": "Portfolio total contract value",
+        "display": "Approximately $9.6B over 5.5 years",
+        "status": "contracted",
+        "as_of": "2026-11-16",
+        "scope": "Issuer-reported portfolio; overlaps individual contracts",
+        "note": "Not recognized revenue or ARR. Do not sum with individual contract references.",
+        "source_ids": [
+          "watch-shaz-q3-release"
+        ]
+      },
+      {
+        "id": "shaz-global-tech",
+        "label": "Customer contract",
+        "display": "Five-year approximately $950M initial contract value",
+        "status": "contracted",
+        "as_of": "2026-08-20",
+        "scope": "Global technology customer; first phase",
+        "note": "Contract value differs from revenue. Revenue expected in stages in Q3/Q4; accepted phase does not prove all contracted capacity live.",
+        "source_ids": [
+          "watch-shaz-acceptance"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "shaz-tech-phase",
+        "label": "Initial global-technology-customer deployment",
+        "project": "Australia AI Cloud",
+        "status": "insufficient_evidence",
+        "original_target": {
+          "as_of": "2026-08-06",
+          "expected_by": null,
+          "description": "Bring contracted capacity online to the deployment schedule; precise phase deadline not disclosed",
+          "source_ids": [
+            "watch-shaz-q2-release"
+          ]
+        },
+        "revisions": [],
+        "outcome": {
+          "as_of": "2026-11-16",
+          "status": "customer_accepted",
+          "description": "Issuer reports approximately 1,000 B300 GPUs delivered and accepted. Original comparable deadline remains unestablished.",
+          "source_ids": [
+            "watch-shaz-q3-release"
+          ]
+        },
+        "source_ids": [
+          "watch-shaz-q2-release",
+          "watch-shaz-acceptance",
+          "watch-shaz-q3-release"
+        ],
+        "note": "Acceptance is reported. On-time versus original deadline remains insufficient evidence; met describes delivery milestone only, not schedule adherence."
+      }
+    ],
+    "sources": {
+      "q": {
+        "title": "SharonAI Holdings third-quarter 10-Q: RPO, capital and commitments",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/shaz/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/shaz/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "November earnings and contract update",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052409/ex99-1.htm",
+        "published": "2026-11-16",
+        "period": "2026-09-30 with subsequent issuer updates",
+        "last_verified_at": "2026-11-26"
+      },
+      "spv": {
+        "title": "GPU-backed project finance announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/ex99-1.htm",
+        "published": "2026-10-01",
+        "period": "2026-10-01",
+        "last_verified_at": "2026-11-26"
+      },
+      "indenture": {
+        "title": "SharonAI supplemental prospectus reproducing November 24 Form 8-K/indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054224/form424b3.htm",
+        "published": "2026-11-25",
+        "period": "2026-11-24",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-shaz-q2-2026-20261117": {
+        "id": "call-shaz-q2-2026-20261117",
+        "title": "SharonAI Holdings — Q2 2026 earnings call transcript",
+        "url": "https://www.roic.ai/quote/SHAZ/transcripts/2026-year/2-quarter",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "shaz",
+        "quarter_id": "shaz-2026-06-30",
+        "call_date": "2026-08-06",
+        "publisher": "Roic AI — earnings call transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-shaz-acceptance": {
+        "id": "watch-shaz-acceptance",
+        "url": "https://sharonai.com/press-releases/sharon-ai-successfully-delivers-ai-cloud-deployment-for-global-technology-customer/",
+        "title": "Sharon AI customer acceptance announcement",
+        "published_at": "2026-08-20",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q1-presentation": {
+        "id": "watch-shaz-q1-presentation",
+        "url": "https://sharonai.com/wp-content/uploads/2026/05/Sharon-AI-1Q26-Earnings-Call-Presentation-15-MAY-FINAL.pdf",
+        "title": "Sharon AI first quarter 2026 earnings presentation",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands; rounded",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-2026": {
+        "id": "watch-shaz-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036377/form10-q.htm",
+        "title": "SharonAI June 2026 Form 10-Q",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q2-release": {
+        "id": "watch-shaz-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226036254/ex99-1.htm",
+        "title": "Sharon AI second quarter 2026 issuer release",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-2026": {
+        "id": "watch-shaz-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
+        "title": "SharonAI September 2026 Form 10-Q",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-q3-calendar": {
+        "id": "watch-shaz-q3-calendar",
+        "url": "https://sharonai.com/press-releases/sharon-ai-to-announce-third-quarter-2026-results/",
+        "title": "Sharon AI third quarter 2026 reporting announcement",
+        "published_at": "2026-11-02",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-shaz-q3-release": {
+        "id": "watch-shaz-q3-release",
+        "url": "https://sharonai.com/press-releases/sharon-ai-reports-third-quarter-2026-results/",
+        "title": "Sharon AI Q3 2026 results and operating update",
+        "published_at": "2026-11-16",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-shaz-facility": {
+        "id": "watch-shaz-facility",
+        "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
+        "title": "SharonAI subsidiary GPU financing facility",
+        "published_at": "2026-10-01",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}

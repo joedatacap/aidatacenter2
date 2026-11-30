@@ -1,0 +1,2891 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "NBIS",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "nbis-q3-change",
+        "label": "Revenue timing and cash flow",
+        "display": "Q3 revenue $980.8M; operating cash flow −$273.0M",
+        "scope": "Consolidated continuing operations",
+        "as_of": "2026-11-12",
+        "source_ids": [
+          "watch-nbis-2026q3",
+          "watch-nbis-letter"
+        ],
+        "status": "reported",
+        "note": "Revenue expectation moves to the low end of the prior range while delivery timing shifts into 2027. These are separate signals."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "NBIS",
+      "status": "no_material_update",
+      "checked_at": "2026-11-24T05:39:22.803612+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001513845.json",
+          "result": "SEC submissions read 2026-11-24T05:39:22 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://nebius.com/newsroom",
+          "result": "Latest earnings item listed was November 12."
+        },
+        {
+          "url": "https://nebius.com/investor-events",
+          "result": "No upcoming event listed."
+        },
+        {
+          "url": "https://nebius.com/blog/posts/retail-inference",
+          "result": "November 23 product commentary contained no verified financing or delivery milestone."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "The customer in the previously reviewed Israeli campus announcement remains unconfirmed by primary evidence.",
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "NBIS",
+          "status": "source_access_incomplete",
+          "checked_at": "2026-11-23T05:19:40.502894+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001513845.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. Post-cutoff forms: 2026-11-20 4."
+            },
+            {
+              "url": "https://nebius.com/newsroom",
+              "result": "The latest financial release listed was November 12. The November 18 startup awards announcement does not establish new recognized revenue."
+            },
+            {
+              "url": "https://nebius.com/investor-events",
+              "result": "No upcoming earnings event was listed."
+            },
+            {
+              "url": "https://maya.tase.co.il/he/reports/1782055",
+              "result": "Mega Or exchange notice dated November 18, indexed as agreements covering approximately 135 MW of IT capacity. The exchange landing page did not expose a contract naming Nebius."
+            },
+            {
+              "url": "https://www.calcalistech.com/ctechnews/article/zrt5oaw9s",
+              "result": "Secondary coverage identifies Nebius as the customer and describes two future Israeli sites. Kept as an attribution gap pending primary confirmation."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000156/form4.xml",
+              "result": "Yael Almog reported a November 18 grant of 10,795 restricted share units, vesting quarterly beginning January 4, 2027. The grant is not a present issuance of 10,795 outstanding shares."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources.",
+            "Secondary reporting names Nebius in a proposed 134 MW Israeli buildout. A primary disclosure naming the customer was not located. No capacity was added to Nebius operating or accepted totals."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "Upgrade only when a refreshed model offers at least 25% upside and no more than 25% dilution, supported by documented funding for at least 75% of planned capex and remaining New Jersey delivery by Q2 2027. Downgrade if funding coverage falls below 75% without replacement, or further delivery delays impair customer economics."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius Group announces date of third quarter 2026 results and conference call October 30, 2026",
+              "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e85345de85a99bc67e6ebfbc7b4851d6922abc3978857c9e8c7ccf722edb9377",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group announces date of third quarter 2026 results and conference call October 30, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "fe327e0a97bdf91a13fb75a218b782a3c951a32750d8e9bb079e7c81a90f8cbe"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group announces date of third quarter 2026 results and conference call October 30, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "8c3986a7d151dd1ea28a4013d577c289fc6a3cc13945e1857c4d912af63885a8"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius to participate in upcoming investor conferences September 2, 2026",
+              "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e3feaf245ccbd50c918115e78191136af4d310494af4e51cfc7fbc5dc416e329",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius to participate in upcoming investor conferences September 2, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "a8f5b8e0fb67ddff95c981c450a807e07f82c5f0f92e75bc01d8cdf5941fa58b"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius to participate in upcoming investor conferences September 2, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "d8fc62400674d25fc4eee064e11063c07a9237c748d7de907a59b61ad7ab5d5e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q4 Financial results and live webcast February 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+              "url": "https://nebius.com/investor-events/q4-financial-results-and-live-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:d9558c54bad4464996faeaa972373584d248dc84f3c81cdf22efc3426617d443",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q4 Financial results and live webcast February 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q4-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "ef35674a522c9fe0dc93c1eb05b597fefc66e0b2fbd190848d3b7f21939f75d7"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q4 Financial results and live webcast February 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q4-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2699884509bf9b7f97a3505279f933212ac62c581b2757eb4fdcdd3ed5983e27"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q2 Financial results and live webcast August 12, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+              "url": "https://nebius.com/investor-events/q2-financial-results-and-live-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:c17189d02fd3e6b622d8707709e4d69bc42cb00d079a4100d5eda9ebc4d8f9e6",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q2 Financial results and live webcast August 12, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q2-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "f4a5e637ebb7400aa72d446ccd6120d3ce23e6f52abf3f57bdb6c490dd31a023"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q2 Financial results and live webcast August 12, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q2-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "c810aecce681289c5cee23ff1f55d9953e487c5a2497667875295de7d7cfec6e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius Group announces closing of private offering of convertible senior notes, with aggregate gross proceeds of approximately $5.75 billion August 24, 2026",
+              "url": "https://nebius.com/newsroom/nebius-group-announces-closing-of-private-offering-of-convertible-senior-notes-with-aggregate-gross-proceeds-of-approximately-5-75-billion"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:b49d27d6707192e87f44c67d66d6f02b45a2166779b036cf0b16cc86fa7785a6",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group announces closing of private offering of convertible senior notes, with aggregate gross proceeds of approximately $5.75 billion August 24, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-announces-closing-of-private-offering-of-convertible-senior-notes-with-aggregate-gross-proceeds-of-approximately-5-75-billion"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "57eb31e8e0d4b8785cd85cd1dd5dfc303cdcdb8db6ac7c4a642b0d006d06999a"
+            },
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group announces closing of private offering of convertible senior notes, with aggregate gross proceeds of approximately $5.75 billion August 24, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-announces-closing-of-private-offering-of-convertible-senior-notes-with-aggregate-gross-proceeds-of-approximately-5-75-billion"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "eb109757d32d7fc354ea55a0785dd6526a333e50b24526bd87ffd3e2eb9eb031"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q3 Financial results and live webcast November 11, 2025 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+              "url": "https://nebius.com/investor-events/q3-financial-results-and-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:afdf42a8c87ad9c9050c8ec9a2be088cdb89ca2d344a98c8b7b74c26f3c08d58",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q3 Financial results and live webcast November 11, 2025 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q3-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "23c1031e0267b3674dba6c2e599fa1aad4b321a8c018e75122cd303ebb1ccfdd"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q3 Financial results and live webcast November 11, 2025 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q3-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "5c5beae408454e194dbee633c48cc9e5f918ed2922affeb4db6b18d101891286"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "customer",
+            "earnings",
+            "governance"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius Group N.V. announces results of its Annual General Meeting August 26, 2026",
+              "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-results-of-its-annual-general-meeting-2026"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a9865178e44bd750dd5e088bdde72a3c385ba1ace9e6c8440d91e090cab85486",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title.",
+            "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer",
+                "earnings",
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group N.V. announces results of its Annual General Meeting August 26, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-results-of-its-annual-general-meeting-2026"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title.",
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "6e4f9315388334a072120c01e7dc0b1e01d9374e2d52660194cee6a9d1a9275d"
+            },
+            {
+              "categories": [
+                "customer",
+                "earnings",
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius Group N.V. announces results of its Annual General Meeting August 26, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-group-n-v-announces-results-of-its-annual-general-meeting-2026"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title.",
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "39d02f6a6cc788091aeb161b12acdd661a8d5b28f97e25e181ed4d83754586f4"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud October 21, 2026",
+              "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:99bba24f83bb893bea535180038f2e042145ad97207d5e80469c4c7655676cfe",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud October 21, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "9bb355e9a9a0506adb30fa72a9f9ab22e1d71ae77404edd8de9bd7282ac7fc31"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud October 21, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "ba43355409294103eef36e5bda31810e6c6a5335019e4da81fe4bcb497e6d516"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q1 Financial results and live webcast May 13, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+              "url": "https://nebius.com/investor-events/q1-financial-results-and-live-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9329f57b4d596689d08840272c8e9b1086fe13f7f59c88de7d5f9b6316eae7b2",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q1 Financial results and live webcast May 13, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q1-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "4807202b41e3caaa140a718e3b390fbd8964c8adaf6219cf409127ab7bb86ae6"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q1 Financial results and live webcast May 13, 2026 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q1-financial-results-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "8c0cb22b901ced74dc6af3d0782b10c8778d621712c43919620b197a48d94172"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q1 Financial results and live webcast May 20, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+              "url": "https://nebius.com/investor-events/q1-financial-results-and-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:86fb859c6fd34f9abe532bc460bc72a0340ac7902b756e26435c8290b2e0dc31",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q1 Financial results and live webcast May 20, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q1-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "63509a0f7cb9f1fbc898707e79c3a0646172c552a8bb18302e6c79d1a1f1b751"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q1 Financial results and live webcast May 20, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q1-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "d6062d33b1d380bee0eaa9929a4a5cce7e732108374a4f3d112afabe3775a347"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Nebius presented at UBS Global Technology and AI Conference December 3, 2025 7:55 AM (PST) / 10:55 AM (EST) / 4:55 PM (CET)",
+              "url": "https://nebius.com/investor-events/nebius-to-present-at-ubs-global-technology-and-ai-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:8513e4e9f9fa70bf19ea89df9d018dd93108dbe5d3511133ab06b02d5c3fbb5b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at UBS Global Technology and AI Conference December 3, 2025 7:55 AM (PST) / 10:55 AM (EST) / 4:55 PM (CET)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-ubs-global-technology-and-ai-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8bd6dc4145f26c0d985fd69b67dad0bf654c6774853a2d858dbd0facc796a228"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at UBS Global Technology and AI Conference December 3, 2025 7:55 AM (PST) / 10:55 AM (EST) / 4:55 PM (CET)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-ubs-global-technology-and-ai-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5058a2b655a01cbb63689a42d992e9df0b2bae72ffc152e02c93c4222a3aed4e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Nebius presented at BofA Global Technology conference June 3, 2026 1:20 PM (PDT) / 4:20 PM (EDT) / 10:20 PM (CEST)",
+              "url": "https://nebius.com/investor-events/nebius-to-present-at-bofa-global-technology-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:847cb28f9ce587fb2c1d5d95a5ea33bde2081cdbb038a55824635424010afb33",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at BofA Global Technology conference June 3, 2026 1:20 PM (PDT) / 4:20 PM (EDT) / 10:20 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-bofa-global-technology-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0464952338f0a53d0cf722e28f700d0eb17b2255eaae5d382f6a71ac981bb37c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at BofA Global Technology conference June 3, 2026 1:20 PM (PDT) / 4:20 PM (EDT) / 10:20 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-bofa-global-technology-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9f40c016761fc3f11a6afa665295b18480be77fc88b48b8afcf6e8d3e076f1b2"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "delivery",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Palantir and Nebius partner to deliver a complete sovereign AI stack to Palantir customers September 8, 2026",
+              "url": "https://nebius.com/newsroom/palantir-and-nebius-partner-to-deliver-a-complete-sovereign-ai-stack-to-palantir-customers"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:6f52af6a9964125949aaf3d88303f657256881e840ac4908239f21928e47b050",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Palantir and Nebius partner to deliver a complete sovereign AI stack to Palantir customers September 8, 2026",
+                  "url": "https://nebius.com/newsroom/palantir-and-nebius-partner-to-deliver-a-complete-sovereign-ai-stack-to-palantir-customers"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "365183105d2817d2bc3387a2194c422c5d4b3285e11531ff44ccf6f614ab8f2e"
+            },
+            {
+              "categories": [
+                "delivery",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Palantir and Nebius partner to deliver a complete sovereign AI stack to Palantir customers September 8, 2026",
+                  "url": "https://nebius.com/newsroom/palantir-and-nebius-partner-to-deliver-a-complete-sovereign-ai-stack-to-palantir-customers"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Verify energization versus billable acceptance, dated milestones and ownership scope; compare with the original promise.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "ec9958028bcf1fff71f6a3df5c444403d313224ace587a55438a7a36134eecde"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q3 Financial results and live webcast November 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+              "url": "https://nebius.com/investor-events/q3-financial-resualts-and-live-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:487dd2a1a2812ed52cefd3767179952f4c805933cc3395a8ac3b28a91b758138",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q3 Financial results and live webcast November 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q3-financial-resualts-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "cbe99614dfa97ea5950b4494503d630849d86d3d9c77994aab578c93d9a56edb"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q3 Financial results and live webcast November 12, 2026 5:00 AM (PST) / 8:00 AM (EST) / 2:00 PM (CET)",
+                  "url": "https://nebius.com/investor-events/q3-financial-resualts-and-live-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2291e4c4ee5d9c5e284a048e0830c6e426461acf5d23b4668d90f0ec34c43f27"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius secures $3.5 billion financing facility with Citi October 22, 2026",
+              "url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:4826e5d12ec5c4cb5a97b162b3823b2b5de61ebeb9966f7e9c0dbad53dc922e7",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius secures $3.5 billion financing facility with Citi October 22, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "f22857591a067ab20ab8276951e3bc6213237f749e4095b1b0103071707dff3c"
+            },
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius secures $3.5 billion financing facility with Citi October 22, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "2b1d249b903ce02778eb97c227a31bffab8bce8870dc011a5cbb19d19d58c78b"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Nebius presented at Goldman Sachs Communacopia + Technology Conference September 8, 2026 3:45 PM (PDT) / 6:45 PM (EDT) / 12:45 AM (CEST, Sep 9)",
+              "url": "https://nebius.com/investor-events/nebius-to-present-at-goldman-sachs-communacopia-technology-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:430e9e325b5982cc65fca6c404b08f5d4838bc5a2c2be440107da0ba0fad3ba2",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Goldman Sachs Communacopia + Technology Conference September 8, 2026 3:45 PM (PDT) / 6:45 PM (EDT) / 12:45 AM (CEST, Sep 9)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-goldman-sachs-communacopia-technology-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "835eb32b3be479dd0fa4753b3cceb325ece7c489a0912a11f5e4f0cdc6d1066d"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Goldman Sachs Communacopia + Technology Conference September 8, 2026 3:45 PM (PDT) / 6:45 PM (EDT) / 12:45 AM (CEST, Sep 9)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-goldman-sachs-communacopia-technology-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2e475cccdf77f98acd69d4a03748a78fa76c83c8637644d13720d92304a49110"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Nebius presented at Citi’s 2026 Global TMT Conference September 9, 2026 7:50 AM (PDT) / 10:50 AM (EDT) / 4:50 PM (CEST)",
+              "url": "https://nebius.com/investor-events/nebius-to-present-at-citi-2026-global-tmt-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:355a87a14875992164da3744cd32b5d7bcef6c675e5b7e1fe3b3fa004f566d8a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Citi’s 2026 Global TMT Conference September 9, 2026 7:50 AM (PDT) / 10:50 AM (EDT) / 4:50 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-citi-2026-global-tmt-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "62a00e5f80ab3dd41b91d845a922aa1519b2d409d1e7a2eac92fe8ba99c0aeae"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Citi’s 2026 Global TMT Conference September 9, 2026 7:50 AM (PDT) / 10:50 AM (EDT) / 4:50 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-citi-2026-global-tmt-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "bae2f1d272dd9bcb97f3134089a2caf5ba0574d39332aa6d4e7c050aa9ea085c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Q2 Financial results and live webcast August 7, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+              "url": "https://nebius.com/investor-events/q2-financial-results-and-webcast"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:3433c897cbd7a013432d264eafae7d00bd84f32a18f9f7db70034e8af94c88de",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q2 Financial results and live webcast August 7, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q2-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "9340269835391d1b1c09bb7639d706bd9edc95147e429881fdf86a20db8de685"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Q2 Financial results and live webcast August 7, 2025 5:00 AM (PDT) / 8:00 AM (EDT) / 2:00 PM (CEST)",
+                  "url": "https://nebius.com/investor-events/q2-financial-results-and-webcast"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "8977446f12f39017e42c4572abdd086cc3f0f65f4e80713c345db970f8949146"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius acquires Inferize to strengthen Nebius Token Factory's production inference stack October 1, 2026",
+              "url": "https://nebius.com/newsroom/nebius-acquires-inferize-to-strengthen-nebius-token-factorys-production-inference-stack"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1e1f8872a62ab5b071a4729889cabc916178386921b5374247f3bffcaafb19ae",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius acquires Inferize to strengthen Nebius Token Factory's production inference stack October 1, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-acquires-inferize-to-strengthen-nebius-token-factorys-production-inference-stack"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "c9604a76d3306173a49e2825039575d2bada47644c5f43f8067188e57497119b"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius acquires Inferize to strengthen Nebius Token Factory's production inference stack October 1, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-acquires-inferize-to-strengthen-nebius-token-factorys-production-inference-stack"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "8c8564e3cf9432feb7be421d7a7dfc95d36b403cb429781e2fae5b212b532338"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "For Investors Nebius presented at Morgan Stanley Technology, Media and Telecom conference March 4, 2026 7:45 AM (PST) / 10:45 AM (EST) / 4:45 PM (CET)",
+              "url": "https://nebius.com/investor-events/nebius-to-present-at-morgan-stanley-technology-media-and-telecom-conference"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:14c764f736a40fc05ead7392ae911553ebfbbb384addcebd40be944f2c776a9b",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Morgan Stanley Technology, Media and Telecom conference March 4, 2026 7:45 AM (PST) / 10:45 AM (EST) / 4:45 PM (CET)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-morgan-stanley-technology-media-and-telecom-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2dd7938d7b511a72ad67ca6e76ca5c28bb77df9acf97e2fd5733faf7206d4ad3"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "For Investors Nebius presented at Morgan Stanley Technology, Media and Telecom conference March 4, 2026 7:45 AM (PST) / 10:45 AM (EST) / 4:45 PM (CET)",
+                  "url": "https://nebius.com/investor-events/nebius-to-present-at-morgan-stanley-technology-media-and-telecom-conference"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4316af376b9d8df842e39c3ee5054d7e40d858fa4c3cc149bf2c19ac478126ac"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "financing",
+            "customer",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Press release Nebius reports third quarter 2026 financial results November 12, 2026",
+              "url": "https://nebius.com/newsroom/nebius-reports-third-quarter-2026-financial-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:0d3dfc98c6eb30c62cc87755e83715c68a8f4cce257954ecc479ef476cf9e78f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius reports third quarter 2026 financial results November 12, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-reports-third-quarter-2026-financial-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "ed61feb6be6b6daee2545db274f54456273732dc36d2256a8fac2fbf57f89a89"
+            },
+            {
+              "categories": [
+                "financing",
+                "customer",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Press release Nebius reports third quarter 2026 financial results November 12, 2026",
+                  "url": "https://nebius.com/newsroom/nebius-reports-third-quarter-2026-financial-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "9bc086602e3067b95c82db46f9ba9453c28afcd39cbb3863b3c19d237cad7eae"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "144",
+              "published": "2026-11-13",
+              "title": "144 filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000195004726011076/xsl144X01/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000195004726011076",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-13",
+                  "title": "144 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000195004726011076/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "08bbe76c66501f6c3ce26f710f6de888bc1fb9ba4523cb071bf5ac9d4ed7d83c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "144",
+                  "published": "2026-11-13",
+                  "title": "144 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000195004726011076/xsl144X01/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f3c553e53b19e08e754c3eac89b69b2041b5851c0956afb1465e84466b4b798c"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-20",
+              "title": "4 filed 2026-11-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000156/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000151384526000156",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-20",
+                  "title": "4 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000156/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "eca887b292604beebb6106c5270a9f4ec6b55853c1c1eb9298aab8f11243c4dc"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-20",
+                  "title": "4 filed 2026-11-20",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000156/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4734b625fc97bd428414b8da911f7fd48f8ce0e16ab8ba6cdb0fb485061bddce"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-17",
+              "title": "4 filed 2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000151/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000151384526000151",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-17",
+                  "title": "4 filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000151/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "11cf6a4246e612a5740d1b8b3122ca8afb50503a02f2fed5a691a8c0921293f2"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-17",
+                  "title": "4 filed 2026-11-17",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000151/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "593f19d0351027670f3836cc229606ef2d4ab0154441cf59f93f081b1256ec9e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "4",
+              "published": "2026-11-13",
+              "title": "4 filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000149/xslF345X06/form4.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000151384526000149",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000149/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "4876bf22e56fab612318c07c30dab12e69cf4bc2d4ef8fdf4d758223cd5be9c0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "4",
+                  "published": "2026-11-13",
+                  "title": "4 filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000149/xslF345X06/form4.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d170da066570ecfa927ab2fb7fb41b8a12346432f898c76efcc63f6d1cf37785"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "6-K",
+              "published": "2026-11-12",
+              "title": "6-K filed 2026-11-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-20261112x6k.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926126238",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "6-K",
+                  "published": "2026-11-12",
+                  "title": "6-K filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-20261112x6k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7ccead04e48e6b2c811b4823fca58357934d71414b6283aee202fc3d18eae903"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "6-K",
+                  "published": "2026-11-12",
+                  "title": "6-K filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-20261112x6k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "da7e3c57367d905952fabe3e6ee877c965511c07013319acf87cab68708d3622"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "6-K",
+              "published": "2026-11-12",
+              "title": "6-K filed 2026-11-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_6k.htm"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926126008",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "6-K",
+                  "published": "2026-11-12",
+                  "title": "6-K filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_6k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "28705776b81964e3ce721e179041940751a0524286a33e665791d061a1067bdb"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "6-K",
+                  "published": "2026-11-12",
+                  "title": "6-K filed 2026-11-12",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_6k.htm"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9fe36f8e826887f9b918a6f23cac82562201b94f4cd2043455b1f6a3f0660d53"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-16",
+              "title": "SCHEDULE 13G/A filed 2026-11-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/1513845/000093583626000604/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000093583626000604",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Current instrument-level fully diluted shares and actual Citi draws.",
+            "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+            "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+          ],
+          "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000093583626000604/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "0d28a7e334ae3577f79e7d58cb4efe3b4bf846af035569dcb7aedaa29a4f5afe",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9e2390d7576fd908fce66cf69b0ede1a7ac035fd6077682f15bc32f106ba0186"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000093583626000604/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Current instrument-level fully diluted shares and actual Citi draws.",
+                "Site/cohort commissioning schedule and prepaid-revenue amortization by customer.",
+                "2028 capex, funding mix, GPU residual values and sustainable renewal pricing."
+              ],
+              "report_hash": "02a0f702b2fd5f562e1ec3afbc2265ff655e63c3c2978da0a14808eca0bc9d2e",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0f74b0d1e579f8d036fc4fc51e2502fd635963bacb2401ec5a21f04955bb8ccc"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "NBIS"
+        }
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "Q3 2026 earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "published": "2026-11-12",
+        "period": "Quarter and nine months ended September 30, 2026",
+        "last_verified_at": "2026-11-26"
+      },
+      "notes": {
+        "title": "September 30 detailed consolidated financial statements",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "published": null,
+        "period": "September 30, 2026; retrieved November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "letter": {
+        "title": "Q3 2026 shareholder letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "published": "2026-11-12",
+        "period": "Q3 results; 2027 outlook",
+        "last_verified_at": "2026-11-26"
+      },
+      "annual": {
+        "title": "2025 Form 20-F; material contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+        "published": "2026-04-30",
+        "period": "2025 with subsequent events",
+        "last_verified_at": "2026-11-26"
+      },
+      "meta": {
+        "title": "Meta dedicated capacity and unsold-capacity backstop",
+        "url": "https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta",
+        "published": "2026-03-16",
+        "period": "Five-year contracts; delivery starts 2027",
+        "last_verified_at": "2026-11-26"
+      },
+      "citi": {
+        "title": "Citi senior secured facility",
+        "url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi",
+        "published": "2026-10-22",
+        "period": "364-day facility announced October 22",
+        "last_verified_at": "2026-11-26"
+      },
+      "market": {
+        "title": "Dated regular-session stock quote",
+        "url": "https://stockanalysis.com/stocks/nbis/",
+        "published": "2026-11-25",
+        "period": "November 25, 16:00 EST close; retrieved November 26",
+        "last_verified_at": "2026-11-26"
+      },
+      "underwriting-balance": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius September 2026 consolidated financial statements — balance sheet",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "F-2, condensed consolidated balance sheets; F-8 cash reconciliation",
+        "locator": "F-2, condensed consolidated balance sheets; F-8 cash reconciliation",
+        "excerpt": "Unrestricted cash 7,425.6; restricted cash 1,215.5; balance-sheet debt 14,190.8. Restricted cash is separate, not subtracted from unrestricted cash twice.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-cashflow": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius September 2026 consolidated financial statements — cash flows",
+        "published": "2026-11-12",
+        "period": "Nine months ended 2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "F-7–F-8, condensed consolidated cash-flow statement",
+        "locator": "F-7–F-8, condensed consolidated cash-flow statement",
+        "excerpt": "Operating cash 4,231.1 includes deferred-revenue movement 7,829.0; purchases of PP&E/intangibles 15,430.7. Other investing advances are separately classified.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-customer": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 4 — deferred revenue, RPO and construction VIEs",
+        "published": "2026-11-12",
+        "period": "2026-09-30 and October 1 subsequent advance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 4, F-20–F-21, VIEs, Deferred Revenue and Remaining performance obligations",
+        "locator": "Note 4, F-20–F-21, VIEs, Deferred Revenue and Remaining performance obligations",
+        "excerpt": "Deferred revenue 9,409.2 versus 1,577.5 at December 31;9M increase 7,831.7;217.5 of opening deferred revenue recognized. October 1 additional construction-VIE note advance 230.6; up to 662.2 additional advances discretionary.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-debt": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 12 — debt principal, carrying values and secured-loan terms",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 12, F-30–F-34, September 30 debt table and Term Loan Facility",
+        "locator": "Note 12, F-30–F-34, September 30 debt table and Term Loan Facility",
+        "excerpt": "Principal/redemption table 16,478.0 versus carrying 14,162.8. Balance-sheet current debt 187.5 differs from Note 12 current 159.5 by 28.0. Secured loan monthly amortization; minimum DSCR 1.15, liquidity covenant,80–100% hedge requirement.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-converts": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Note 12 — convertible original principal, accretion and conversion",
+        "published": "2026-11-12",
+        "period": "Outstanding 2026-09-30; August/March 2026 issuance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Note 12, F-31–F-34, Convertible Notes, August 2026, March 2026 and June 2025 exchange",
+        "locator": "Note 12, F-31–F-34, Convertible Notes, August 2026, March 2026 and June 2025 exchange",
+        "excerpt": "August notes gross 5,750, initial purchaser discount 71.9, net 5,678.1; total issuance costs 72.4 includes additional 0.5. June-note exchange 800 original principal for 15.770124M shares was noncash and already in opening shares. Coupons and conversion use original principal, not accreted maturity face.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-awards": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Notes 13–14 — share awards and economic capital",
+        "published": "2026-11-12",
+        "period": "2026-09-30",
+        "unit": "shares; USD/share; USD millions for proceeds",
+        "section": "Notes 13–14, F-35–F-37, parent share-option/RSU tables and Pre-Funded Warrants",
+        "locator": "Notes 13–14, F-35–F-37, parent share-option/RSU tables and Pre-Funded Warrants",
+        "excerpt": "Parent options 6,735,333 at weighted exercise $90.18; unvestedRSUs 5,493,478. Economic ordinary shares 292,902,405 plus 21,065,936 prefunded warrants with $0.0001 strike; treasury shares excluded. Avride awards are subsidiary claims, not parent shares.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-letter": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Nebius Q3 2026 shareholder letter — capacity, funding and outlook",
+        "published": "2026-11-12",
+        "period": "FY2026 and preliminary FY2027 guidance",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Financial update / Capital requirements and 2026/2027 guidance",
+        "locator": "Financial update / Capital requirements and 2026/2027 guidance",
+        "excerpt": "2027 revenue 12–13B; capex 40–45B; prepayments 17–20B;75–85% capex expected covered by advances plus asset-backed financing. 2026 capex approximately 27B. $7B February ARR milestone and remaining New Jersey deliveriesQ 22027 are expectations, not actual revenue.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-citi": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
+        "title": "Nebius Form 6-K reporting Citi senior secured bridge terms",
+        "published": "2026-10-22",
+        "period": "6-K filed October 22, 2026: signed October 17, 2026, maturity October 16, 2027",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Credit Facility; compare Q3 Subsequent Events, F-41",
+        "locator": "Credit Facility, first, third and fifth paragraphs; Q3 F-41",
+        "excerpt": "The 6-K provides explicit dates. F-41 later describes October 22 signing and a 364-day term. Timing of draws is unverified. Principal up to $3.5B; initial SOFR + 275bp steps up 25bp per 90 days to 350bp. Parent and two subsidiaries are co-borrowers, with substantially all borrower assets securing obligations subject to exceptions.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-annual": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+        "title": "Nebius 2025 Form 20-F — June/September 2025 convertibles",
+        "published": "2026-04-30",
+        "period": "2025 contractual debt terms",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Debt note — June 2025 and September 2025 convertible notes",
+        "locator": "Debt note — June 2025 and September 2025 convertible notes",
+        "excerpt": "June conversion 19.4363 shares per $1,000 original principal. Original principal remaining after August 2026 exchange 87.5 each series; September 2025 original principal 1,581.25 per series. Initial conversion rules subject to eligibility, accretion and anti-dilution.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-sept25": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089203/tm2525502d2_fwp.htm",
+        "title": "Nebius September 2025 convertible pricing prospectus",
+        "published": "2025-09-10",
+        "period": "September 2025 notes due 2030/2032",
+        "unit": "USD millions unless otherwise specified",
+        "section": "Pricing release conversion/coupon/accretion paragraphs",
+        "locator": "Pricing release conversion/coupon/accretion paragraphs",
+        "excerpt": "Both series conversion 7.2072 shares per $1,000 original principal; coupons 1%/2.75% of original principal. Maturity principal 115% of original; conversion shares are not increased for accretion.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-quote": {
+        "url": "https://stockanalysis.com/stocks/nbis/",
+        "title": "NBIS dated regular-session stock observation",
+        "published": "2026-11-25",
+        "period": "2026-11-25T 21:00:00Z regular-session close",
+        "unit": "USD/share",
+        "section": "Page header, At close: Nov 25,2026,4:00PMEST",
+        "locator": "Page header, At close: Nov 25,2026,4:00PMEST",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-filing-cover": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/0001104659-26-126238-index.htm",
+        "title": "Nebius detailed September statements — filing identity",
+        "published": "2026-11-12",
+        "period": "November 12,2026 Form 6-K",
+        "unit": "USD millions unless otherwise specified",
+        "section": "SEC accession index: filed 2026-11-12; accepted 2026-11-12 16:10:13 Eastern; detailed statements Exhibit 99.2",
+        "locator": "SEC filing cover and accession-directory timestamp 2026-11-12 16:10:13",
+        "excerpt": "Accession 0001104659-26-126238 contains the detailed quarterly statements; publication date November 12 verified against primary SEC accession directory.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-assumptions": {
+        "url": "https://github.com/joedatacap/aidatacenter2/blob/12e9c1e13acd2f17ceedac26ef9d6c8db550e899/neocloud/data/equity/nbis.json",
+        "title": "Justin analyst assumptions; linked immutable operating-model baseline",
+        "published": "2026-11-27",
+        "period": "Scenario cash periods through 2027-11-27; operating anchorFY 2027",
+        "unit": "USD millions; shares millions; decimal rates; USD/share",
+        "section": "Baseline FY2027 scenarios at commit 12e9c1e; new financing, timing and valuation assumptions are authored explicitly in this report’s cases and operating_assumptions, not claimed as issuer facts.",
+        "locator": "Baseline FY2027 scenarios at commit 12e9c1e; new financing, timing and valuation assumptions are authored explicitly in this report’s cases and operating_assumptions, not claimed as issuer facts.",
+        "excerpt": "The linked committed baseline supports the inherited MW, revenue, cost and prepayment assumptions. New timing allocations, funding access, issue terms, valuation multiples, minimum cash and future awards are independent analyst assumptions recorded in this report; the baseline does not establish these as reported facts.",
+        "local_record": "neocloud/data/underwriting/nbis.json",
+        "verification": "Baseline file verified in local git object 12e9c1e13acd2f17ceedac26ef9d6c8db550e899; new assumptions reproduce from this review record. GitHub connector retrieval required an unavailable link_id, so no live browser verification of the immutable URL is claimed.",
+        "last_verified_at": "2026-11-27"
+      },
+      "underwriting-stakes": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+        "title": "Nebius Notes 5–6 — nonmarketable investments and measurement",
+        "published": "2026-11-12",
+        "period": "2026-09-30 carrying values; January16 measurement event",
+        "unit": "USD millions",
+        "section": "Note 5, F-23, nonmarketable equity table; Note 6, F-26, ClickHouse measurement inputs",
+        "locator": "ClickHouse1,517.7; Toloka preferred83.7; other2.5; total1,603.9. ClickHouse mark uses January2026 financing and a lack-of-marketability adjustment.",
+        "excerpt": "Nonmarketable investments total $1,603.9M. The ClickHouse measurement is based on an earlier observable financing transaction, not a liquid November quote; carrying amounts are not cash available for construction.",
+        "last_verified_at": "2026-11-27"
+      }
+    },
+    "watch_sources": {
+      "call-nbis-q3-2026-20261117": {
+        "id": "call-nbis-q3-2026-20261117",
+        "title": "Nebius Group — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/nbis/transcripts/731219-q3-2026/",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "nbis",
+        "quarter_id": "nbis-2026-09-30",
+        "call_date": "2026-11-12",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-nbis-mar2026-pricing": {
+        "id": "deep-cloud-nbis-mar2026-pricing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_ex99-1.htm",
+        "title": "Primary financing disclosure: nbis-mar2026-pricing",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-03-17",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-cloud-nbis-q2": {
+        "id": "deep-cloud-nbis-q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Nebius June 30 2026 consolidated financial statements, SEC 6-K Exhibit 99.2",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "liquidity-nbis-snapshot": {
+        "id": "liquidity-nbis-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "NBIS liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected cash-flow rows: June 30, 2025 first; June 30, 2026 second. Separate passages are marked with an ellipsis."
+      },
+      "nbis-q2-2026": {
+        "id": "nbis-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Nebius June 30 2026 consolidated financial statements, SEC 6-K Exhibit 99.2",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "nbis-selected-note": {
+        "id": "nbis-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+        "title": "Nebius August 24 2026 offering close, SEC 6-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-24",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "rate-nbis-jun2029-effective": {
+        "id": "rate-nbis-jun2029-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Financing rate reference: NBIS-Jun2029-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Notes due June 2029 June 2029 2.00% 7.06% 587.5 (74.0) (9.4) 504.1"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-nbis-letter": {
+        "id": "v2-nbis-letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Nebius Q3 2026 shareholder letter",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-nbis-q3": {
+        "id": "v2-nbis-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "title": "Nebius Q3 2026 results and balance sheet",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-nbis-2025q4": {
+        "id": "watch-nbis-2025q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_ex99-1.htm",
+        "title": "Watch Nbis 2025Q4",
+        "published_at": "2026-02-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q1": {
+        "id": "watch-nbis-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q1",
+        "published_at": "2026-05-13",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q2": {
+        "id": "watch-nbis-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q2",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-2026q3": {
+        "id": "watch-nbis-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm",
+        "title": "Watch Nbis 2026Q3",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-nbis-letter": {
+        "id": "watch-nbis-letter",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+        "title": "Watch Nbis Letter",
+        "published_at": "2026-11-12",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD; management outlook",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-nbis-jun2025-issue": {
+        "id": "deep-cloud-nbis-jun2025-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925056817/tm2517269d1_6k.htm",
+        "title": "Primary financing disclosure: nbis-jun2025-issue",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-06-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD"
+      },
+      "deep-cloud-nbis-sep2025-release": {
+        "id": "deep-cloud-nbis-sep2025-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex99-1.htm",
+        "title": "Primary financing disclosure: nbis-sep2025-release",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-cloud-nbis-sep2025-note": {
+        "id": "deep-cloud-nbis-sep2025-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex4-1.htm",
+        "title": "Primary financing disclosure: nbis-sep2025-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "independent-nbis-2032-indenture": {
+        "id": "independent-nbis-2032-indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925089969/tm2525580d4_ex4-3.htm",
+        "title": "Nebius 2.75% 2032 original indenture — exact issue and maturity dates",
+        "publisher": "SEC / issuer indenture",
+        "published_at": "2025-09-15",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "contractual dates"
+      },
+      "deep-cloud-nbis-aug-issue": {
+        "id": "deep-cloud-nbis-aug-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_ex99-1.htm",
+        "title": "Nebius August 24 2026 offering close, SEC 6-K Exhibit 99.1",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-24",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-nbis-jun2029-coupon": {
+        "id": "rate-nbis-jun2029-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d2.htm",
+        "title": "Financing rate reference: NBIS-Jun2029-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "Notes due June 2029 June 2029 2.00% 7.06% 587.5 (74.0) (9.4) 504.1"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "IREN",
+    "as_of": "2026-11-26",
+    "analysis": {
+      "gap_12m": null,
+      "gap_24m": null,
+      "remaining_fy2027_target_gap": 6000,
+      "period": "Remaining FY2027: October2026-June2027; not rolling12 months",
+      "method": "15000 remaining capex minus9000 identified sources=6000 targeted funding, before independently reconciling debt service and operating cash. Do not add cash again to9000.",
+      "caveats": [
+        "Restricted cash is not freely available.",
+        "Committed financing requires conditions; prepayments are unreceived contractual sources, not bank cash.",
+        "Debt maturities are fiscal buckets:723 remaining FY27 and1059 FY28; rolling12/24-month exact schedules unavailable.",
+        "New GPU financing2.0/3.0 has parent guarantees; secured subsidiaries are not uniformly nonrecourse.",
+        "Negative modeled FCF is before customer financing and principal: cannot directly call it an equity issuance requirement."
+      ],
+      "sources": [
+        "q1",
+        "filing"
+      ]
+    },
+    "reported": {
+      "as_of": "2026-09-30",
+      "filed_at": "2026-11-05",
+      "form": "10-Q",
+      "metrics": {
+        "debt": {
+          "value": "9897000000",
+          "unit": "USD",
+          "basis": "Total debt net of issuance costs; excludes separately reported finance and operating leases",
+          "note": "$10,041M principal less $144M unamortized issuance costs = $9,897M carrying amount",
+          "source_ids": [
+            "iren-q1fy27"
+          ],
+          "scope": "consolidated",
+          "as_of": "2026-09-30",
+          "basis_key": "carrying_value_excluding_all_leases",
+          "components": [
+            {
+              "label": "Total debt principal",
+              "value": "10041000000"
+            },
+            {
+              "label": "Less unamortized issuance costs",
+              "value": "144000000",
+              "operation": "subtract"
+            }
+          ],
+          "rankable": true
+        },
+        "assets": {
+          "value": "20613000000",
+          "unit": "USD",
+          "basis": "Consolidated balance-sheet total assets",
+          "note": "",
+          "source_ids": [
+            "iren-q1fy27"
+          ],
+          "scope": "consolidated",
+          "as_of": "2026-09-30",
+          "rankable": true
+        },
+        "cash": {
+          "value": "3522000000",
+          "unit": "USD",
+          "basis": "Cash and cash equivalents; excludes $2,256M restricted cash",
+          "note": "",
+          "source_ids": [
+            "iren-q1fy27"
+          ],
+          "scope": "consolidated",
+          "as_of": "2026-09-30",
+          "rankable": true
+        },
+        "coupon": {
+          "id": "CLOUD-IREN-5",
+          "ticker": "IREN",
+          "value": "1.00",
+          "unit": "percent",
+          "currency": "USD",
+          "instrument": "2033 (Jun) Convertible Notes",
+          "type": "senior_unsecured_convertible",
+          "issuer": "IREN Limited",
+          "scope": "Named obligations of IREN Limited",
+          "basis": "Named obligations of IREN Limited",
+          "as_of": "2026-09-30",
+          "issue_date": "2025-12-08",
+          "issue_date_note": "",
+          "maturity": "2033-06-01",
+          "maturity_precision": "day",
+          "rate_type": "fixed",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ],
+          "outstanding_status": "verified_at_snapshot",
+          "outstanding_evidence_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ],
+          "outstanding_principal": {
+            "value": "1150000000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "deep-cloud-iren-q3",
+              "deep-cloud-iren-q2-note"
+            ]
+          },
+          "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+          "market_yield": null,
+          "selection_rule": "Pinned reference example; inspect all reviewed notes for this company. Not an average, minimum or all-in financing cost.",
+          "instrument_id": "CLOUD-IREN-5",
+          "rankable": true
+        },
+        "debt_assets": {
+          "value": "48.01338960849949061272012807",
+          "unit": "percent",
+          "rankable": true,
+          "as_of": "2026-09-30",
+          "basis": "Borrowing carrying value / same-date consolidated total assets × 100",
+          "note": "",
+          "source_ids": [
+            "iren-q1fy27"
+          ]
+        }
+      },
+      "notes": [
+        "Debt note table effective interest rates (for example 1.18%) are not the contractual 1.00% coupon on this selected note.",
+        "$311M finance lease liability is excluded under the common borrowing definition.",
+        "Mixed AI and Bitcoin-mining operations; consolidated figures do not isolate the AI business.",
+        "10,041M principal minus144M issuance costs equals9,897M carrying; lease liabilities separately excluded.",
+        "Debt table effective interest rates3.87/4.22/0.37/0.45/1.18/7.09 are not contractual coupons.",
+        "Explicit Q3 unchanged-terms statement supports linking annual terms to Q3 named outstanding balances."
+      ],
+      "source_ids": [
+        "iren-q1fy27",
+        "iren-selected-note",
+        "deep-cloud-iren-q3",
+        "deep-cloud-iren-q2-note"
+      ],
+      "scope": "Consolidated IREN Group, including AI cloud and Bitcoin mining",
+      "liquidity": {
+        "as_of": "2026-09-30",
+        "cash_caveat": "Cash is reported for the company and its subsidiaries together. How much the parent can freely spend has not been established. Reported cash line excludes separately reported restricted balances; does not establish unrestricted transferability from every subsidiary or a discretionary cash surplus. Debt-financing and letter-of-credit reserve accounts are contractually restricted as to use or withdrawal. Already funded note proceeds held in escrow form part of these restricted balances; they are not additional cash or unused credit.",
+        "company_available_credit": {
+          "value": null,
+          "unit": "USD",
+          "note": "Selected facilities are incomplete and subject to conditions; a company-wide available-credit total is not established. Do not add cash and capacity."
+        },
+        "excluded_balances": [
+          {
+            "label": "Restricted cash, current",
+            "kind": "restricted_cash",
+            "value": "2208000000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ],
+            "include_in_cash": false,
+            "basis": "Debt-financing and letter-of-credit reserve accounts are contractually restricted as to use or withdrawal. Already funded note proceeds held in escrow form part of these restricted balances; they are not additional cash or unused credit."
+          },
+          {
+            "label": "Restricted cash, noncurrent",
+            "kind": "restricted_cash",
+            "value": "48000000",
+            "unit": "USD",
+            "as_of": "2026-09-30",
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ],
+            "include_in_cash": false,
+            "basis": "Debt-financing and letter-of-credit reserve accounts are contractually restricted as to use or withdrawal. Already funded note proceeds held in escrow form part of these restricted balances; they are not additional cash or unused credit."
+          }
+        ],
+        "facilities": [
+          {
+            "id": "IREN-facility-1",
+            "name": "GPU Financing 1.0 DDTL",
+            "borrower": "IE US Hardware 3, LLC",
+            "scope": "Financing SPV for Microsoft-related GPU infrastructure; classified non-recourse with limited specified parent guarantees, rather than general parent liquidity.",
+            "as_of": "2026-09-30",
+            "access_note": "Explicit unfunded commitment, conditional on conditions precedent; not immediately spendable cash.",
+            "conditions": [
+              "Draw/issuance conditions precedent apply; asset-backed project purpose. USPP proceeds are first restricted in escrow and released only after separate release conditions.",
+              "Availability is explicitly disclosed, not computed as commitment minus remaining principal. Amortization changes principal without restoring a term-loan commitment."
+            ],
+            "amounts": [
+              {
+                "label": "Committed facility limit",
+                "kind": "commitment",
+                "value": "1545000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Outstanding principal",
+                "kind": "drawn",
+                "value": "409000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Conditional unfunded commitment",
+                "kind": "unused_capacity",
+                "value": "1132000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              }
+            ],
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ]
+          },
+          {
+            "id": "IREN-facility-2",
+            "name": "GPU Financing 1.0 USPP senior notes",
+            "borrower": "IE US Hardware 3, LLC",
+            "scope": "Financing SPV for Microsoft-related GPU infrastructure; classified non-recourse with limited specified parent guarantees, rather than general parent liquidity.",
+            "as_of": "2026-09-30",
+            "access_note": "Explicit unfunded commitment, conditional on conditions precedent; not immediately spendable cash.",
+            "conditions": [
+              "Draw/issuance conditions precedent apply; asset-backed project purpose. USPP proceeds are first restricted in escrow and released only after separate release conditions.",
+              "Availability is explicitly disclosed, not computed as commitment minus remaining principal. Amortization changes principal without restoring a term-loan commitment.",
+              "USPP $1.05B funded proceeds in escrow already overlap restricted cash; not additional unfunded capacity or cash."
+            ],
+            "amounts": [
+              {
+                "label": "Committed facility limit",
+                "kind": "commitment",
+                "value": "2100000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Outstanding principal",
+                "kind": "drawn",
+                "value": "1571000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Conditional unfunded commitment",
+                "kind": "unused_capacity",
+                "value": "525000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              }
+            ],
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ]
+          },
+          {
+            "id": "IREN-facility-3",
+            "name": "GPU Financing 2.0",
+            "borrower": "IE Mackenzie Compute Ltd.",
+            "scope": "Canadian GPU equipment borrower, collateralized by financed equipment and guaranteed by IREN parent.",
+            "as_of": "2026-09-30",
+            "access_note": "Explicit remaining commitment; conditional draw funding rather than cash.",
+            "conditions": [
+              "Draws through December 31, 2026 subject to customary conditions precedent and relevant equipment acceptance; borrower/parent debt restrictions and cross-default provisions. Reported covenant compliance at snapshot."
+            ],
+            "amounts": [
+              {
+                "label": "Committed facility limit",
+                "kind": "commitment",
+                "value": "2447000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Outstanding principal",
+                "kind": "drawn",
+                "value": "947000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Conditional unfunded commitment",
+                "kind": "unused_capacity",
+                "value": "1500000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              }
+            ],
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ]
+          },
+          {
+            "id": "IREN-facility-4",
+            "name": "GPU Financing 3.0",
+            "borrower": "IE CA Leasing Ltd.",
+            "scope": "Canadian GPU equipment borrower, collateralized by financed equipment and guaranteed by IREN parent.",
+            "as_of": "2026-09-30",
+            "access_note": "Explicitly fully funded; no numeric available-balance assertion needed. Do not treat amortized principal as reborrowable capacity.",
+            "conditions": [
+              "36 equal monthly installments starting September 2026; equipment security and parent payment guarantee; cross-acceleration provisions."
+            ],
+            "amounts": [
+              {
+                "label": "Committed facility limit",
+                "kind": "commitment",
+                "value": "363000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Outstanding principal",
+                "kind": "drawn",
+                "value": "355000000",
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [
+                  "liquidity-iren-snapshot"
+                ],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              },
+              {
+                "label": "Conditional unfunded commitment",
+                "kind": "unused_capacity",
+                "value": null,
+                "unit": "USD",
+                "as_of": "2026-09-30",
+                "source_ids": [],
+                "include_in_cash": false,
+                "basis": "Source-reported amount; no commitment-minus-carrying calculation."
+              }
+            ],
+            "source_ids": [
+              "liquidity-iren-snapshot"
+            ]
+          }
+        ],
+        "notes": [
+          "Three explicitly quantified conditional unfunded commitments verified; display separately by borrower/purpose, with no company cash-plus-credit sum."
+        ],
+        "takeaway": "Unused GPU funding has draw conditions and project uses. Note proceeds already held in restricted escrow are not extra available credit."
+      },
+      "financing_rate_summary": {
+        "primary_rate_id": "RATE-IREN-GPU2-fixed",
+        "reported_average_id": null,
+        "computed_average": null,
+        "company_highest_rate": null,
+        "selection_label": "Named fixed loan rate",
+        "selection_scope": "Canadian equipment borrower,asset-secured and IREN parent-guaranteed",
+        "note": "Selected current examples only; not a company average or maximum.",
+        "source_ids": [
+          "rate-iren-gpu2-fixed"
+        ]
+      }
+    },
+    "instruments": [
+      {
+        "id": "CLOUD-IREN-1",
+        "ticker": "IREN",
+        "value": "3.25",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2030 Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2024-12-06",
+        "issue_date_note": "",
+        "maturity": "2030-06-15",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "212000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-2",
+        "ticker": "IREN",
+        "value": "3.50",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2029 Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-06-13",
+        "issue_date_note": "",
+        "maturity": "2029-12-15",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "233000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-3",
+        "ticker": "IREN",
+        "value": "0.00",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2031 Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-10-14",
+        "issue_date_note": "",
+        "maturity": "2031-07-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "1000000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-4",
+        "ticker": "IREN",
+        "value": "0.25",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2032 Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-12-08",
+        "issue_date_note": "",
+        "maturity": "2032-06-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "1150000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-5",
+        "ticker": "IREN",
+        "value": "1.00",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2033 (Jun) Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2025-12-08",
+        "issue_date_note": "",
+        "maturity": "2033-06-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "1150000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-6",
+        "ticker": "IREN",
+        "value": "1.00",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "2033 (Dec) Convertible Notes",
+        "type": "senior_unsecured_convertible",
+        "issuer": "IREN Limited",
+        "scope": "Named obligations of IREN Limited",
+        "basis": "Named obligations of IREN Limited",
+        "as_of": "2026-09-30",
+        "issue_date": "2026-05-14",
+        "issue_date_note": "",
+        "maturity": "2033-12-01",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note",
+          "deep-cloud-iren-selected-issue"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "3000000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "Current principal rounded to USD millions. Q3 explicitly says no changes to convertible terms and refers to annual Note23; issuance/contractual terms are linked using that statement, not assumed unchanged.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      },
+      {
+        "id": "CLOUD-IREN-7",
+        "ticker": "IREN",
+        "value": "5.96",
+        "unit": "percent",
+        "currency": "USD",
+        "instrument": "USPP Senior Notes",
+        "type": "project_senior_secured_nonconvertible",
+        "issuer": "IE US Hardware 3, LLC",
+        "scope": "Named obligations of IE US Hardware 3, LLC",
+        "basis": "Named obligations of IE US Hardware 3, LLC",
+        "as_of": "2026-09-30",
+        "issue_date": "2026-06-11",
+        "issue_date_note": "",
+        "maturity": "2031-12-31",
+        "maturity_precision": "day",
+        "rate_type": "fixed",
+        "source_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_status": "verified_at_snapshot",
+        "outstanding_evidence_ids": [
+          "deep-cloud-iren-q3",
+          "deep-cloud-iren-q2-note"
+        ],
+        "outstanding_principal": {
+          "value": "1571000000",
+          "unit": "USD",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "deep-cloud-iren-q3",
+            "deep-cloud-iren-q2-note"
+          ]
+        },
+        "note": "May29 is agreement date; annual issuance table identifies June11. Current outstanding principal is1,571M;1,575M cumulative funded must not substitute for remaining principal. Non-recourse subject to specific limited parent guarantees.",
+        "market_yield": null,
+        "selection_rule": "Reviewed examples from primary filings, not the lowest coupon, a complete debt inventory, or a company-wide borrowing cost.",
+        "rankable": true
+      }
+    ],
+    "rates": [
+      {
+        "id": "RATE-IREN-GPU2-fixed",
+        "ticker": "IREN",
+        "instrument": "GPU Financing 2.0",
+        "borrower": "IE Mackenzie Compute Ltd.",
+        "scope": "Canadian equipment borrower,asset-secured and IREN parent-guaranteed",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "fixed_loan_rate",
+        "rate_percent": "9",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Named contractual terms or directly reported snapshot rate, as typed.",
+        "coverage": "Selected reviewed instrument; no complete company inventory, computed average or company-wide maximum.",
+        "note": "Fixed stated rate and instrument effective accounting rate are separate; no company average or market yield.",
+        "source_ids": [
+          "rate-iren-gpu2-fixed"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      },
+      {
+        "id": "RATE-IREN-GPU2-effective",
+        "ticker": "IREN",
+        "instrument": "GPU Financing 2.0",
+        "borrower": "IE Mackenzie Compute Ltd.",
+        "scope": "Canadian equipment borrower,asset-secured and IREN parent-guaranteed",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "effective_instrument_rate",
+        "rate_percent": "10.7",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Issuer-reported instrument effective accounting rate; not a cash coupon.",
+        "coverage": "Selected reviewed instrument; no complete company inventory, computed average or company-wide maximum.",
+        "note": "Fixed stated rate and instrument effective accounting rate are separate; no company average or market yield.",
+        "source_ids": [
+          "rate-iren-gpu2-effective"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      },
+      {
+        "id": "RATE-IREN-GPU3-fixed",
+        "ticker": "IREN",
+        "instrument": "GPU Financing 3.0",
+        "borrower": "IE CA Leasing Ltd.",
+        "scope": "Canadian equipment borrower,asset-secured and IREN parent-guaranteed",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "fixed_loan_rate",
+        "rate_percent": "9.51",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Named contractual terms or directly reported snapshot rate, as typed.",
+        "coverage": "Selected reviewed instrument; no complete company inventory, computed average or company-wide maximum.",
+        "note": "Fixed stated rate and instrument effective accounting rate are separate; no company average or market yield.",
+        "source_ids": [
+          "rate-iren-gpu3-fixed"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      },
+      {
+        "id": "RATE-IREN-GPU3-effective",
+        "ticker": "IREN",
+        "instrument": "GPU Financing 3.0",
+        "borrower": "IE CA Leasing Ltd.",
+        "scope": "Canadian equipment borrower,asset-secured and IREN parent-guaranteed",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "effective_instrument_rate",
+        "rate_percent": "10.38",
+        "benchmark": null,
+        "spread_percent": null,
+        "formula": null,
+        "method": "Issuer-reported instrument effective accounting rate; not a cash coupon.",
+        "coverage": "Selected reviewed instrument; no complete company inventory, computed average or company-wide maximum.",
+        "note": "Fixed stated rate and instrument effective accounting rate are separate; no company average or market yield.",
+        "source_ids": [
+          "rate-iren-gpu3-effective"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      },
+      {
+        "id": "RATE-IREN-DDTL",
+        "ticker": "IREN",
+        "instrument": "GPU Financing 1.0 DDTL",
+        "borrower": "IE US Hardware 3, LLC",
+        "scope": "Nonrecourse financingSPV with limited specified parent guarantees",
+        "currency_scope": "USD-denominated named instrument",
+        "as_of": "2026-09-30",
+        "kind": "floating_formula",
+        "rate_percent": null,
+        "benchmark": "One-month Term SOFR",
+        "spread_percent": "2.25",
+        "formula": "One-month Term SOFR + 2.25 percentage points",
+        "method": "Named contractual terms or directly reported snapshot rate, as typed.",
+        "coverage": "Selected reviewed instrument; no complete company inventory, computed average or company-wide maximum.",
+        "note": "No market yield or company-wide cost is inferred.",
+        "source_ids": [
+          "rate-iren-ddtl"
+        ],
+        "status": "verified_at_snapshot",
+        "market_yield": null,
+        "ranked": false
+      }
+    ],
+    "sources": {
+      "q1": {
+        "title": "IREN Q1 FY2027 issuer results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published": "2026-11-05",
+        "period": "Three months ended 2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "filing": {
+        "title": "IREN Q1 FY2027 10-Q, issuer XBRL copy",
+        "url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published": "2026-11-05",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "cover": {
+        "title": "SEC filing cover and ordinary shares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published": "2026-11-05",
+        "period": "Shares as of 2026-10-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "fy26": {
+        "title": "IREN FY2026 issuer release",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+        "published": "2026-08-27",
+        "period": "FY2026 and forward operating targets",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "IREN historical regular-session closing price",
+        "url": "https://stockanalysis.com/stocks/iren/history/",
+        "published": null,
+        "period": "2026-11-25 regular close",
+        "last_verified_at": "2026-11-26"
+      },
+      "ownership": {
+        "title": "November 19 Schedule 13G filing index",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/0001104659-26-130230-index.html",
+        "published": "2026-11-19",
+        "period": "Beneficial ownership filing, not operating results",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-iren-q1-2027-20261117": {
+        "id": "call-iren-q1-2027-20261117",
+        "title": "IREN — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/iren/transcripts/740046-q1-2027/",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "iren",
+        "quarter_id": "iren-2026-09-30",
+        "call_date": "2026-11-05",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-iren-q2-note": {
+        "id": "deep-cloud-iren-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/R30.htm",
+        "title": "Primary financing disclosure: iren-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Percent / stated interest rates"
+      },
+      "deep-cloud-iren-q3": {
+        "id": "deep-cloud-iren-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-q1fy27": {
+        "id": "iren-q1fy27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-selected-note": {
+        "id": "iren-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-iren-snapshot": {
+        "id": "liquidity-iren-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11T10:27:12Z",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected September 30, 2026 availability passages. The first two amounts refer to DDTL and USPP notes; the $1,500M amount refers to GPU Financing 2.0. These commitments remain conditional."
+      },
+      "rate-iren-gpu2-fixed": {
+        "id": "rate-iren-gpu2-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 August 25, 2026 9.00 % $ 2,447"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-iren-horizon": {
+        "id": "v2-iren-horizon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm",
+        "title": "IREN Horizon 1 delivery announcement",
+        "published_at": "2026-08-13",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-iren-q": {
+        "id": "v2-iren-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN Q1 FY2027 10-Q",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-iren-2026q2": {
+        "id": "watch-iren-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000014/a991irenreportsq2fy26res.htm",
+        "title": "Watch Iren 2026Q2",
+        "published_at": "2026-02-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2026q4": {
+        "id": "watch-iren-2026q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+        "title": "Watch Iren 2026Q4",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2027q1": {
+        "id": "watch-iren-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Watch Iren 2027Q1",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-release": {
+        "id": "watch-iren-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "title": "Watch Iren Release",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD ARR; operating target",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-iren-selected-issue": {
+        "id": "deep-cloud-iren-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-iren-gpu2-effective": {
+        "id": "rate-iren-gpu2-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 May 31, 2029 10.70 % 947 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-fixed": {
+        "id": "rate-iren-gpu3-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bears a fixed annual interest rate of 9.51% implied by the scheduled payments"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-effective": {
+        "id": "rate-iren-gpu3-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 3.0 August 31, 2029 10.38 % 355 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-ddtl": {
+        "id": "rate-iren-ddtl",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-DDTL",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bearing interest at one-month Term SOFR plus 2.25%"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "AGPU",
+    "as_of": "2026-11-26",
+    "bridge": {
+      "unit": "USD millions except ratios",
+      "economic_shares_used_for_ev_m": 13.650314,
+      "ev_exceptions": [],
+      "method": "Dated common shares × reference close. Indicative mixed-date EV includes documented nominal-exercise claims when separately reconciled, reported debt and finance leases as identified, preferred and minority book claims, less cash; balance and share dates can differ. Lease treatment and cash restrictions follow the cited facts.",
+      "common_equity_m": 90.50158182,
+      "economic_diluted_equity_m": null,
+      "enterprise_value_m": null,
+      "status": "incomplete_claims",
+      "partial_ev_m": -20.31949517999999,
+      "partial_ev_definition": "Basic equity + reported debt − reported cash; excludes preferred and minority claims. Use only with the issuer-specific cash and debt caveats.",
+      "ev_missing": [
+        "preferred",
+        "noncontrolling_interest"
+      ],
+      "input_periods": {
+        "price": {
+          "period": "November 25, 2026 16:00 EST",
+          "source": "price",
+          "unit": "USD per share"
+        },
+        "common_shares": {
+          "period": "November 13, 2026",
+          "source": "q3",
+          "unit": "million common shares"
+        },
+        "diluted_shares": {
+          "period": "November 26, 2026",
+          "source": "q3",
+          "unit": "million economic shares"
+        },
+        "preferred": {
+          "period": "November 26, 2026",
+          "source": "q3",
+          "unit": "USD millions"
+        },
+        "noncontrolling_interest": {
+          "period": "September 30, 2026",
+          "source": "q3",
+          "unit": "USD millions"
+        },
+        "cash": {
+          "period": "September 30, 2026",
+          "source": "q3",
+          "unit": "USD millions"
+        },
+        "debt": {
+          "period": "September 30, 2026",
+          "source": "q3",
+          "unit": "USD millions"
+        }
+      },
+      "ttm_m": {
+        "revenue": null,
+        "ebitda": null,
+        "net_income": null,
+        "fcf": null
+      },
+      "ev_revenue": null,
+      "ev_ebitda": null,
+      "pe": null,
+      "fcf_yield_pct": null,
+      "forward": [
+        {
+          "year": 2027,
+          "period": "Calendar 2027; illustrative Georgia contribution only",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        },
+        {
+          "year": 2028,
+          "period": "Calendar 2028; illustrative Georgia contribution only",
+          "ev_revenue": null,
+          "ev_ebitda": null,
+          "partial_ev_revenue": null,
+          "partial_ev_ebitda": null
+        }
+      ]
+    },
+    "analysis": {
+      "status": "Partial economic exposure and reverse hurdle; no supported full enterprise valuation",
+      "target_12m": null,
+      "price_anchor": null,
+      "price_date": "2026-11-25",
+      "economic_shares_m": 21.370476,
+      "share_date": "2026-09-30",
+      "partial_equity_exposure_m": 141.686256,
+      "formula": "6.63×21.370476=141.68625588 USD M; mixed price/share dates deliberately disclosed, not current fully diluted market cap.",
+      "reverse": {
+        "annual_common_cash_m": 47.377008,
+        "discount_rate_pct": 20,
+        "years": 5,
+        "terminal_equity_value_m": 0,
+        "method": "6.63×21.370476 / sum(1.2^(-t),t=1..5)=47.377008 USD M per year. Hypothetical level cash available to common AFTER taxes, capex, leases, debt service and all senior claims; no second debt deduction. Zero terminal and20% are analyst sensitivity assumptions, not measured fair value or required return.",
+        "dilution_sensitivity_m": 51.810883,
+        "dilution_note": "Hypothetically issuing2M zero-proceeds common raises annual hurdle to51.810883M. Plan approval alone does not issue those shares."
+      },
+      "caveats": [
+        "No current full economic share reconciliation; no surplus cash or residual GPU valuation established.",
+        "Revenue72.92M project arithmetic is not common cash flow; never compare it as equivalent to the company cash hurdle.",
+        "No EV/revenue or P/E output: claims, surplus cash and compatible TTM earnings not established."
+      ],
+      "sources": [
+        "q3",
+        "proxy",
+        "price",
+        "georgia"
+      ]
+    },
+    "sources": {
+      "q3": {
+        "title": "Axe Compute Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "published": "2026-11-17",
+        "period": "Quarter/nine months ended September 30, 2026; cover common dated November 13",
+        "last_verified_at": "2026-11-26"
+      },
+      "proxy": {
+        "title": "Definitive proxy: equity awards and beneficial ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm",
+        "published": "2026-11-24",
+        "period": "November 6 record date; December 17 proposed vote",
+        "last_verified_at": "2026-11-26"
+      },
+      "georgia": {
+        "title": "Georgia acquisition and five-year customer contract release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "published": "2026-10-05",
+        "period": "September 30 acquisition; amended forward five-year contract",
+        "last_verified_at": "2026-11-26"
+      },
+      "q1": {
+        "title": "Original Georgia deployment and quarterly revenue expectation",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "published": "2026-05-15",
+        "period": "Original 36-month contract; Q3 deployment target",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Q3 release and revised deployment roadmap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "published": "2026-11-17",
+        "period": "Q3 actual and Q4 2026/Q1 2027 forward roadmap",
+        "last_verified_at": "2026-11-26"
+      },
+      "grant": {
+        "title": "Issuer announcement of October 15 inducement option grants",
+        "url": "https://www.globenewswire.com/news-release/2026/10/21/3385953/0/en/axe-compute-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+        "published": "2026-10-21",
+        "period": "October 15, 2026 grant",
+        "last_verified_at": "2026-11-26"
+      },
+      "consulting": {
+        "title": "Director departure consulting compensation 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007036/f8k_110226.htm",
+        "published": "2026-11-02",
+        "period": "October 27 departures and subsequent agreements",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "StockAnalysis split-adjusted daily market history",
+        "url": "https://stockanalysis.com/stocks/agpu/history/",
+        "published": "2026-11-25",
+        "period": "November 25 16:00 EST closing snapshot; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-agpu-q2-2026-20261117": {
+        "id": "call-agpu-q2-2026-20261117",
+        "title": "Axe Compute — Q2 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/agpu/transcripts/673678-q2-2026/",
+        "published_at": "2026-08-17",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "agpu",
+        "quarter_id": "agpu-2026-06-30",
+        "call_date": "2026-08-17",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-agpu-georgia-ownership": {
+        "id": "watch-agpu-georgia-ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "title": "Axe Compute Georgia cluster ownership issuer release",
+        "published_at": "2026-10-05",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q1-release": {
+        "id": "watch-agpu-q1-release",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "title": "Axe Compute first quarter 2026 issuer release",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-2026": {
+        "id": "watch-agpu-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+        "title": "Axe Compute June 2026 Form 10-Q",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-release": {
+        "id": "watch-agpu-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005555/exh_991.htm",
+        "title": "Axe Compute second quarter 2026 issuer release",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q3-2026": {
+        "id": "watch-agpu-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "title": "Axe September 2026 Form 10-Q",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-agpu-q3-release": {
+        "id": "watch-agpu-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "title": "Axe Q3 2026 results, November 17",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      }
+    }
+  }
+}

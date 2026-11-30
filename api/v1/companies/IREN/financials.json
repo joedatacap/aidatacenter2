@@ -1,0 +1,1662 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "IREN",
+    "as_of": "2026-11-26",
+    "actuals": [
+      {
+        "id": "iren-2026-09-30",
+        "fiscal_label": "Q1 FY2027",
+        "period_end": "2026-09-30",
+        "release_date": "2026-11-05",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-iren-2027q1"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "iren-2026-09-30-revenue",
+            "value": 228000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "iren-2026-09-30-operating_income",
+            "value": -186000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "iren-2026-09-30-adjusted_ebitda",
+            "value": 66000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "iren-2026-09-30-operating_cash_flow",
+            "value": 529000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex": {
+            "id": "iren-2026-09-30-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [],
+            "reason": "Two distinct cash investing lines are retained: $2.131B PPE net of computer hardware and $2.693B computer hardware. No silent noncash equipment-financing additions.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-11-05",
+            "retrieved_at": null
+          },
+          "ai_cloud_revenue": {
+            "id": "iren-2026-09-30-ai-cloud",
+            "value": 200000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "AI Cloud services plus lease revenue",
+            "scope": "AI Cloud segment",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex_non_compute": {
+            "id": "iren-2026-09-30-ppe",
+            "value": 2131000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash payments for property, plant and equipment net of computer hardware",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex_compute": {
+            "id": "iren-2026-09-30-compute",
+            "value": 2693000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash payments for computer hardware",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "revenue_prior_year": {
+            "id": "iren-2026-09-30-revenue-prior-year",
+            "value": 240000000,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue in the prior-year comparable quarter, as presented in the latest issuer report",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-09-30",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "note": "Comparison amount retains the later report publication date and its stated rounding/restatement basis.",
+            "months": 3,
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_margin": {
+            "id": "iren-2026-09-30-operating-margin",
+            "value": -81.57894736842105,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "iren-2026-09-30-operating_income",
+              "iren-2026-09-30-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ]
+          },
+          "revenue_yoy": {
+            "value": -5.0,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-iren-2027q1"
+            ],
+            "input_ids": [
+              "iren-2026-09-30-revenue-prior-year",
+              "iren-2026-09-30-revenue"
+            ],
+            "formula": "revenue_yoy/v1"
+          },
+          "revenue_qoq": {
+            "value": 66.18,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-iren-2026q4",
+              "watch-iren-2027q1"
+            ],
+            "input_ids": [
+              "iren-2026-06-30-revenue",
+              "iren-2026-09-30-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "iren-2026-09-30-revenue_qoq"
+          }
+        },
+        "note": "June 30 fiscal year-end. Some prior quarters are later-release comparative observations; preserve rounding and publication dates.",
+        "review_status": "primary_reviewed",
+        "comparability_note": "Fiscal Q1 FY2027, not January–March 2026. Compare by the actual quarter-end date.",
+        "analyst_read": {
+          "basis": "call_transcript",
+          "reviewed_at": "2026-11-17",
+          "call_date": "2026-11-05",
+          "bullets": [
+            {
+              "label": "What changed",
+              "text": "The call makes the revised ramp conditional on customer changes and equipment delivery. The ARR target is not the same as revenue already recognized.",
+              "source_ids": [
+                "call-iren-q1-2027-20261117"
+              ]
+            },
+            {
+              "label": "Watch next",
+              "text": "Commissioning and customer acceptance matter more than the size of the contracted target. January is management's target, with February still possible if supplier timing slips.",
+              "source_ids": [
+                "call-iren-q1-2027-20261117"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "iren-2026-06-30",
+        "fiscal_label": "Q4 FY2026",
+        "period_end": "2026-06-30",
+        "release_date": "2026-08-27",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-iren-2026q4"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "iren-2026-06-30-revenue",
+            "value": 137200000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-06-30",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "iren-2026-06-30-operating_income",
+            "value": -620400000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-06-30",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "iren-2026-06-30-adjusted_ebitda",
+            "value": 19200000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-06-30",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "iren-2026-06-30-operating_cash_flow",
+            "value": 1811100000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-06-30",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex": {
+            "id": "iren-2026-06-30-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-06-30",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-27",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "iren-2026-06-30-operating-margin",
+            "value": -452.1865889212828,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "iren-2026-06-30-operating_income",
+              "iren-2026-06-30-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": -5.25,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "input_ids": [
+              "iren-2026-03-31-revenue",
+              "iren-2026-06-30-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "iren-2026-06-30-revenue_qoq"
+          }
+        },
+        "note": "June 30 fiscal year-end. Some prior quarters are later-release comparative observations; preserve rounding and publication dates.",
+        "review_status": "primary_reviewed",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Keep fiscal periods and mining versus AI revenue separate. The issuer-specific adjusted EBITDA measure does not establish the cash generated by the AI cloud segment.",
+              "source_ids": [
+                "watch-iren-2026q4"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "iren-2026-03-31",
+        "fiscal_label": "Q3 FY2026",
+        "period_end": "2026-03-31",
+        "release_date": "2026-08-27",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-iren-2026q4"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "iren-2026-03-31-revenue",
+            "value": 144800000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-03-31",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "iren-2026-03-31-operating_income",
+            "value": -233500000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-03-31",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "iren-2026-03-31-adjusted_ebitda",
+            "value": 59500000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-03-31",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "iren-2026-03-31-operating_cash_flow",
+            "value": 75300000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-03-31",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-08-27",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex": {
+            "id": "iren-2026-03-31-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2026-03-31",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-08-27",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "iren-2026-03-31-operating-margin",
+            "value": -161.25690607734808,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "iren-2026-03-31-operating_income",
+              "iren-2026-03-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-iren-2026q4"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": -21.6,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "Like-for-like percentage change",
+            "scope": "Consolidated continuing operations",
+            "currency": "USD",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "source_ids": [
+              "watch-iren-2026q2",
+              "watch-iren-2026q4"
+            ],
+            "input_ids": [
+              "iren-2025-12-31-revenue",
+              "iren-2026-03-31-revenue"
+            ],
+            "formula": "revenue_qoq/v1",
+            "id": "iren-2026-03-31-revenue_qoq"
+          }
+        },
+        "note": "June 30 fiscal year-end. Some prior quarters are later-release comparative observations; preserve rounding and publication dates.",
+        "review_status": "primary_reviewed",
+        "record_kind": "later_comparative",
+        "original_release_date": null,
+        "publication_date_note": "August27 is the source publication date for this comparative March quarter, not a claimed original earnings-release date.",
+        "release_date_kind": "source_publication",
+        "publication_date": "2026-08-27",
+        "original_release_status": "not_established",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Keep fiscal periods and mining versus AI revenue separate. The issuer-specific adjusted EBITDA measure does not establish the cash generated by the AI cloud segment.",
+              "source_ids": [
+                "watch-iren-2026q4"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      },
+      {
+        "id": "iren-2025-12-31",
+        "fiscal_label": "Q2 FY2026",
+        "period_end": "2025-12-31",
+        "release_date": "2026-02-05",
+        "months": 3,
+        "scope": "Consolidated continuing operations",
+        "source_ids": [
+          "watch-iren-2026q2"
+        ],
+        "metrics": {
+          "revenue": {
+            "id": "iren-2025-12-31-revenue",
+            "value": 184700000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-12-31",
+            "source_ids": [
+              "watch-iren-2026q2"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-02-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_income": {
+            "id": "iren-2025-12-31-operating_income",
+            "value": -116400000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Operating income (loss)",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-12-31",
+            "source_ids": [
+              "watch-iren-2026q2"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-02-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "adjusted_ebitda": {
+            "id": "iren-2025-12-31-adjusted_ebitda",
+            "value": 75300000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Issuer-defined Adjusted EBITDA; see source reconciliation",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-12-31",
+            "source_ids": [
+              "watch-iren-2026q2"
+            ],
+            "accounting_basis": "issuer_adjusted",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-02-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "operating_cash_flow": {
+            "id": "iren-2025-12-31-operating_cash_flow",
+            "value": 71600000.0,
+            "status": "reported",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Net cash provided by (used in) operating activities",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-12-31",
+            "source_ids": [
+              "watch-iren-2026q2"
+            ],
+            "accounting_basis": "GAAP",
+            "review_status": "primary_reviewed",
+            "months": 3,
+            "published_at": "2026-02-05",
+            "retrieved_at": "2026-11-16"
+          },
+          "cash_capex": {
+            "id": "iren-2025-12-31-cash_capex",
+            "value": null,
+            "status": "not_researched",
+            "unit": "USD",
+            "currency": "USD",
+            "definition": "Cash purchases of property/equipment and stated capitalized assets; excludes noncash financing additions",
+            "scope": "Consolidated continuing operations",
+            "period_end": "2025-12-31",
+            "source_ids": [],
+            "reason": "Quarter-specific comparable value not extracted; annual/YTD amounts are not substituted.",
+            "months": 3,
+            "accounting_basis": "GAAP",
+            "published_at": "2026-02-05",
+            "retrieved_at": null
+          },
+          "operating_margin": {
+            "id": "iren-2025-12-31-operating-margin",
+            "value": -63.02111532214402,
+            "status": "derived",
+            "unit": "percent",
+            "definition": "GAAP operating income divided by recognized revenue",
+            "scope": "Consolidated continuing operations",
+            "input_ids": [
+              "iren-2025-12-31-operating_income",
+              "iren-2025-12-31-revenue"
+            ],
+            "formula": "operating_margin/v1",
+            "source_ids": [
+              "watch-iren-2026q2"
+            ]
+          },
+          "revenue_yoy": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue yoy observation for this period."
+          },
+          "revenue_qoq": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "No reviewed revenue qoq observation for this period."
+          }
+        },
+        "note": "June 30 fiscal year-end. Some prior quarters are later-release comparative observations; preserve rounding and publication dates.",
+        "review_status": "primary_reviewed",
+        "analyst_read": {
+          "basis": "release_filing",
+          "reviewed_at": "2026-11-17",
+          "bullets": [
+            {
+              "label": "What matters",
+              "text": "Keep fiscal periods and mining versus AI revenue separate. The issuer-specific adjusted EBITDA measure does not establish the cash generated by the AI cloud segment.",
+              "source_ids": [
+                "watch-iren-2026q2"
+              ]
+            }
+          ]
+        },
+        "period_type": "quarter",
+        "consensus": {
+          "value": null,
+          "status": "not_researched",
+          "reason": "No original pre-release consensus snapshot with comparable metric and timestamp."
+        },
+        "market_reaction": {
+          "T+1": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          },
+          "T+5": {
+            "value": null,
+            "status": "not_researched",
+            "reason": "Dated split-adjusted event-window closes not established."
+          }
+        }
+      }
+    ],
+    "guidance": [],
+    "consensus": {
+      "status": "unavailable",
+      "reason": "No dated, comparable consensus series cleared for export."
+    },
+    "facts": [
+      {
+        "metric": "price",
+        "value": null,
+        "unit": "USD/share",
+        "period": "2026-11-25 16:00 EST",
+        "source": "price",
+        "status": "display_only",
+        "note": "See the attributed report and dated source.",
+        "source_url": "https://stockanalysis.com/stocks/iren/history/",
+        "published_at": null,
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "common_shares",
+        "value": 424.357381,
+        "unit": "millions",
+        "period": "2026-10-30",
+        "source": "cover",
+        "status": "verified",
+        "note": "Ordinary shares; two B Class shares separately disclosed. Not fully diluted.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "diluted_shares",
+        "value": null,
+        "unit": "millions",
+        "period": "2026-11-26",
+        "source": "cover",
+        "status": "unavailable",
+        "note": "Current economic dilution bridge unverified; model share counts are assumptions.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "cash",
+        "value": 3522,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Unrestricted cash and equivalents; dated balance, not spare growth funding.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "restricted_cash",
+        "value": 2256,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Excluded from equity cash add-back.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "debt",
+        "value": 10208,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "GAAP carrying debt9897 plus finance leases311; excludes operating leases. Principal debt10041 plus finance leases differs from carrying value.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "preferred",
+        "value": 0,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Reported book-equity bridge at USD-million precision: ordinary8246+B0−1546 APIC−1562 deficit−22 OCI=5116 parent equity; assets20613−liabilities15497=5116. No separate preferred/NCI carrying line. Inference from complete balance-sheet reconciliation, not proof of current market/liquidation claim absence.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "noncontrolling_interest",
+        "value": 0,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Reported book-equity bridge at USD-million precision: ordinary8246+B0−1546 APIC−1562 deficit−22 OCI=5116 parent equity; assets20613−liabilities15497=5116. No separate preferred/NCI carrying line. Inference from complete balance-sheet reconciliation, not proof of current market/liquidation claim absence.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_revenue",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM ended 2026-09-30",
+        "source": "filing",
+        "status": "unavailable",
+        "note": "TTM primary-statement bridge not completed; do not substitute annualized quarter.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_ebitda",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM ended 2026-09-30",
+        "source": "filing",
+        "status": "unavailable",
+        "note": "TTM primary-statement bridge not completed; do not substitute annualized quarter.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_net_income",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM ended 2026-09-30",
+        "source": "filing",
+        "status": "unavailable",
+        "note": "TTM primary-statement bridge not completed; do not substitute annualized quarter.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "ttm_fcf",
+        "value": null,
+        "unit": "USD millions",
+        "period": "TTM ended 2026-09-30",
+        "source": "filing",
+        "status": "unavailable",
+        "note": "TTM primary-statement bridge not completed; do not substitute annualized quarter.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_revenue",
+        "value": 228,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_ai_revenue",
+        "value": 200,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_bitcoin_revenue",
+        "value": 28,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_adjusted_ebitda",
+        "value": 66,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_net_income",
+        "value": -263,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_operating_cash_flow",
+        "value": 529,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_cash_hardware_capex",
+        "value": 2693,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "quarter_cash_other_ppe_capex",
+        "value": 2131,
+        "unit": "USD millions",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "source": "q1",
+        "status": "verified",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "capital_commitments",
+        "value": 18947,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Not additive to overlapping planned capex.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "debt_principal_remaining_fy2027",
+        "value": 723,
+        "unit": "USD millions",
+        "period": "2026-10-01 to 2027-06-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Excludes finance leases and interest.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "debt_principal_fy2028",
+        "value": 1059,
+        "unit": "USD millions",
+        "period": "2027-07-01 to 2028-06-30",
+        "source": "filing",
+        "status": "verified",
+        "note": "Excludes finance leases and interest.",
+        "source_url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "remaining_fy2027_capex_plan",
+        "value": 15000,
+        "unit": "USD millions",
+        "period": "2026-10-01 to 2027-06-30",
+        "source": "q1",
+        "status": "management_guidance",
+        "note": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "identified_capex_funding_sources",
+        "value": 9000,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q1",
+        "status": "management_guidance",
+        "note": "Includes restricted cash, conditional undrawn financing and unreceived prepayments; not cash.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "target_additional_funding",
+        "value": 6000,
+        "unit": "USD millions",
+        "period": "2026-09-30",
+        "source": "q1",
+        "status": "management_guidance",
+        "note": "Not committed liquidity.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "contracted_arr_target",
+        "value": 4000,
+        "unit": "USD millions",
+        "period": "January-February 2027",
+        "source": "q1",
+        "status": "management_guidance",
+        "note": "Issuer says MORE THAN4000; modelling anchor is4000, not GAAP sales.",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published_at": "2026-11-05",
+        "last_updated": "2026-11-26"
+      },
+      {
+        "metric": "calendar2027_capacity_target",
+        "value": 800,
+        "unit": "IT MW",
+        "period": "2027-12-31",
+        "source": "fy26",
+        "status": "management_guidance",
+        "note": "Cumulative delivery target, not average revenue-producing capacity.",
+        "source_url": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+        "published_at": "2026-08-27",
+        "last_updated": "2026-11-26"
+      }
+    ],
+    "models": [
+      {
+        "year": 2027,
+        "scenario": "bear",
+        "period": "FY2027: 2026-07-01 through 2027-06-30",
+        "inputs": {
+          "quarter_revenue": [
+            228,
+            240,
+            250,
+            850
+          ],
+          "gross_margin_ex_da": 0.72,
+          "cash_opex_ex_sbc": 650,
+          "depreciation_amortization": 1300,
+          "stock_compensation": 250,
+          "net_interest": 800,
+          "cash_tax": 0,
+          "capex": 19824,
+          "working_capital_cash_use": 100
+        },
+        "metrics": {
+          "revenue": 1568,
+          "gross_profit": -171.04,
+          "ebitda": 228.96,
+          "net_income": -1871.04,
+          "capex": 19824,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=sum(quarter_revenue): Q1 actual228 plus three explicit forecast quarters; bear April acceptance, base February, bull January. FY27 capex=4824 Q1 hardware/PPE +15000 remaining plan. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1"
+        ],
+        "gaps": [
+          "Customer-level GAAP recognition schedule incomplete.",
+          "Annual D&A, SBC, financing cost and working capital are assumptions.",
+          "FCF excludes prepaid-cash release and new prepayments; cannot establish cash runway.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 478.96,
+          "gross_profit_before_da": 1128.96,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -20245.04
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "base",
+        "period": "FY2027: 2026-07-01 through 2027-06-30",
+        "inputs": {
+          "quarter_revenue": [
+            228,
+            260,
+            650,
+            950
+          ],
+          "gross_margin_ex_da": 0.8,
+          "cash_opex_ex_sbc": 650,
+          "depreciation_amortization": 1300,
+          "stock_compensation": 250,
+          "net_interest": 750,
+          "cash_tax": 0,
+          "capex": 19824,
+          "working_capital_cash_use": 100
+        },
+        "metrics": {
+          "revenue": 2088,
+          "gross_profit": 370.4,
+          "ebitda": 770.4,
+          "net_income": -1279.6,
+          "capex": 19824,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=sum(quarter_revenue): Q1 actual228 plus three explicit forecast quarters; bear April acceptance, base February, bull January. FY27 capex=4824 Q1 hardware/PPE +15000 remaining plan. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1"
+        ],
+        "gaps": [
+          "Customer-level GAAP recognition schedule incomplete.",
+          "Annual D&A, SBC, financing cost and working capital are assumptions.",
+          "FCF excludes prepaid-cash release and new prepayments; cannot establish cash runway.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 1020.4,
+          "gross_profit_before_da": 1670.4,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -19653.6
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2027,
+        "scenario": "bull",
+        "period": "FY2027: 2026-07-01 through 2027-06-30",
+        "inputs": {
+          "quarter_revenue": [
+            228,
+            275,
+            800,
+            1100
+          ],
+          "gross_margin_ex_da": 0.83,
+          "cash_opex_ex_sbc": 650,
+          "depreciation_amortization": 1300,
+          "stock_compensation": 250,
+          "net_interest": 700,
+          "cash_tax": 0,
+          "capex": 19824,
+          "working_capital_cash_use": 100
+        },
+        "metrics": {
+          "revenue": 2403,
+          "gross_profit": 694.49,
+          "ebitda": 1094.49,
+          "net_income": -905.51,
+          "capex": 19824,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=sum(quarter_revenue): Q1 actual228 plus three explicit forecast quarters; bear April acceptance, base February, bull January. FY27 capex=4824 Q1 hardware/PPE +15000 remaining plan. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1"
+        ],
+        "gaps": [
+          "Customer-level GAAP recognition schedule incomplete.",
+          "Annual D&A, SBC, financing cost and working capital are assumptions.",
+          "FCF excludes prepaid-cash release and new prepayments; cannot establish cash runway.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 1344.49,
+          "gross_profit_before_da": 1994.49,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -19279.51
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bear",
+        "period": "FY2028: 2027-07-01 through 2028-06-30",
+        "inputs": {
+          "contracted_arr_anchor": 4000,
+          "existing_program_revenue_capture": 0.75,
+          "additional_average_active_it_mw": 50,
+          "annual_revenue_per_new_it_mw": 14,
+          "new_capacity_recognition_capture": 0.8,
+          "gross_margin_ex_da": 0.72,
+          "cash_opex_ex_sbc": 800,
+          "depreciation_amortization": 1900,
+          "stock_compensation": 350,
+          "net_interest": 1200,
+          "cash_tax": 0,
+          "capex": 8000,
+          "working_capital_cash_use": 200
+        },
+        "metrics": {
+          "revenue": 3560.0,
+          "gross_profit": 663.2,
+          "ebitda": 1413.2,
+          "net_income": -1686.8,
+          "capex": 8000,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=4000*existing_program_revenue_capture + additional_average_active_it_mw*annual_revenue_per_new_it_mw*new_capacity_recognition_capture. New productive MW excludes original300MW and is fiscal-year average; no separate mining/Mirantis increment. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1",
+          "fy26"
+        ],
+        "gaps": [
+          "No issuer FY2028 GAAP revenue or EBITDA guidance verified.",
+          "Contracts for all incremental modeled MW not verified.",
+          "Capex, funding mix, dilution, D&A and tax are author assumptions; not bankable financing plan.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 1763.2,
+          "gross_profit_before_da": 2563.2,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -7636.8
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "base",
+        "period": "FY2028: 2027-07-01 through 2028-06-30",
+        "inputs": {
+          "contracted_arr_anchor": 4000,
+          "existing_program_revenue_capture": 0.95,
+          "additional_average_active_it_mw": 100,
+          "annual_revenue_per_new_it_mw": 18,
+          "new_capacity_recognition_capture": 0.9,
+          "gross_margin_ex_da": 0.8,
+          "cash_opex_ex_sbc": 900,
+          "depreciation_amortization": 2200,
+          "stock_compensation": 400,
+          "net_interest": 1100,
+          "cash_tax": 0,
+          "capex": 10000,
+          "working_capital_cash_use": 250
+        },
+        "metrics": {
+          "revenue": 5420.0,
+          "gross_profit": 2136.0,
+          "ebitda": 3036.0,
+          "net_income": -264.0,
+          "capex": 10000,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=4000*existing_program_revenue_capture + additional_average_active_it_mw*annual_revenue_per_new_it_mw*new_capacity_recognition_capture. New productive MW excludes original300MW and is fiscal-year average; no separate mining/Mirantis increment. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1",
+          "fy26"
+        ],
+        "gaps": [
+          "No issuer FY2028 GAAP revenue or EBITDA guidance verified.",
+          "Contracts for all incremental modeled MW not verified.",
+          "Capex, funding mix, dilution, D&A and tax are author assumptions; not bankable financing plan.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 3436.0,
+          "gross_profit_before_da": 4336.0,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -7914.0
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      },
+      {
+        "year": 2028,
+        "scenario": "bull",
+        "period": "FY2028: 2027-07-01 through 2028-06-30",
+        "inputs": {
+          "contracted_arr_anchor": 4000,
+          "existing_program_revenue_capture": 1.0,
+          "additional_average_active_it_mw": 200,
+          "annual_revenue_per_new_it_mw": 20,
+          "new_capacity_recognition_capture": 0.95,
+          "gross_margin_ex_da": 0.83,
+          "cash_opex_ex_sbc": 1100,
+          "depreciation_amortization": 2600,
+          "stock_compensation": 450,
+          "net_interest": 1000,
+          "cash_tax": 250,
+          "capex": 13000,
+          "working_capital_cash_use": 400
+        },
+        "metrics": {
+          "revenue": 7800.0,
+          "gross_profit": 3874.0,
+          "ebitda": 4924.0,
+          "net_income": 1074.0,
+          "capex": 13000,
+          "fcf": null
+        },
+        "method": "Justin independent assumptions, not issuer guidance or consensus. Revenue=4000*existing_program_revenue_capture + additional_average_active_it_mw*annual_revenue_per_new_it_mw*new_capacity_recognition_capture. New productive MW excludes original300MW and is fiscal-year average; no separate mining/Mirantis increment. Pre-D&A gross contribution=revenue*gross_margin_ex_da. Analytical gross_profit=pre-D&A contribution minus ALL modeled D&A. Adjusted EBITDA proxy=pre-D&A contribution-cash_opex_ex_sbc; standardized EBITDA=adjusted proxy-stock_compensation. Net-income proxy=standardized EBITDA-D&A-net_interest-cash_tax, excluding fair-value gains. Standardized FCF=null because prepaid revenue recognition and new prepayments are unresolved. Supplemental pre-customer-financing cash proxy=adjusted EBITDA-net_interest-cash_tax-capex-working_capital_cash_use; not distributable cash or GAAP CFO-capex.",
+        "sources": [
+          "q1",
+          "fy26"
+        ],
+        "gaps": [
+          "No issuer FY2028 GAAP revenue or EBITDA guidance verified.",
+          "Contracts for all incremental modeled MW not verified.",
+          "Capex, funding mix, dilution, D&A and tax are author assumptions; not bankable financing plan.",
+          "FCF withheld until both new prepayment inflows AND recognition of prior prepaid revenue are reconciled; omitting both is not neutral."
+        ],
+        "supplemental_metrics": {
+          "adjusted_ebitda_proxy": 5374.0,
+          "gross_profit_before_da": 6474.0,
+          "cash_flow_before_customer_financing_and_prepaid_revenue_adjustment": -9276.0
+        },
+        "estimate_type": "Justin modeled estimate",
+        "published_at": null,
+        "last_updated": "2026-11-26",
+        "verification_status": "analyst assumptions; see linked reported anchors"
+      }
+    ],
+    "model_basis": "Justin independent scenarios, USD millions. Fiscal year labels are issuer-specific.",
+    "fact_metadata": "Dates refer to source publication and editorial verification. Source keys resolve to the local register; watch source_ids resolve to watch_sources.",
+    "sources": {
+      "q1": {
+        "title": "IREN Q1 FY2027 issuer results",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "published": "2026-11-05",
+        "period": "Three months ended 2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "filing": {
+        "title": "IREN Q1 FY2027 10-Q, issuer XBRL copy",
+        "url": "https://irisenergy.gcs-web.com/node/12706/xbrl-viewer",
+        "published": "2026-11-05",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "cover": {
+        "title": "SEC filing cover and ordinary shares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/R1.htm",
+        "published": "2026-11-05",
+        "period": "Shares as of 2026-10-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "fy26": {
+        "title": "IREN FY2026 issuer release",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+        "published": "2026-08-27",
+        "period": "FY2026 and forward operating targets",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "IREN historical regular-session closing price",
+        "url": "https://stockanalysis.com/stocks/iren/history/",
+        "published": null,
+        "period": "2026-11-25 regular close",
+        "last_verified_at": "2026-11-26"
+      },
+      "ownership": {
+        "title": "November 19 Schedule 13G filing index",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000110465926130230/0001104659-26-130230-index.html",
+        "published": "2026-11-19",
+        "period": "Beneficial ownership filing, not operating results",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-iren-q1-2027-20261117": {
+        "id": "call-iren-q1-2027-20261117",
+        "title": "IREN — Q1 FY2027 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/iren/transcripts/740046-q1-2027/",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "iren",
+        "quarter_id": "iren-2026-09-30",
+        "call_date": "2026-11-05",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-cloud-iren-q2-note": {
+        "id": "deep-cloud-iren-q2-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/R30.htm",
+        "title": "Primary financing disclosure: iren-q2-note",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Percent / stated interest rates"
+      },
+      "deep-cloud-iren-q3": {
+        "id": "deep-cloud-iren-q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-q1fy27": {
+        "id": "iren-q1fy27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN September 30 2026 Form 10-Q",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD millions"
+      },
+      "iren-selected-note": {
+        "id": "iren-selected-note",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "liquidity-iren-snapshot": {
+        "id": "liquidity-iren-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11T10:27:12Z",
+        "source_unit": "USD millions",
+        "excerpt_note": "Selected September 30, 2026 availability passages. The first two amounts refer to DDTL and USPP notes; the $1,500M amount refers to GPU Financing 2.0. These commitments remain conditional."
+      },
+      "rate-iren-gpu2-fixed": {
+        "id": "rate-iren-gpu2-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 August 25, 2026 9.00 % $ 2,447"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "v2-iren-horizon": {
+        "id": "v2-iren-horizon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm",
+        "title": "IREN Horizon 1 delivery announcement",
+        "published_at": "2026-08-13",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "v2-iren-q": {
+        "id": "v2-iren-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "IREN Q1 FY2027 10-Q",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-iren-2026q2": {
+        "id": "watch-iren-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000014/a991irenreportsq2fy26res.htm",
+        "title": "Watch Iren 2026Q2",
+        "published_at": "2026-02-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2026q4": {
+        "id": "watch-iren-2026q4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+        "title": "Watch Iren 2026Q4",
+        "published_at": "2026-08-27",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-2027q1": {
+        "id": "watch-iren-2027q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Watch Iren 2027Q1",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD millions",
+        "review_status": "primary_reviewed"
+      },
+      "watch-iren-release": {
+        "id": "watch-iren-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+        "title": "Watch Iren Release",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD ARR; operating target",
+        "review_status": "primary_reviewed"
+      },
+      "deep-cloud-iren-selected-issue": {
+        "id": "deep-cloud-iren-selected-issue",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm",
+        "title": "IREN May 14 2026 Form 8-K, 1% convertible senior notes",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-iren-gpu2-effective": {
+        "id": "rate-iren-gpu2-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU2-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 2.0 May 31, 2029 10.70 % 947 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-fixed": {
+        "id": "rate-iren-gpu3-fixed",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-fixed",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bears a fixed annual interest rate of 9.51% implied by the scheduled payments"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-gpu3-effective": {
+        "id": "rate-iren-gpu3-effective",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-GPU3-effective",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "GPU Financing 3.0 August 31, 2029 10.38 % 355 —"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      },
+      "rate-iren-ddtl": {
+        "id": "rate-iren-ddtl",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "title": "Financing rate reference: IREN-DDTL",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-05",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "bearing interest at one-month Term SOFR plus 2.25%"
+        ],
+        "source_unit": "Annual percentages. For debt-table excerpts, coupon/stated-rate and effective-rate columns are distinct; dates are instrument maturities or issue dates, not observation-date replacements."
+      }
+    }
+  }
+}

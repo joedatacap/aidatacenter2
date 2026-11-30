@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "as_of": null,
+    "reviewed_at": "2026-11-22T00:28:36Z",
+    "basis": null,
+    "license": {
+      "status": "unverified",
+      "provider": null,
+      "source_url": null,
+      "permission_url": null
+    },
+    "status": "unavailable",
+    "reason": "No acquired price-history source currently establishes permission for public static display, downloadable cached history and redistribution. No real prices or historical returns are published.",
+    "companies": [
+      {
+        "ticker": "CRWV",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "NBIS",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "IREN",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "APLD",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "HUT",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "WULF",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "WYFI",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "SHAZ",
+        "history": [],
+        "history_status": "unavailable"
+      },
+      {
+        "ticker": "AGPU",
+        "history": [],
+        "history_status": "unavailable"
+      }
+    ],
+    "benchmarks": [
+      {
+        "ticker": "QQQ",
+        "cik": "0001067839",
+        "name": "Invesco QQQ Trust, Series 1",
+        "identity_status": "primary_verified",
+        "security": "Nasdaq-listed ETF share, not NDX index level, QQQM or a leveraged QQQ product",
+        "benchmark_scope": "Broad Nasdaq-100 nonfinancial equity exposure; fund fees/distributions/tracking error mean ETF return differs from index return.",
+        "corporate_actions": [
+          {
+            "type": "fund_reclassification",
+            "effective_date": "2025-12-19",
+            "date_precision": "day",
+            "new_shares_per_old_share": null,
+            "historical_unadjusted_price_multiplier": null,
+            "description": "UIT→open-end management company implemented after market close; prospectus effective/trading as open-end December22. SameQQQ exposure, not a stock split.",
+            "sources": [
+              "qqq-reclass"
+            ],
+            "status": "primary_verified"
+          }
+        ],
+        "price_audit": {
+          "status": "provider_reported_endpoint_pair_verified",
+          "currency": "USD",
+          "method": "(November25 adjusted close / November18 adjusted close −1) ×100. Both displayed close and adjusted-close endpoints match; do not infer no corporate actions from this equality.",
+          "basis": "Provider says history is split-adjusted. This bounded audit does not independently certify exchange closes, dividend reinvestment or complete total-return adjustment methodology.",
+          "sources": [
+            "qqq-history"
+          ],
+          "checked_at": "2026-11-26"
+        },
+        "sources": [
+          "qqq",
+          "qqq-reclass"
+        ],
+        "coverage": "Selected structure event and endpoint prices only; all historical splits/distributions not independently cleared.",
+        "audited_sessions": [
+          "2026-11-18",
+          "2026-11-25"
+        ],
+        "source_register": {
+          "qqq": {
+            "title": "Invesco QQQ June10 2026 SEC497K identity/class index",
+            "url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312526265096/0001193125-26-265096-index.html",
+            "published": "2026-06-10",
+            "reviewed_at": "2026-11-26",
+            "evidence": "primary filing/issuer"
+          },
+          "qqq-history": {
+            "title": "QQQ provider daily history: two endpoint observations only",
+            "url": "https://stockanalysis.com/etf/qqq/history/",
+            "published": "2026-11-25",
+            "reviewed_at": "2026-11-26",
+            "evidence": "attributed provider history"
+          },
+          "qqq-reclass": {
+            "title": "QQQ N1A/prospectus: UIT to open-end reclassification",
+            "url": "https://www.sec.gov/Archives/edgar/data/1067839/000110465925123273/tm2529177d1_485bpos.htm",
+            "published": "2025-12-19",
+            "reviewed_at": "2026-11-26",
+            "evidence": "primary filing/issuer"
+          }
+        }
+      },
+      {
+        "ticker": "NVDA",
+        "cik": "0001045810",
+        "name": "NVIDIA Corporation",
+        "identity_status": "primary_verified",
+        "security": "Nasdaq-listed common stock; not a semiconductor ETF or leveragedNVDA product",
+        "benchmark_scope": "Single AI hardware supplier; useful industry comparator, not diversified market benchmark.",
+        "corporate_actions": [
+          {
+            "type": "forward_split",
+            "effective_date": "2024-06-10",
+            "date_precision": "day",
+            "new_shares_per_old_share": 10,
+            "historical_unadjusted_price_multiplier": 0.1,
+            "description": "Ten-for-one split; additional shares distributed after June 7 close; split-adjusted trading June 10.",
+            "sources": [
+              "nvda"
+            ],
+            "status": "primary_verified",
+            "legal_effective_date": "2024-06-07"
+          }
+        ],
+        "price_audit": {
+          "status": "provider_reported_endpoint_pair_verified",
+          "currency": "USD",
+          "method": "(November25 adjusted close / November18 adjusted close −1) ×100. Both displayed close and adjusted-close endpoints match; do not infer no corporate actions from this equality.",
+          "basis": "Provider says history is split-adjusted. This bounded audit does not independently certify exchange closes, dividend reinvestment or complete total-return adjustment methodology.",
+          "sources": [
+            "nvda-history"
+          ],
+          "checked_at": "2026-11-26"
+        },
+        "sources": [
+          "nvda"
+        ],
+        "coverage": "2024split verified; older splits/dividend history not exhaustively audited.",
+        "audited_sessions": [
+          "2026-11-18",
+          "2026-11-25"
+        ],
+        "source_register": {
+          "nvda": {
+            "title": "NVIDIA June7 2024 8-K: ten-for-one split",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm",
+            "published": "2024-06-07",
+            "reviewed_at": "2026-11-26",
+            "evidence": "primary filing/issuer"
+          },
+          "nvda-history": {
+            "title": "NVDA provider daily history: two endpoint observations only",
+            "url": "https://stockanalysis.com/stocks/nvda/history/",
+            "published": "2026-11-25",
+            "reviewed_at": "2026-11-26",
+            "evidence": "attributed provider history"
+          }
+        }
+      }
+    ],
+    "coverage": "Dated editorial citations are separate from the licensed downloadable history."
+  }
+}

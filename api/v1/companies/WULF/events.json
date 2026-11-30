@@ -1,0 +1,3294 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WULF",
+    "as_of": "2026-11-26",
+    "reviewed": [
+      {
+        "id": "wulf-hpc-mix",
+        "label": "HPC recognized revenue",
+        "display": "$62.986M HPC lease revenue in $76.230M total revenue",
+        "scope": "Q3 2026 consolidated and disclosed HPC segment",
+        "as_of": "2026-11-06",
+        "source_ids": [
+          "watch-wulf-2026q3"
+        ],
+        "status": "reported",
+        "note": "Recognized leasing revenue remains separate from $19B Anthropic contracted future revenue."
+      }
+    ],
+    "disclosure_review": {
+      "earnings_release_check": "checked_no_new_release",
+      "ticker": "WULF",
+      "status": "no_material_update",
+      "checked_at": "2026-11-24T05:39:25.556392+00:00",
+      "channels": [
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001083301.json",
+          "result": "SEC submissions read 2026-11-24T05:39:25 UTC. No November 23 or 24 filing appeared in the issuer’s recent submissions at this check."
+        },
+        {
+          "url": "https://investors.terawulf.com/news-events",
+          "result": "Latest issuer release listed was November 6 Q3 results."
+        },
+        {
+          "url": "https://investors.terawulf.com/news-events/ir-calendar",
+          "result": "No upcoming earnings event listed."
+        },
+        {
+          "url": "https://investors.terawulf.com/sec-filings/all-sec-filings",
+          "result": "No post-review issuer filing identified."
+        }
+      ],
+      "events": [],
+      "gaps": [
+        "No new signed tenant agreement or revised delivery target was verified.",
+        "No confirmed next earnings date found in the checked sources."
+      ],
+      "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates.",
+      "previous_reviews": [
+        {
+          "ticker": "WULF",
+          "status": "no_material_update",
+          "checked_at": "2026-11-23T05:19:43.170771+00:00",
+          "channels": [
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001083301.json",
+              "result": "Checked the SEC submissions index from the November 17 cutoff. No subsequent filing was listed."
+            },
+            {
+              "url": "https://investors.terawulf.com/news-events",
+              "result": "The November 4 financing-support update and November 6 results predate the review."
+            },
+            {
+              "url": "https://investors.terawulf.com/news-events/ir-calendar",
+              "result": "No future earnings event listed. November 20 was the prior webcast replay expiry."
+            }
+          ],
+          "events": [],
+          "gaps": [
+            "No confirmed next earnings date found in the reviewed sources."
+          ],
+          "scope_note": "Review covers the listed channels and dated events only. Financial statements, instrument terms and operating observations retain their original dates."
+        }
+      ]
+    },
+    "catalysts": [
+      "CB-4 phased rent start in Q4 2026.",
+      "Remaining Abernathy sale installments due December 2026 and April 2027 subject to adjustments."
+    ],
+    "monitor": {
+      "checked_at": "2026-11-26T10:25:11.450223+00:00",
+      "status": "partial",
+      "recent": [
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Accessibility Statement",
+              "url": "https://investors.terawulf.com/accessibility-statement"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:fceb73256257101671a69d36cfc7d22593781ca912645304c23aea2f75bde513",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Accessibility Statement",
+                  "url": "https://investors.terawulf.com/accessibility-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9014813549725495c230af4a00cb96a0f29e74ab50a11102d41a86d58a328834"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Accessibility Statement",
+                  "url": "https://investors.terawulf.com/accessibility-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "31c8925ffb28ec3c507d3b58bc8f27974738b7d837cc20c5a5f8a1b7fd13a2ce"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Overview",
+              "url": "https://investors.terawulf.com/sec-filings"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f625ea57b633198004e46cdffd60c17e5ade874477acc49ce450cb9d70da0143",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "c37634905858d841c0f69dd8023cd3b64aa67503b3fa8e5daf5fc6d623181189"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e643f87fbc0dc87da92e21f756ced46e273cd3c11605e6c5e356b44929ead15f"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Cash Flow",
+              "url": "https://investors.terawulf.com/financial-information/cash-flow"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:f418b6153592336ff7e68227396f4f1846ffd035c6a1c453233ec7b35a5c4de4",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cash Flow",
+                  "url": "https://investors.terawulf.com/financial-information/cash-flow"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7a0a31cd5bd958eed64b8bff3c98da9478507675a3f102f6663b589fcf85808a"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cash Flow",
+                  "url": "https://investors.terawulf.com/financial-information/cash-flow"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "24e0b5f2b2e5dc32b8742c9fdd2887fbea6120e2f3fd20d4b2bebebdac31d46e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Overview",
+              "url": "https://investors.terawulf.com/financial-information"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:e494755b719669e9469847ede9365c00d135fc7245bbfbaee94414d6bac65023",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/financial-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9706d0db41b0bdd72fcca28ac0f7fd38cdc076a5c3c40a184683b2c9a86bc66e"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/financial-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "cc9cd3eeef5e1a0247ab78c973478028f4a697b7c82d6010a8a6417d3bf097ba"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Third Quarter 2026 Earnings Conference Call",
+              "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:d3ad64c19efe2001256b99c217a432125b80f020b6627dd259c8e8fcd723575f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Third Quarter 2026 Earnings Conference Call",
+                  "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "b5cd0e06c6996d191de3403b76b534881255a5e044cadbdce46076a4d16d8ae0"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Third Quarter 2026 Earnings Conference Call",
+                  "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "5ea8828d1c0f60d2537e5c3fc88a078310104c966b71ed550b4e081da39f9900"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Stock Data",
+              "url": "https://investors.terawulf.com/stock-data"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:cbfa13b096d691f83dc98983f6af62ba3e2e5f209460ba0dbbf77c3c133c37bb",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock Data",
+                  "url": "https://investors.terawulf.com/stock-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ddfea7e2fb2759532f7636c381b690704848b579316cf6128928afb14b885090"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Stock Data",
+                  "url": "https://investors.terawulf.com/stock-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f916bd9249c8c7b091f21450fcb6586df2ba4d69794474c7615086239f03d109"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Overview",
+              "url": "https://investors.terawulf.com/corporate-governance"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:c61224be1df476f6c423bce7810588744f2661f3b06e287c556e6c2c4572454f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/corporate-governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8c2fc8bcedbab48c6b72033909f7a639de159ed0765cbfd1b6682c300fe239b4"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Overview",
+                  "url": "https://investors.terawulf.com/corporate-governance"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "13e3447f6567ed04afa8ca7c494e06920f378cb98c6a0ee4535b07b206deb349"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "View All Press Releases",
+              "url": "https://investors.terawulf.com/news-events/press-releases"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:c41701c06a7af5a71fbff3320312e084868833b03db488544e9ced4180212511",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "View All Press Releases",
+                  "url": "https://investors.terawulf.com/news-events/press-releases"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "83abd0e97b3fafed1805cba5483942fa00625787ce25c1b70be3ce96e9a86dcd"
+            },
+            {
+              "categories": [
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "View All Press Releases",
+                  "url": "https://investors.terawulf.com/news-events/press-releases"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "2f7ba750523dfc28f456f4608d4925ef1d0fb6d3ba87b46a07d82c9effb462b9"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "location_city Company Profile",
+              "url": "https://investors.terawulf.com/company-information"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:c2547463b8d49a9a1c27ac82cbc5145bf281df8c83c684f215f976e7427fa9b0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "location_city Company Profile",
+                  "url": "https://investors.terawulf.com/company-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6e83a31e4eec9ed7044e8b559ce614a8cf3e27a652760954bf9cf7259ccd9450"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "location_city Company Profile",
+                  "url": "https://investors.terawulf.com/company-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d847911d72c6bbb993ecbd555abf55d831a16d2b82d6bfb285f22ea35e582914"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Annual Reports",
+              "url": "https://investors.terawulf.com/sec-filings/annual-reports"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:ba392a2baaed5d2d2902d8a34b3f007c61f8323558e91bc5dd7a3de92609d4f7",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Annual Reports",
+                  "url": "https://investors.terawulf.com/sec-filings/annual-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d7269ea43738524aa5ba730377832e10ca85c4d15791971a10fa556b90c7ba7a"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Annual Reports",
+                  "url": "https://investors.terawulf.com/sec-filings/annual-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f2e7c2edc4cb3b10fc0434f6c63ea8687613c33f6ad4baf0329f1d72083731fd"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "rss_feed RSS News Feed",
+              "url": "https://investors.terawulf.com/rss-news-feed"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:b95302f9f317cbe5e5cd92d5aa28d11b6c69a4b3ed7206a80584a35b8ec18248",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "rss_feed RSS News Feed",
+                  "url": "https://investors.terawulf.com/rss-news-feed"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "67173f20768630c6b698d2f7e7a1d7e6e04e4f7f8b6fee38eb41edc65ae93e2c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "rss_feed RSS News Feed",
+                  "url": "https://investors.terawulf.com/rss-news-feed"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "113687eafa44f27346c9e4383c4ba81ee15234391d2a765730372f86773ba573"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Lender Information",
+              "url": "https://investors.terawulf.com/financial-information/lender-information"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:aa437653cebd559c672cdff5e02190359d2ecf7c29d9e097d2a9ad32723d5993",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Lender Information",
+                  "url": "https://investors.terawulf.com/financial-information/lender-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "da196be4865532f150605d9066fa10d8142d957ecad50277e18c8c4a8414c1c8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Lender Information",
+                  "url": "https://investors.terawulf.com/financial-information/lender-information"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ca7161f4f9e1e54ac0bab2c08b9c6f5aa3da203d24d6743714aa5ebd523c7b26"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Cost to Mine Calculator",
+              "url": "https://investors.terawulf.com/financial-information/cost-to-mine-calculator"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a57ca77956d0cb3957d216cb07ed1a717651b22bedf3af18ba276fdbcd2f226f",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cost to Mine Calculator",
+                  "url": "https://investors.terawulf.com/financial-information/cost-to-mine-calculator"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "ae3604a0dc3b262fcd83460def4bb482af7dc5588d017b825be8a6b78ba857bf"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Cost to Mine Calculator",
+                  "url": "https://investors.terawulf.com/financial-information/cost-to-mine-calculator"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e4ac16cb925ac607b50015086e6fc13604a0f3c8e10a74932c966d3e39baa2aa"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Sitemap",
+              "url": "https://investors.terawulf.com/sitemap"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a3f1bc5aa13ef645232388494195a0ac26d00ef57d66ea078c61dc4e98dfee34",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sitemap",
+                  "url": "https://investors.terawulf.com/sitemap"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "b1bd4e11edbe97f77535b4560f2428315e8d2310f27e543126a257ddae21f1d8"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Sitemap",
+                  "url": "https://investors.terawulf.com/sitemap"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "478f71b69def406af49c6f29aca81f4ceb78ef4178ca3236753ade3d063dda00"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "financing",
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Financial Results",
+              "url": "https://investors.terawulf.com/financial-information/financial-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:a0cfb014ba0bf72a588328b5b4085a09c32897330882a26e7562cb7979340104",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Financial Results",
+                  "url": "https://investors.terawulf.com/financial-information/financial-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "047a75a6c2819312c82c4d34212caf524feb997d0de06eb0451cf132d69187c7"
+            },
+            {
+              "categories": [
+                "financing",
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Financial Results",
+                  "url": "https://investors.terawulf.com/financial-information/financial-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2f23cbc36dd0ac3ddf773407d4915a7ce24d5909f0b161ecfeee265eb9f02454"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "financing",
+            "customer"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "TeraWulf Secures Google Credit Backstop for Project Financing in Support of $19 Billion Anthropic Lease; Executes Definitive Fluor EPC Agreement",
+              "url": "https://investors.terawulf.com/news-events/press-releases/detail/148/terawulf-secures-google-credit-backstop-for-project-financing-in-support-of-19-billion-anthropic-lease-executes-definitive-fluor-epc-agreement"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:9a9ac6fd548189587d10fab5e8f78cc97c7e20e067740e29576ba34b054c6caa",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+            "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Secures Google Credit Backstop for Project Financing in Support of $19 Billion Anthropic Lease; Executes Definitive Fluor EPC Agreement",
+                  "url": "https://investors.terawulf.com/news-events/press-releases/detail/148/terawulf-secures-google-credit-backstop-for-project-financing-in-support-of-19-billion-anthropic-lease-executes-definitive-fluor-epc-agreement"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "a05aaecea481bdfa9f1c7256116567a707df5f78c773f7996e99dc45f9d4f9ba"
+            },
+            {
+              "categories": [
+                "financing",
+                "customer"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Secures Google Credit Backstop for Project Financing in Support of $19 Billion Anthropic Lease; Executes Definitive Fluor EPC Agreement",
+                  "url": "https://investors.terawulf.com/news-events/press-releases/detail/148/terawulf-secures-google-credit-backstop-for-project-financing-in-support-of-19-billion-anthropic-lease-executes-definitive-fluor-epc-agreement"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile commitment, actual proceeds, cash restrictions, dilution and senior claims before changing the funding thesis.",
+                "Check counterparty concentration, enforceable term, cancellation clauses and whether announced value is recognized revenue."
+              ],
+              "revision_id": "0e940ddd56119989ac61a80be1fbe7e8e35fc6036081bb4fd3c440731a8b96fd"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "TeraWulf Reports Third Quarter 2026 Results",
+              "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:854747e8ef24c50ceffcee07407cfed8c92156625037878ae08d8463102bc2d4",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Reports Third Quarter 2026 Results",
+                  "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "4106063d5eec56ccba4193ce7f4bc01ea3966b94d5f362bcff838002b0bfdcba"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Reports Third Quarter 2026 Results",
+                  "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "2f03a08f86fb97b5663a54246502bb91ecec455472b655080f07643c4fc48038"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Income Statement",
+              "url": "https://investors.terawulf.com/financial-information/income-statement"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:84b304f4fbe989bf47a5fe425deb1cc11adb5ba5b3356423eda803afc1e5803a",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Income Statement",
+                  "url": "https://investors.terawulf.com/financial-information/income-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0b06b697b6a0228eaa75060c7e061492c49e262b1f42c9f9a4e2dc2850eca39c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Income Statement",
+                  "url": "https://investors.terawulf.com/financial-information/income-statement"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "aef5e23de29842cc14a20f32c1274edbd9dd9efb56733c66619c5a5cc7d9b052"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "governance"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Annual Reports & Proxy Statements",
+              "url": "https://investors.terawulf.com/company-information/annual-reports-proxy-statements"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:8301650b1a21fe9e0b81b75a60a943101d0d6e31fb87a0e6c87c4bfeb250c145",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Annual Reports & Proxy Statements",
+                  "url": "https://investors.terawulf.com/company-information/annual-reports-proxy-statements"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "7fa78c403be9c5a67d60ac2dcb56bcd3252eddad61852558cffad12d4c634c5b"
+            },
+            {
+              "categories": [
+                "governance"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Annual Reports & Proxy Statements",
+                  "url": "https://investors.terawulf.com/company-information/annual-reports-proxy-statements"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Check the proposed versus approved change, effective date, share issuance and common-shareholder rights."
+              ],
+              "revision_id": "9258abd335f1d185db0677ffe286fb5a70003c2ca20a4d3a6c0d0789ef2ce453"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Presentations",
+              "url": "https://investors.terawulf.com/news-events/presentations"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:7a2d53c25a9b8e8d8f42961ccaf5f7bcced6511c1229d7a900890dbe6642cff0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Presentations",
+                  "url": "https://investors.terawulf.com/news-events/presentations"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2201805e612e1686bfdc147098bd2567a407ed3f3226113fd73ac5d2118245bd"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Presentations",
+                  "url": "https://investors.terawulf.com/news-events/presentations"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fa9a1e2fe2378870de48ceed4a420cb984921c9691b6056a8b497e41b26f8b83"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Section 16 Filings",
+              "url": "https://investors.terawulf.com/sec-filings/section-16-filings"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:717a893b804ed4099252dffc0552e187dbfbedc38c2eb566952467ae7856644d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Section 16 Filings",
+                  "url": "https://investors.terawulf.com/sec-filings/section-16-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "0390c002dc8bab10f3fa5ab33b0f96d6637ceeadb76414f346fc857396b966a0"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Section 16 Filings",
+                  "url": "https://investors.terawulf.com/sec-filings/section-16-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "13286b0b0a818b2d4a3e16265c47b81820efb5490f5273a8555b4258828cff90"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Analyst Coverage",
+              "url": "https://investors.terawulf.com/stock-data/analyst-coverage"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:6ee026a78f1298ae3047c36063dab7e359aa53cdef81e39aece4c6ed233652c5",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Analyst Coverage",
+                  "url": "https://investors.terawulf.com/stock-data/analyst-coverage"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fed27028885f6b75cf09851d628d58dbb7b989996ee64c14db61ef2745dd5fcb"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Analyst Coverage",
+                  "url": "https://investors.terawulf.com/stock-data/analyst-coverage"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f13ccf6e57808db2e196b9e45d723b4ef72f4c25f952633b897d8a9b84d22014"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Board Committees",
+              "url": "https://investors.terawulf.com/corporate-governance/board-committees"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:6935d40fdd1c37594e81fee7ee7d0a22c80b77d469dc5b68b21734282c9454db",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Board Committees",
+                  "url": "https://investors.terawulf.com/corporate-governance/board-committees"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "912137011e2ccfb02f94bc8961ae1321ab845d13b7c5ec5d11209a71ff18d39c"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Board Committees",
+                  "url": "https://investors.terawulf.com/corporate-governance/board-committees"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "98fe877723edeee01cac6b9e9fef219c675c3d9e205316a8c07c9e5dd67cd2e5"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "ESG Reports",
+              "url": "https://investors.terawulf.com/corporate-governance/esg-reports"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:51538d11169b75b63a3aa1fda3340346af06d8f6e918568b159791a5d9f2ea25",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "ESG Reports",
+                  "url": "https://investors.terawulf.com/corporate-governance/esg-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2c3c6bbdd260c7ffc7abc553618ce86901cae5fdf21a452832afc90d9e4de271"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "ESG Reports",
+                  "url": "https://investors.terawulf.com/corporate-governance/esg-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d905877e883c4648bea260aaba54741d1763e7ab493787ff3f39ae384489a2fb"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Quarterly Reports",
+              "url": "https://investors.terawulf.com/sec-filings/quarterly-reports"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:4efcf9eab70f02d459cd3c4c67565126e78627f5becdefe0d8783eca453ba26d",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Quarterly Reports",
+                  "url": "https://investors.terawulf.com/sec-filings/quarterly-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "74c30ce239d58108be0f5a34e93fa6e948dd35d0b47e0e2d2c92b99990017b33"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Quarterly Reports",
+                  "url": "https://investors.terawulf.com/sec-filings/quarterly-reports"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "43036978c8050dfe32007bbb06f0ebd8959119da4c50a6b9e91979c1db9e2e9e"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Disclaimer",
+              "url": "https://investors.terawulf.com/disclaimer"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:48d75b0223183f0b9ae9a555563958c1e749459de907cc57c518cbc033151eb0",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Disclaimer",
+                  "url": "https://investors.terawulf.com/disclaimer"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "fc2b4abec4fe29bfdcb08987c33961731b6c87d23214b0465a58faf786661018"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Disclaimer",
+                  "url": "https://investors.terawulf.com/disclaimer"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "9a259510c34f65feae9f05f48190cba13771b97f5d37d8a764cea59e5825ee5a"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "earnings"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Second Quarter 2026 Earnings Conference Call",
+              "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20260805-second-quarter-2026-earnings-conference-call"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:46de3b90dbc96a1d712b710c8c1c954273b6a914b11d504cad73f88c422bc28c",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Second Quarter 2026 Earnings Conference Call",
+                  "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20260805-second-quarter-2026-earnings-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "e3bf046e661224aee90385a7762cd1bec7c67fe891c9efa72df5f53fe2ca942f"
+            },
+            {
+              "categories": [
+                "earnings"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Second Quarter 2026 Earnings Conference Call",
+                  "url": "https://investors.terawulf.com/news-events/ir-calendar/detail/20260805-second-quarter-2026-earnings-conference-call"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Reconcile reported period, cash generation, financing and guidance with the current report; do not infer a beat from a title."
+              ],
+              "revision_id": "993413c7cd5c13db9990366b8db1960b7c9517f87a7d5487105da124c897b059"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "All SEC Filings",
+              "url": "https://investors.terawulf.com/sec-filings/all-sec-filings"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:4567f03935bc48aecac08adeb5080d146f0a9423478e61ae1f791a8816a74ce5",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "All SEC Filings",
+                  "url": "https://investors.terawulf.com/sec-filings/all-sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e648d8c884be814d77e51b7125f2d5575c3fe70794f42ca5d83692b307eac130"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "All SEC Filings",
+                  "url": "https://investors.terawulf.com/sec-filings/all-sec-filings"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "d833b6a57ec6f638cf5e38a8ccdead680fb6db3cfe4cbdfbbebdb484332f74d7"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Governance Documents",
+              "url": "https://investors.terawulf.com/corporate-governance/governance-documents"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:351569e89907c5e93e360c24e636f59834415109f08f91b298f851fc01cc0a39",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance Documents",
+                  "url": "https://investors.terawulf.com/corporate-governance/governance-documents"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "deb075d215c0a28083b6b7d260faf373b0fa4ec421311537acf4375dfa6ef21b"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Governance Documents",
+                  "url": "https://investors.terawulf.com/corporate-governance/governance-documents"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f0af47b4fe205e58d4469a6649380d238913c769c03c3487d98943b70e70ef30"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "email Email Alerts",
+              "url": "https://investors.terawulf.com/news-events/email-alerts"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:2fc831163b7b8614396d76ddbca219286debb67e615d394e3ea4deb69703ee63",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "email Email Alerts",
+                  "url": "https://investors.terawulf.com/news-events/email-alerts"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6dd50321f0515e4794899d245792d5aa99325ea967d12ce957e1a8b05747ae62"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "email Email Alerts",
+                  "url": "https://investors.terawulf.com/news-events/email-alerts"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "98d350368d3196792a360a723d140ff79b2044ee6355942dec672efc302c9556"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "TeraWulf Inc.",
+              "url": "https://investors.terawulf.com"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:272287a3f3e0760daf35301e37ac5fb70b7b508480cd589b37940e0e8e05e0f7",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Inc.",
+                  "url": "https://investors.terawulf.com"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "28e3b6329014716d0eb71e53b2bbfbc2780feca1e00c5a9f37bf680333ba020a"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "TeraWulf Inc.",
+                  "url": "https://investors.terawulf.com"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "aa5e9eebe0a45b5e8e8847de5082e0ce5308a244928dce11e25d3a589d3134b6"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Balance Sheet",
+              "url": "https://investors.terawulf.com/financial-information/balance-sheet"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:2479cbbc634447656c787f50bf0018c3b92bdf53e5027159f0b28618c1244704",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Balance Sheet",
+                  "url": "https://investors.terawulf.com/financial-information/balance-sheet"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "a9d371c485ba25c5cc52f1c1b879c385417e962e7a388ba34deab32a837f1796"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Balance Sheet",
+                  "url": "https://investors.terawulf.com/financial-information/balance-sheet"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5233bc8d236daf17f8f11c7f0be13e8989b66e0578134d029b873e7f395cf136"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Quote & Chart",
+              "url": "https://investors.terawulf.com/stock-data/quote-chart"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:1631e844af97e688a52bd734dbdb49f30d81142c21da6e8e659c3a724a1f0a47",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Quote & Chart",
+                  "url": "https://investors.terawulf.com/stock-data/quote-chart"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "e272e562192bdf976fb9c841fff255c65fb55208342898f6c8a2a72564bd9add"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Quote & Chart",
+                  "url": "https://investors.terawulf.com/stock-data/quote-chart"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "da1c38e5e8206eefb513279f213cb1be283b0a4818102f345bd5b23614243161"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "contact_page Contacts",
+              "url": "https://investors.terawulf.com/company-information/contacts"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:140a45d427c4002bcf3b0bc0edfb142a30eb8015f2827bbb46e92356831d1020",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "contact_page Contacts",
+                  "url": "https://investors.terawulf.com/company-information/contacts"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "f773840dd08cf1e87fe53a99d32468be4294d0f2035a2feeb1f071543f67cdbf"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "contact_page Contacts",
+                  "url": "https://investors.terawulf.com/company-information/contacts"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "8221d106a81178cff64607a2c168e48ecc32908384978576147ffaf9afb8ec89"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": null,
+              "published": null,
+              "title": "Historical Data",
+              "url": "https://investors.terawulf.com/stock-data/historical-data"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "url:10d942a5875dbba1897c6f0cb0b23e2833dd2353008e35148ce2ea9b3bcd956c",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Historical Data",
+                  "url": "https://investors.terawulf.com/stock-data/historical-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "7a4d7f2775e6b14a5132ee01859e423cdfd35003b2b59aebde65a3a16d1cbaad"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": null,
+                  "published": null,
+                  "title": "Historical Data",
+                  "url": "https://investors.terawulf.com/stock-data/historical-data"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "37d32c34c5c63647076c0085b681538fa441ee77d16b5c18e07962e3c48abe1b"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-16",
+              "title": "SCHEDULE 13G/A filed 2026-11-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000110465926128302",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "2dc28889715e81360b22c5f2e4164a863d74e9a1a38e5ad07e832120e4dddc00"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "991d92f93c9ab31e7b4befccba6439aaa08be793267a599756c9ecf09e64b4bd"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-16",
+              "title": "SCHEDULE 13G/A filed 2026-11-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000091957426008119",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "21c02bd0338e77c9eb7a1e1d793ae86a20a95584ee33bc58116ad3d99d22bf63"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-16",
+                  "title": "SCHEDULE 13G/A filed 2026-11-16",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "5423feca1771b6778bc483abb8fcae11837e47a032076a5ba769cbb19b647c34"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        },
+        {
+          "categories": [
+            "unclassified"
+          ],
+          "classification_basis": "Title/form keyword triage only; no fact extraction or verified trading impact.",
+          "documents": [
+            {
+              "form": "SCHEDULE 13G/A",
+              "published": "2026-11-13",
+              "title": "SCHEDULE 13G/A filed 2026-11-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/1083301/000089542126000340/xslSCHEDULE_13G_X02/primary_doc.xml"
+            }
+          ],
+          "first_seen": "2026-11-26T10:25:11.450223+00:00",
+          "id": "sec:000089542126000340",
+          "impact": "unassessed",
+          "last_seen": "2026-11-26T10:25:11.450223+00:00",
+          "open_report_gaps": [
+            "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+          ],
+          "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+          "review_questions": [
+            "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+          ],
+          "revisions": [
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13G/A filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000089542126000340/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [],
+              "report_hash": "b334d69607bb358edf0295531852535ec607a89d055048ba3d64a21e003778a4",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "1568a64fb73e4c867eb2d3b7090c66bac5070ddf52eddea32ad3aeac2e1721ae"
+            },
+            {
+              "categories": [
+                "unclassified"
+              ],
+              "documents": [
+                {
+                  "form": "SCHEDULE 13G/A",
+                  "published": "2026-11-13",
+                  "title": "SCHEDULE 13G/A filed 2026-11-13",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000089542126000340/xslSCHEDULE_13G_X02/primary_doc.xml"
+                }
+              ],
+              "linked_report_hashes": [
+                "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444"
+              ],
+              "observed_at": "2026-11-26T10:25:11.450223+00:00",
+              "open_report_gaps": [
+                "Project debt draw timing, gross-to-net rent and construction cost-to-complete by phase."
+              ],
+              "report_hash": "adbf77af26c3ad83f351ab26ecb2471a521c333e432524efe7eb3bc640f95444",
+              "review_questions": [
+                "Open the original document and determine whether it changes the reviewed thesis, objective, invalidation or timing."
+              ],
+              "revision_id": "6c3d5920b532068f1cae23733bf6237d9221dbc9b0a0d028dcb69c0040cd9685"
+            }
+          ],
+          "seen_this_run": true,
+          "status": "needs_review",
+          "ticker": "WULF"
+        }
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "TeraWulf Q3 2026 Form 10-Q, lease and debt notes",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wulf/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wulf/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "TeraWulf third-quarter earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "slides": {
+        "title": "Third-quarter investor presentation, slides 5–8",
+        "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-071306/terawulfq32026investorpr.htm",
+        "published": "2026-11-06",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "merger": {
+        "title": "Nasdaq corporate action notice for IKONICS merger",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-279",
+        "published": "2021-12-13",
+        "period": "2021-12-13",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wulf-q3-2026-20261117": {
+        "id": "call-wulf-q3-2026-20261117",
+        "title": "TeraWulf — Q3 2026 earnings call transcript",
+        "url": "https://www.benzinga.com/news/26/11/62977104/terawulf-q3-2026-earnings-call-transcript",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wulf",
+        "quarter_id": "wulf-2026-09-30",
+        "call_date": "2026-11-06",
+        "publisher": "Benzinga — full transcript",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "deep-transition-wulf-775-close": {
+        "id": "deep-transition-wulf-775-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-775-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "47ecdac722a3aaab8e87553633dffcc6cbfc3be7f95594ca3ada199841dcef80",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-q": {
+        "id": "deep-transition-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "f596cd0cfbe683c5f5d854b9d061861c887c7794a1aa55ab6758701f5287e920",
+        "source_unit": "USD thousands"
+      },
+      "liquidity-wulf-snapshot": {
+        "id": "liquidity-wulf-snapshot",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "WULF liquidity: cash restrictions and selected facility disclosures",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "Balance-sheet rows are USD thousands. Credit-facility phrases use USD millions. Structured amounts elsewhere are converted to USD.",
+        "excerpt_note": "Selected current-period table labels and values, with narrative fragments. These are separate extracted passages or cells, not continuous prose; intervening columns may be omitted."
+      },
+      "rate-wulf-2030-775-coupon": {
+        "id": "rate-wulf-2030-775-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925101866/tm2529300d1_8k.htm",
+        "title": "Financing rate reference: WULF-2030-775-coupon",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-23",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "7.750% Senior Secured Notes due 2030"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      },
+      "v2-wulf-q": {
+        "id": "v2-wulf-q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf Q3 2026 10-Q",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-13",
+        "source_unit": "USD unless specified",
+        "review_status": "source_read"
+      },
+      "watch-wulf-2025q4": {
+        "id": "watch-wulf-2025q4",
+        "url": "https://investors.terawulf.com/news-events/press-releases/detail/132/terawulf-reports-fourth-quarter-and-full-year-2025-results",
+        "title": "Watch Wulf 2025Q4",
+        "published_at": "2026-02-26",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q1": {
+        "id": "watch-wulf-2026q1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000083/a_wulfearningsreleaseq1202.htm",
+        "title": "Watch Wulf 2026Q1",
+        "published_at": "2026-05-08",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q2": {
+        "id": "watch-wulf-2026q2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000162/a_wulfearningsreleaseq22026.htm",
+        "title": "Watch Wulf 2026Q2",
+        "published_at": "2026-08-05",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-2026q3": {
+        "id": "watch-wulf-2026q3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Watch Wulf 2026Q3",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "USD thousands",
+        "review_status": "primary_reviewed"
+      },
+      "watch-wulf-release": {
+        "id": "watch-wulf-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+        "title": "Watch Wulf Release",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-16",
+        "retrieved_at_utc": "2026-11-16T05:25:42Z",
+        "source_unit": "MW critical IT load; phased statuses",
+        "review_status": "primary_reviewed"
+      },
+      "wulf-balance": {
+        "id": "wulf-balance",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TERAWULF INC. Form10-Q 2026-09-30",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "USD thousands"
+      },
+      "wulf-coupon": {
+        "id": "wulf-coupon",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "TeraWulf — selected note terms",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "source_unit": "percent / contractual fixed coupon"
+      },
+      "deep-transition-wulf-275-close": {
+        "id": "deep-transition-wulf-275-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000095014224002636/eh240549125_8k.htm",
+        "title": "Primary financing disclosure: wulf-275-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2024-10-25",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "a8c6988dbd5733791b30ba0805d0253095843e185453aec15dab10e3a5ed97ad",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-close": {
+        "id": "deep-transition-wulf-100-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925080911/tm2523651d5_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-20",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "e45d1aff8b15defca181a5c6c1e54109c7960c84495d187552a23c97ead9bdc8",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "deep-transition-wulf-100-tap": {
+        "id": "deep-transition-wulf-100-tap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925081886/tm2523651d6_8k.htm",
+        "title": "Primary financing disclosure: wulf-100-tap",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-08-22",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "3b37a735cbb03ae4b391f971c1ef78911baa720d1d3cacba3089e44e8f6d1904",
+        "source_unit": "USD / stated note terms"
+      },
+      "deep-transition-wulf-000-close": {
+        "id": "deep-transition-wulf-000-close",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925104928/tm2529894d1_8k.htm",
+        "title": "Primary financing disclosure: wulf-000-close",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2025-10-31",
+        "retrieved_at": "2026-11-11",
+        "normalized_text_sha256": "55c8111d310f4f9a66ca8782a1583f4b68d46c510dfce22b2ad8db483c73d314",
+        "source_unit": "USD instruments; rates are percentages"
+      },
+      "rate-wulf-2030-775-accounting": {
+        "id": "rate-wulf-2030-775-accounting",
+        "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+        "title": "Financing rate reference: WULF-2030-775-accounting",
+        "publisher": "SEC / issuer disclosure",
+        "published_at": "2026-11-06",
+        "retrieved_at": "2026-11-11",
+        "exact_passages": [
+          "effective interest rate of 8.7 %"
+        ],
+        "source_unit": "Annual percentages. For selected noncontiguous debt-table/note cells, scope and current-date evidence come from the linked canonical quarter note; contractual coupon and effective-rate columns are distinct."
+      }
+    }
+  }
+}

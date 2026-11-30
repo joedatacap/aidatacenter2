@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "AGPU",
+    "as_of": "2026-11-26",
+    "analysis": {
+      "gap_12m_m": null,
+      "gap_24m_m": null,
+      "method": "A dated deployment/refund/operating spend bridge and usable funding schedule are unavailable; cannot compute gap asTCV minuscash.",
+      "seller_maturity": "2027-09-30 or earlier cluster-secured refinancing",
+      "caveats": [
+        "Customer-funded cash is economically committed, not proven fully legally restricted.",
+        "Refinancing accelerates seller repayment; gross proceeds are not all new usable liquidity.",
+        "407.4M uncommenced leases and92.7M prepaid assets require overlap/timing reconciliation.",
+        "Penguin20.8M five-year services fees span clusters; do not allocate all toGeorgia without evidence.",
+        "83M ATM is potential dilution, not committed cash."
+      ],
+      "sources": [
+        "q3",
+        "georgia"
+      ]
+    },
+    "reported": {
+      "as_of": "2026-09-30",
+      "filed_at": "2026-11-17",
+      "scope": "Consolidated Axe Compute",
+      "metrics": {
+        "debt": {
+          "id": "agpu-2026-09-30-debt",
+          "value": 36889299,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Note payable plus secured deferred purchase financing, carrying amounts; excludes leases and customer prepayments",
+          "scope": "Consolidated Axe Compute",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-agpu-q3-release",
+            "watch-agpu-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Note payable plus secured deferred purchase financing, carrying amounts; excludes leases and customer prepayments",
+          "note": "Borrowings/financing obligations: $291,722 insurance note + $36,597,577 deferred Georgia purchase price (net of discount). Excludes $29,906,360 lease liabilities and $569,338,973 customer prepayments/contract liabilities. Cash is not free cash after all deployment obligations; digital assets excluded."
+        },
+        "cash": {
+          "id": "agpu-2026-09-30-cash",
+          "value": 147710376,
+          "status": "reported",
+          "unit": "USD",
+          "currency": "USD",
+          "definition": "Cash and cash equivalents; digital assets and receivables excluded",
+          "scope": "Consolidated Axe Compute",
+          "period_end": "2026-09-30",
+          "as_of": "2026-09-30",
+          "source_ids": [
+            "watch-agpu-q3-release",
+            "watch-agpu-q3-2026"
+          ],
+          "review_status": "reviewed_primary",
+          "basis": "Cash and cash equivalents; digital assets and receivables excluded",
+          "note": "Borrowings/financing obligations: $291,722 insurance note + $36,597,577 deferred Georgia purchase price (net of discount). Excludes $29,906,360 lease liabilities and $569,338,973 customer prepayments/contract liabilities. Cash is not free cash after all deployment obligations; digital assets excluded."
+        }
+      },
+      "notes": [
+        "Borrowings/financing obligations: $291,722 insurance note + $36,597,577 deferred Georgia purchase price (net of discount). Excludes $29,906,360 lease liabilities and $569,338,973 customer prepayments/contract liabilities. Cash is not free cash after all deployment obligations; digital assets excluded."
+      ],
+      "liquidity": {
+        "takeaway": "Borrowings/financing obligations: $291,722 insurance note + $36,597,577 deferred Georgia purchase price (net of discount). Excludes $29,906,360 lease liabilities and $569,338,973 customer prepayments/contract liabilities. Cash is not free cash after all deployment obligations; digital assets excluded.",
+        "cash_caveat": "Borrowings/financing obligations: $291,722 insurance note + $36,597,577 deferred Georgia purchase price (net of discount). Excludes $29,906,360 lease liabilities and $569,338,973 customer prepayments/contract liabilities. Cash is not free cash after all deployment obligations; digital assets excluded.",
+        "facilities": [],
+        "excluded_balances": [
+          {
+            "label": "Customer prepayments / contract liabilities",
+            "value": 569338973,
+            "as_of": "2026-09-30",
+            "basis": "Current $100,881,687 + noncurrent $468,457,286; service delivery obligations, not borrowing or earned revenue",
+            "source_ids": [
+              "watch-agpu-q3-release",
+              "watch-agpu-q3-2026"
+            ]
+          }
+        ],
+        "notes": []
+      }
+    },
+    "instruments": [],
+    "rates": [
+      {
+        "id": "WATCH-AGPU-INSURANCE",
+        "ticker": "AGPU",
+        "instrument": "Insurance premium financing",
+        "borrower": "Axe Compute Inc.",
+        "scope": "Selected named financing; not whole-company cost of debt",
+        "currency_scope": "USD-denominated instrument",
+        "as_of": "2026-06-30",
+        "kind": "contractual_loan_rate",
+        "rate_percent": 6.1,
+        "formula": null,
+        "method": "Issuer contractual disclosure",
+        "coverage": "Selected terms only; no inferred company-wide average",
+        "note": "Ten monthly installments through April 2027; first-priority lien on financed policies. Note balance includes interest. This rate does not describe future GPU funding.",
+        "source_ids": [
+          "watch-agpu-q2-2026"
+        ],
+        "status": "terms_only",
+        "market_yield": null
+      }
+    ],
+    "credit_instrument_ids": [
+      "agpu-georgia"
+    ],
+    "sources": {
+      "q3": {
+        "title": "Axe Compute Q3 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "published": "2026-11-17",
+        "period": "Quarter/nine months ended September 30, 2026; cover common dated November 13",
+        "last_verified_at": "2026-11-26"
+      },
+      "proxy": {
+        "title": "Definitive proxy: equity awards and beneficial ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007694/agpu20261122_def14a.htm",
+        "published": "2026-11-24",
+        "period": "November 6 record date; December 17 proposed vote",
+        "last_verified_at": "2026-11-26"
+      },
+      "georgia": {
+        "title": "Georgia acquisition and five-year customer contract release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "published": "2026-10-05",
+        "period": "September 30 acquisition; amended forward five-year contract",
+        "last_verified_at": "2026-11-26"
+      },
+      "q1": {
+        "title": "Original Georgia deployment and quarterly revenue expectation",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "published": "2026-05-15",
+        "period": "Original 36-month contract; Q3 deployment target",
+        "last_verified_at": "2026-11-26"
+      },
+      "release": {
+        "title": "Q3 release and revised deployment roadmap",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "published": "2026-11-17",
+        "period": "Q3 actual and Q4 2026/Q1 2027 forward roadmap",
+        "last_verified_at": "2026-11-26"
+      },
+      "grant": {
+        "title": "Issuer announcement of October 15 inducement option grants",
+        "url": "https://www.globenewswire.com/news-release/2026/10/21/3385953/0/en/axe-compute-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+        "published": "2026-10-21",
+        "period": "October 15, 2026 grant",
+        "last_verified_at": "2026-11-26"
+      },
+      "consulting": {
+        "title": "Director departure consulting compensation 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007036/f8k_110226.htm",
+        "published": "2026-11-02",
+        "period": "October 27 departures and subsequent agreements",
+        "last_verified_at": "2026-11-26"
+      },
+      "price": {
+        "title": "StockAnalysis split-adjusted daily market history",
+        "url": "https://stockanalysis.com/stocks/agpu/history/",
+        "published": "2026-11-25",
+        "period": "November 25 16:00 EST closing snapshot; reviewed November 26",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-agpu-q2-2026-20261117": {
+        "id": "call-agpu-q2-2026-20261117",
+        "title": "Axe Compute — Q2 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/agpu/transcripts/673678-q2-2026/",
+        "published_at": "2026-08-17",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "agpu",
+        "quarter_id": "agpu-2026-06-30",
+        "call_date": "2026-08-17",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-agpu-georgia-ownership": {
+        "id": "watch-agpu-georgia-ownership",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
+        "title": "Axe Compute Georgia cluster ownership issuer release",
+        "published_at": "2026-10-05",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q1-release": {
+        "id": "watch-agpu-q1-release",
+        "url": "https://investors.axecompute.com/news-releases/news-release-details/axe-compute-inc-reports-first-quarter-2026-financial-results-and",
+        "title": "Axe Compute first quarter 2026 issuer release",
+        "published_at": "2026-05-15",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-2026": {
+        "id": "watch-agpu-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+        "title": "Axe Compute June 2026 Form 10-Q",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q2-release": {
+        "id": "watch-agpu-q2-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005555/exh_991.htm",
+        "title": "Axe Compute second quarter 2026 issuer release",
+        "published_at": "2026-08-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-agpu-q3-2026": {
+        "id": "watch-agpu-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+        "title": "Axe September 2026 Form 10-Q",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      },
+      "watch-agpu-q3-release": {
+        "id": "watch-agpu-q3-release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007509/exh_991.htm",
+        "title": "Axe Q3 2026 results, November 17",
+        "published_at": "2026-11-17",
+        "retrieved_at": "2026-11-17",
+        "review_status": "primary_reviewed"
+      }
+    }
+  }
+}

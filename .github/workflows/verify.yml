@@ -1,0 +1,16 @@
+name: Check the credit review over HTTPS
+on:
+  push:
+    branches: [preview-credit-v18-2]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the rendered reports against their public JSON
+        run: |
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/credit-review" playwright-core@1.65.0
+          NODE_PATH="$RUNNER_TEMP/credit-review/node_modules" node .github/verify.cjs

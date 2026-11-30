@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-11-27",
+  "data": {
+    "ticker": "WYFI",
+    "as_of": "2026-11-26",
+    "identity_and_actions": {
+      "ticker": "WYFI",
+      "cik": "0002042022",
+      "name": "WhiteFiber, Inc.",
+      "listing": "Nasdaq; US-dollar security for audited price pair",
+      "listed_security": "Ordinary shares, $0.01 par",
+      "share_classes": "Cayman ordinary shares; public float differs from parent-controlled economic ownership.",
+      "identity_status": "primary_document_verified",
+      "identity_sources": [
+        "wyfi"
+      ],
+      "corporate_actions": [
+        {
+          "type": "ipo_trading_start",
+          "effective_date": "2025-08-07",
+          "date_precision": "day",
+          "new_shares_per_old_share": null,
+          "historical_unadjusted_price_multiplier": null,
+          "description": "Nasdaq trading began August7; public history cannot predate this as independently tradedWYFI. IPO closingAug8 is a different event.",
+          "sources": [
+            "wyfi-annual"
+          ],
+          "status": "primary_verified"
+        }
+      ],
+      "historical_action_coverage": "Selected verified events only; not a complete corporate-action history. No empty or absent split row means no historical split.",
+      "price_audit": {
+        "status": "provider_reported_endpoint_pair_verified",
+        "currency": "USD",
+        "method": "(November25 adjusted close / November18 adjusted close −1) ×100. Both displayed close and adjusted-close endpoints match; do not infer no corporate actions from this equality.",
+        "basis": "Provider says history is split-adjusted. This bounded audit does not independently certify exchange closes, dividend reinvestment or complete total-return adjustment methodology.",
+        "sources": [
+          "wyfi-history"
+        ],
+        "checked_at": "2026-11-26"
+      },
+      "recent_screen": {
+        "checked_at": "2026-11-26",
+        "scope": "November10 8K identity/loan terms and2025annual IPO event verified. Full current market-action feed not acquired.",
+        "all_filings_reviewed": false,
+        "no_action_clearance": false
+      },
+      "capitalization_gaps": [
+        "Parent control, awards and future sales not equivalent to a share split. No complete historical split clearance.",
+        "November9 loan agreement300M commitments had no funding as ofreport; borrowing capacity is not dilution nor funded cash."
+      ],
+      "audited_sessions": [
+        "2026-11-18",
+        "2026-11-25"
+      ]
+    },
+    "ownership": {
+      "history": "Current five-session comparison uses the USD Nasdaq listing. Close and adjusted close agree on its two endpoints. The full historical corporate-action series remains unaudited.",
+      "corporate_actions": "August 2025 IPO followed Bit Digital contribution; pre-IPO parent history is not comparable. 2031 notes partially exchanged for cash and issued shares in August 2026.",
+      "dilution": "2032 notes have an initial 29.553 shares per $1,000. Settlement can be cash/shares/both; include only unexchanged 2031 principal. RSUs and exercise prices require a dated roll-forward.",
+      "valuation_discrepancy": "Published 2.91x P/S conflicts with provider cap $294.37m / $96.93m sales = 3.04x. Use independently calculated dated share bridge and identify the basis.",
+      "sources": [
+        "q",
+        "quote",
+        "ps",
+        "facility"
+      ]
+    },
+    "sources": {
+      "q": {
+        "title": "WhiteFiber fiscal Q3 Form 10-Q, capital, contracts and subsequent events",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-09-30",
+        "last_verified_at": "2026-11-26"
+      },
+      "quote": {
+        "title": "Stock Analysis historical regular-session closes",
+        "url": "https://stockanalysis.com/stocks/wyfi/history/",
+        "published": "2026-11-25",
+        "period": "2026-11-18 to 2026-11-25",
+        "last_verified_at": "2026-11-26"
+      },
+      "ps": {
+        "title": "Stock Analysis trading statistics",
+        "url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+        "published": "2026-11-25",
+        "period": "Trailing twelve months at November 25 close",
+        "last_verified_at": "2026-11-26"
+      },
+      "facility": {
+        "title": "NC-1 term loan Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+        "published": "2026-11-10",
+        "period": "2026-11-09",
+        "last_verified_at": "2026-11-26"
+      }
+    },
+    "watch_sources": {
+      "call-wyfi-q3-2026-20261117": {
+        "id": "call-wyfi-q3-2026-20261117",
+        "title": "WhiteFiber — Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/wyfi/transcripts/731436-q3-2026/",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-17",
+        "source_kind": "earnings_call_transcript",
+        "company_id": "wyfi",
+        "quarter_id": "wyfi-2026-09-30",
+        "call_date": "2026-11-10",
+        "publisher": "Stock Analysis / Quartr",
+        "source_unit": "Management remarks; forward-looking statements remain expectations"
+      },
+      "watch-wyfi-q1-2026": {
+        "id": "watch-wyfi-q1-2026",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-first-quarter-2026-results-302771681.html",
+        "title": "WhiteFiber first quarter 2026 issuer release",
+        "published_at": "2026-05-14",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q2-2026": {
+        "id": "watch-wyfi-q2-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+        "title": "WhiteFiber June 2026 Form 10-Q",
+        "published_at": "2026-08-12",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-2026": {
+        "id": "watch-wyfi-q3-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "title": "WhiteFiber September 2026 Form 10-Q",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD thousands",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q3-release": {
+        "id": "watch-wyfi-q3-release",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+        "title": "WhiteFiber third quarter 2026 issuer release",
+        "published_at": "2026-11-10",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      },
+      "watch-wyfi-q4-2025": {
+        "id": "watch-wyfi-q4-2025",
+        "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-fourth-quarter-and-full-year-2025-results-302725537.html",
+        "title": "WhiteFiber fourth quarter 2025 issuer release",
+        "published_at": "2026-03-26",
+        "retrieved_at": "2026-11-16",
+        "retrieval_precision": "date",
+        "source_unit": "USD",
+        "review_status": "reviewed_primary"
+      }
+    }
+  }
+}
