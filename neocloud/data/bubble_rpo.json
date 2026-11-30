@@ -5,7 +5,10 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-12",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
-    "caveat": "Billed and unbilled committed service revenue, adjusted for service credits, delays and capacity CoreWeave can resell. Excludes lease arrangements. Expected recognition: 36% within 24 months, 38% in months 25–48 and the rest by month 86."
+    "caveat": "Billed and unbilled committed service revenue, adjusted for service credits, delays and capacity CoreWeave can resell. Excludes lease arrangements. Expected recognition: 36% within 24 months, 38% in months 25–48 and the rest by month 86.",
+    "supporting_passage": "the Company had $132.3 billion of unsatisfied RPO",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "10-Q, Note 2, Revenue: Remaining Performance Obligations, September 30, 2026."
   },
   "NBIS": {
     "value": 38700000000,
@@ -13,7 +16,10 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-12",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-    "caveat": "Deferred and unbilled contracted revenue, all from AI cloud. Excludes terms of one year or less. Unbilled contracts are noncancelable. Timing and performance can change variable consideration. Expected recognition: 40% within 24 months, 40% in months 25–48 and the balance thereafter."
+    "caveat": "Deferred and unbilled contracted revenue, all from AI cloud. Excludes terms of one year or less. Unbilled contracts are noncancelable. Timing and performance can change variable consideration. Expected recognition: 40% within 24 months, 40% in months 25–48 and the balance thereafter.",
+    "supporting_passage": "the amount of unsatisfied RPO was $38.7 billion",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "6-K Exhibit 99.2, notes to condensed consolidated financial statements, Remaining performance obligations, page F-21."
   },
   "IREN": {
     "value": 6347000000,
@@ -21,7 +27,10 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-05",
     "source_url": "https://iren.gcs-web.com/static-files/67ed720a-021d-471a-8d9c-ea109edec817",
-    "caveat": "ASC 606 customer contracts only. Excludes lease revenue and includes $50M of financing on advances. Expected recognition: $1.529B within 12 months, $1.652B in months 13–24 and the balance by month 60. The RPO note gives no portfolio-wide cancellation term."
+    "caveat": "ASC 606 customer contracts only. Excludes lease revenue and includes $50M of financing on advances. Expected recognition: $1.529B within 12 months, $1.652B in months 13–24 and the balance by month 60. The RPO note gives no portfolio-wide cancellation term.",
+    "supporting_passage": "Remaining performance obligations under contracts accounted for under ASC 606 were $6,347 million",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "10-Q, notes to condensed consolidated financial statements, Remaining Performance Obligations, USD millions."
   },
   "WYFI": {
     "value": 728982000,
@@ -29,7 +38,10 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-10",
     "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
-    "caveat": "Cloud and ASC 606 colocation services. Excludes leases, original terms of one year or less and variable amounts wholly allocated to unsatisfied obligations. Expected recognition extends beyond 2030. The RPO note gives no portfolio-wide cancellation term."
+    "caveat": "Cloud and ASC 606 colocation services. Excludes leases, original terms of one year or less and variable amounts wholly allocated to unsatisfied obligations. Expected recognition extends beyond 2030. The RPO note gives no portfolio-wide cancellation term.",
+    "supporting_passage": "$ 728,982",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "10-Q, Note 3, Remaining performance obligation schedule: Total remaining performance obligations row, Total column, USD thousands."
   },
   "SHAZ": {
     "value": 3800000000,
@@ -37,7 +49,10 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
-    "caveat": "Committed customer consideration, billed and unbilled, adjusted for availability credits and delivery delays. Expected recognition: 35% within 24 months, 40% in months 25–48 and 25% in months 49–78."
+    "caveat": "Committed customer consideration, billed and unbilled, adjusted for availability credits and delivery delays. Expected recognition: 35% within 24 months, 40% in months 25–48 and 25% in months 49–78.",
+    "supporting_passage": "the Company had $3.8 billion of unsatisfied RPO",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "10-Q, Note 3, Remaining Performance Obligations, page 10."
   },
   "AGPU": {
     "value": 569338973,
@@ -45,6 +60,9 @@
     "period_label": "Balance at quarter end",
     "published_at": "2026-11-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
-    "caveat": "Contracted compute and storage services. Fixed subscription fees are generally noncancelable and nonrefundable during term. Scheduled recognition runs from Q4 2026 through 2029. This amount overlaps the reported customer advance balance."
+    "caveat": "Contracted compute and storage services. Fixed subscription fees are generally noncancelable and nonrefundable during term. Scheduled recognition runs from Q4 2026 through 2029. This amount overlaps the reported customer advance balance.",
+    "supporting_passage": "the Company had $569.3 million of remaining performance obligations.",
+    "evidence_status": "reviewed_primary",
+    "source_locator": "10-Q, contract liabilities note, RPO recognition schedule following the contract liability reconciliation, total row $569,338,973 in USD."
   }
 }

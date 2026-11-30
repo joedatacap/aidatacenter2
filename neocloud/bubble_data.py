@@ -1,4 +1,5 @@
 """Display-only comparison of compatible, dated issuer observations."""
+from datetime import date
 import json
 from pathlib import Path
 
@@ -56,6 +57,20 @@ def observation(fact, sources, date, label, caveat):
     return None
 
 
+def reviewed_rpo(ticker, record):
+    """Require a dated primary passage before an authored RPO reaches the page."""
+    text_fields = ("supporting_passage", "source_locator", "caveat", "period_label")
+    if (record.get("evidence_status") != "reviewed_primary"
+            or not all(str(record.get(field) or "").strip() for field in text_fields)
+            or not safe_url(record.get("source_url"))
+            or not record["source_url"].startswith("https://")):
+        raise ValueError(f"{ticker} RPO requires reviewed primary-source evidence")
+    if (date.fromisoformat(record["as_of"]) > date.fromisoformat(record["published_at"])
+            or finite(record["value"]) < 0):
+        raise ValueError(f"{ticker} RPO has an invalid value or reporting date")
+    return record
+
+
 def chart_dataset(snapshot):
     """Project the validated Watch snapshot; keep chart-only facts out of research exports."""
     sources = {s["id"]: s for s in snapshot["sources"]}
@@ -92,7 +107,7 @@ def chart_dataset(snapshot):
             as_of = cash.get("as_of") or balance.get("as_of")
             row["cash"] = observation(cash, sources, as_of, "Balance sheet", cash.get("basis", ""))
         if ticker in rpo:
-            row["rpo"] = rpo[ticker]
+            row["rpo"] = reviewed_rpo(ticker, rpo[ticker])
         for key in METRICS:
             if row.get(key) is None:
                 row.pop(key, None)

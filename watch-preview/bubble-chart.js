@@ -181,8 +181,11 @@ function bubbleDetails(row, rows) {
   }
   const cap = row.cap;
   const notes = [[metrics[rows.x].label,row.x.definition || metrics[rows.x].definition,row.x.caveat],[metrics[rows.y].label,row.y.definition || metrics[rows.y].definition,row.y.caveat],['Market cap',[cap.source_excerpt,cap.share_basis].filter(Boolean).join(' '),cap.caveat]];
+  const evidence = [row.x, row.y].filter(obs => obs.supporting_passage).map(obs =>
+    '<p><b>Filing excerpt.</b> <q>' + esc(obs.supporting_passage) + '</q> ' + esc(obs.source_locator || '') + '</p>'
+  ).join('');
   return '<div class="bubble-firm"><strong>' + esc(row.company.ticker) + '</strong><a href="' + esc(profile(row.company)) + '">' + esc(row.company.name) + '</a></div><dl>' + observation('X',rows.x,row.x) + observation('Y',rows.y,row.y) +
-    '<div class="bubble-readout"><dt>Area · Market cap</dt><dd><strong>' + esc(money(cap.value,true)) + '</strong><span>' + sizeObservationDate(cap) + ' · ' + link(cap.source_url, (new URL(cap.source_url).hostname === 'stockanalysis.com' ? 'Stock Analysis ' : 'Source ') + cap.source_date) + '</span>' + (sizeQualification(cap) ? '<span>' + esc(sizeQualification(cap)) + '</span>' : '') + '</dd></div></dl><details class="bubble-notes"><summary>Definitions &amp; caveats</summary>' + notes.map(([label,definition,caveat]) => '<p><b>' + esc(label) + '.</b> ' + esc([definition,caveat].filter(Boolean).join(' ')) + '</p>').join('') + '</details>';
+    '<div class="bubble-readout"><dt>Area · Market cap</dt><dd><strong>' + esc(money(cap.value,true)) + '</strong><span>' + sizeObservationDate(cap) + ' · ' + link(cap.source_url, (new URL(cap.source_url).hostname === 'stockanalysis.com' ? 'Stock Analysis ' : 'Source ') + cap.source_date) + '</span>' + (sizeQualification(cap) ? '<span>' + esc(sizeQualification(cap)) + '</span>' : '') + '</dd></div></dl><details class="bubble-notes"><summary>Definitions &amp; caveats</summary>' + notes.map(([label,definition,caveat]) => '<p><b>' + esc(label) + '.</b> ' + esc([definition,caveat].filter(Boolean).join(' ')) + '</p>').join('') + evidence + '</details>';
 }
 function mountBubbleChart() {
   bubbleObserver?.disconnect();
