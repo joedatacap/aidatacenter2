@@ -2,6 +2,20 @@
 
 The public site is [Neocloud Watch](https://neocloud-watch.gpuchips.chatgpt.site/). GitHub `joedatacap/aidatacenter2` on `main` is the application source. ChatGPT Sites stores the generated static publication in its own source repository on `main`. A GitHub merge runs tests and packaging dry runs. Publication is a separate operation.
 
+## December 1 production releases
+
+The credit pilot shipped first, the independent Axe review followed, and the homepage comparison shipped third. Dates below are Singapore time.
+
+| Sites version | Release and application commit | Published | Sites source and deployment | Public desktop and mobile proof |
+|---|---|---|---|---|
+| 21 | [Credit pilot (#37)](https://github.com/joedatacap/aidatacenter2/pull/37) · [`a0c11d69`](https://github.com/joedatacap/aidatacenter2/commit/a0c11d69316c0e8dabdbef5b780251fecd8c9e19) | Dec 01, 19:19 | `4e3802df68b3616f514c4d99c800cabf58ee7555` · `appgdep_6b0ead2cf4948191b4a5d43305138b3b` | [Production checks and screenshots](https://github.com/joedatacap/aidatacenter2/actions/runs/46635296883) |
+| 22 | [Axe Georgia and equity review (#35)](https://github.com/joedatacap/aidatacenter2/pull/35) · [`0c644924`](https://github.com/joedatacap/aidatacenter2/commit/0c644924aeb2f48f53d5a922e98f651d982c810c) | Dec 01, 19:22 | `0b9f1569ecc8dfbd4e602ec824e28c7c096f1299` · `appgdep_6b0eadeda44081919968c7ee8cfdf2ed` | [Production checks and screenshots](https://github.com/joedatacap/aidatacenter2/actions/runs/46635819436) |
+| 23 | [Homepage default and return coverage (#39)](https://github.com/joedatacap/aidatacenter2/pull/39) · [`376a631a`](https://github.com/joedatacap/aidatacenter2/commit/376a631a1e5b8439822c644b5fbec3efd77814ed) | Dec 01, 19:25 | `2c10bc4c3090d47bdf9d32339afcf3f4369bec02` · `appgdep_6b0eae893ef08191ab543376b9a0e174` | [Production checks and screenshots](https://github.com/joedatacap/aidatacenter2/actions/runs/46636244066) |
+
+The [credit register](https://neocloud-watch.gpuchips.chatgpt.site/research/credit/) distinguishes the marketed Dalton loan, the Lambda commitment, the Georgia seller claim and actual DDTL 5.5 proceeds. The [Axe report](https://neocloud-watch.gpuchips.chatgpt.site/research/agpu/) shows the dated economic share counts, customer power reimbursement, cash hurdles and the seller refinancing sensitivities. The publication notice records the actual release time for prospective scoring.
+
+The [homepage](https://neocloud-watch.gpuchips.chatgpt.site/) opens on quarterly consolidated revenue versus quarterly YoY growth for eight issuers. AGPU has a zero prior-year base. The [nine-company historical returns view](https://neocloud-watch.gpuchips.chatgpt.site/overview/?x=return1m&y=return1w&returns=latest) uses company-specific closing dates from October 19 through November 12. In the same-date November 12 view, 1W covers eight companies, 1M covers six and 3M covers eight. YTD has three. See the [coverage review and sources](BUBBLE_DATA_REVIEW.md).
+
 ## Historical price returns and reported backlog
 
 The November 30 update adds 1W, 1M, 3M and YTD from the October SEC snapshot to the existing chart. The historical default covers NBIS, WULF and WYFI through October 28. Readers can also open CoreWeave’s backlog disclosure or switch to comparable RPO for six companies. [Metric definitions and dates](BUBBLE_DATA_REVIEW.md#price-return-snapshot)
