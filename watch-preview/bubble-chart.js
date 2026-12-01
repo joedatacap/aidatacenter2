@@ -17,6 +17,10 @@ function bubbleAxisPair(x, y) {
     ['growth', defaultPair.y, ...keys].find(key => keys.includes(key) && key !== first);
   return {x:first, y:second};
 }
+function bubbleObservation(company, key) {
+  if (state.returns === 'latest' && bubbleData().metrics[key]?.kind === 'return') return company.latest_returns?.[key];
+  return company[key];
+}
 function bubbleRows() {
   const inputs = bubbleData();
   const {x, y} = bubbleAxisPair(state.x, state.y);
@@ -32,13 +36,15 @@ function bubbleRows() {
     const reasons = [];
     if (capProblem) reasons.push('market cap: ' + capProblem);
     for (const metric of [x, y]) {
-      if (!Number.isFinite(fields[metric]?.value)) {
-        reasons.push(inputs.metrics[metric].label + (fields.missing?.[metric] ? ': ' + fields.missing[metric] : ' unavailable'));
+      if (!Number.isFinite(bubbleObservation(fields, metric)?.value)) {
+        const latest = state.returns === 'latest' && inputs.metrics[metric].kind === 'return';
+        const why = latest ? 'No verified start and end closes on the same share basis for this window.' : fields.missing?.[metric];
+        reasons.push(inputs.metrics[metric].label + (why ? ': ' + why : ' unavailable'));
       }
     }
     if (!selected.has(ticker)) reasons.push('outside the selected peers or filters');
     if (reasons.length) excluded.push({ticker, reason:reasons.join(' · ')});
-    else plotted.push({company, cap, x:fields[x], y:fields[y]});
+    else plotted.push({company, cap, x:bubbleObservation(fields,x), y:bubbleObservation(fields,y)});
   }
   plotted.sort((a,b) => b.cap.value - a.cap.value);
   return {x, y, plotted, excluded, maxCap};
@@ -73,6 +79,13 @@ function bubbleChart() {
   if (Object.keys(metrics).length < 2) return '';
   const rows = bubbleRows();
   const optionLabels = {growth:'YoY growth', cash:'Cash & equivalents', rpo:'RPO', revenue:'Revenue'};
+  const peers = Object.values(inputs.companies);
+  for (const [key, metric] of Object.entries(metrics)) {
+    if (metric.kind === 'return') {
+      const covered = peers.filter(peer => Number.isFinite(bubbleObservation(peer,key)?.value)).length;
+      optionLabels[key] = `${metric.label} (${covered}/${peers.length})`;
+    }
+  }
   function selector(id, value, other) {
     const options = Object.entries(metrics).map(([key, metric]) =>
       `<option value="${esc(key)}" ${key === value ? 'selected' : ''} ${key === other ? 'disabled' : ''}>${esc(optionLabels[key] || metric.label)}</option>`
@@ -81,6 +94,23 @@ function bubbleChart() {
   }
   const count = rows.plotted.length;
   const returnAxis = [metrics[rows.x], metrics[rows.y]].find(metric => metric.kind === 'return');
+  let returnPeriod = '';
+  if (returnAxis) {
+    const latest = state.returns === 'latest';
+    const ends = rows.plotted.map(row => metrics[rows.x].kind === 'return' ? row.x.as_of : row.y.as_of).sort();
+    let period = 'US close · ' + esc(returnAxis.as_of);
+    if (latest) {
+      period = ends.length ? 'Return end dates by company · ' + esc(ends[0]) +
+        (ends[0] === ends.at(-1) ? '' : ' to ' + esc(ends.at(-1))) : 'Company-specific US closes';
+    }
+    returnPeriod = `<div class="bubble-period">
+      <label>Return periods <select id="bubble-closes">
+        <option value="same" ${latest ? '' : 'selected'}>Same closing date</option>
+        <option value="latest" ${latest ? 'selected' : ''}>Latest complete 1W/1M/3M per company</option>
+      </select></label>
+      <span>${period} · <a data-app href="${esc(href('markets'))}">Current 1W and 1M in TradingView</a></span>
+    </div>`;
+  }
   const title = returnAxis ? 'Peer scatterplot' : 'Peer fundamentals scatterplot';
   const exclusions = rows.excluded.length ? `<details id="bubble-exclusions">
     <summary>Excluded companies (${rows.excluded.length})</summary>
@@ -92,7 +122,7 @@ function bubbleChart() {
     '<p class="bubble-empty">No companies to plot for this pair and peer selection. Check the missing fields below or broaden the peer filters.</p>';
   return `<section id="bubble-chart" aria-labelledby="bubble-heading">
     <div class="bubble-head"><div><h2 id="bubble-heading">${title}</h2>
-      <p id="bubble-count">${count} of 9 companies plotted</p>${returnAxis ? `<p class="bubble-period">Historical price returns through <strong>${esc(returnAxis.as_of)}</strong> · US close · <a data-app href="${esc(href('markets'))}">Latest TradingView comparison</a></p>` : ''}</div>
+      <p id="bubble-count">${count} of 9 companies plotted</p>${returnPeriod}</div>
       <div class="bubble-controls">${selector('x', rows.x, rows.y)}
         <button id="bubble-swap" type="button" title="Swap axes" aria-label="Swap axes">⇄</button>
         ${selector('y', rows.y, rows.x)}
@@ -207,6 +237,10 @@ function mountBubbleChart() {
   $('bubble-x').addEventListener('change', e => change(e.target.value,rows.y,'bubble-x'));
   $('bubble-y').addEventListener('change', e => change(rows.x,e.target.value,'bubble-y'));
   $('bubble-swap').addEventListener('click', () => change(rows.y,rows.x,'bubble-swap'));
+  $('bubble-closes')?.addEventListener('change', e => {
+    navigate('overview', {returns:e.target.value});
+    $('bubble-closes')?.focus({preventScroll:true});
+  });
   if (!rows.plotted.length) return;
   function select(ticker, force=false) {
     const row = rows.plotted.find(r => r.company.ticker === ticker);

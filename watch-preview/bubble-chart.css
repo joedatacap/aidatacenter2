@@ -99,7 +99,9 @@
   .bubble-controls select { font-size: 12px; }
 }
 
-.bubble-period { margin: 3px 0 0; font-size: 13px; color: #415a54; }
+.bubble-period { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; margin: 5px 0 0; font-size: 13px; color: #415a54; }
 .bubble-sign-key i { width: 8px; height: 8px; border-radius: 50%; }
 .bubble-sign-key .gain { background: #36895f; }
 .bubble-sign-key .loss { background: #bb675c; }
+
+.bubble-period select { max-width: 100%; font: inherit; color: var(--ink); padding: 4px; }

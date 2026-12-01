@@ -5,8 +5,7 @@ from scripts.build_neocloud_watch import load_snapshot
 
 import pytest
 
-from neocloud import bubble_data
-from neocloud.bubble_data import PRICE_FILE, RPO_FILE, chart_dataset, reviewed_rpo
+from neocloud.bubble_data import LATEST_PRICE_FILE, PRICE_FILE, RPO_FILE, chart_dataset, reviewed_rpo
 
 
 def test_every_rpo_has_reviewed_primary_evidence():
@@ -39,16 +38,23 @@ def test_chart_returns_reconcile_to_both_dated_prices():
             assert obs["reviewed_at"] == source["reviewed_at"]
 
 
-def test_default_falls_back_if_return_windows_have_too_few_common_issuers(tmp_path, monkeypatch):
-    source = json.loads(PRICE_FILE.read_text())
-    week = source["windows"]["return1w"]["start"]
-    month = source["windows"]["return1m"]["start"]
-    paired = [prices for prices in source["companies"].values()
-              if {week, month, source["end"]} <= prices.keys()]
-    for prices in paired[2:]:
-        del prices[week]
-    file = tmp_path / "sparse_prices.json"
-    file.write_text(json.dumps(source))
-    monkeypatch.setattr(bubble_data, "PRICE_FILE", file)
+def test_default_uses_quarterly_revenue_and_growth():
     chart = chart_dataset(load_snapshot())
     assert chart["default_axes"] == {"x": "revenue", "y": "growth"}
+    assert {"return1w", "return1m", "return3m"} <= chart["metrics"].keys()
+
+def test_latest_issuer_returns_reconcile_to_shared_close():
+    source = json.loads(LATEST_PRICE_FILE.read_text())
+    chart = chart_dataset(load_snapshot())
+    for ticker, company in chart["companies"].items():
+        raw = source["companies"][ticker]
+        records = company["latest_returns"]
+        assert {"return1w", "return1m", "return3m"} <= records.keys()
+        assert raw["windows"].keys() == records.keys()
+        for key, window in raw["windows"].items():
+            obs = records[key]
+            assert obs["value"] == pytest.approx((raw["end_close"] / window["start_close"] - 1) * 100, abs=0.0001)
+            assert (obs["prior_as_of"], obs["as_of"]) == (window["start"], raw["end"])
+            assert obs["source_url"] == source["archives"][raw["archive"]]["url"]
+            assert obs["start_source_url"] == source["archives"][window["archive"]]["url"]
+            assert window["sessions"] == {"return1w":5, "return1m":21, "return3m":63, "returnytd":None}[key]
