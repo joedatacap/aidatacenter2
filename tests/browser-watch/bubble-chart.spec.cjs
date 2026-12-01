@@ -47,16 +47,18 @@ function fixture(page, transform, id = 'bubble-data') {
   });
 }
 
-test('best supported default, cohort count, native comparison and chart screenshots', async ({page}, info) => {
+test('revenue versus growth default, cohort count, native comparison and chart screenshots', async ({page}, info) => {
   await page.goto('/');
   const catalog = await stored(page, 'bubble-data');
-  const pairedReturns = Object.values(catalog.companies).filter(row =>
-    Number.isFinite(row.return1m?.value) && Number.isFinite(row.return1w?.value));
-  const defaults = pairedReturns.length >= 3 ? ['return1m','return1w'] : ['revenue','growth'];
-  await expect(xAxis(page)).toHaveValue(defaults[0]);
-  await expect(yAxis(page)).toHaveValue(defaults[1]);
+  await expect(xAxis(page)).toHaveValue('revenue');
+  await expect(yAxis(page)).toHaveValue('growth');
+  const peers = Object.values(catalog.companies);
+  for (const [key, metric] of Object.entries(catalog.metrics).filter(([,m]) => m.kind === 'return')) {
+    const count = peers.filter(peer => Number.isFinite(peer[key]?.value)).length;
+    await expect(xAxis(page).locator('option[value="' + key + '"]')).toHaveText(`${metric.label} (${count}/${peers.length})`);
+  }
   const points = await plotted(page);
-  expect(points.length).toBeGreaterThanOrEqual(3);
+  expect(points.length).toEqual(peers.filter(peer => Number.isFinite(peer.revenue?.value) && Number.isFinite(peer.growth?.value)).length);
   await expect(chart(page).locator('#bubble-count')).toContainText(points.length + ' of 9 companies plotted');
   await expect(chart(page)).toContainText(/market cap/i);
   await expect(chart(page)).toContainText(/return/i);
@@ -199,6 +201,10 @@ test('details work with a pointer, touch, keyboard and company links', async ({p
 });
 
 test('shareable axis and peer choices survive navigation, reload and invalid pairs', async ({page}) => {
+  await page.goto('/overview/?x=return1m&y=return1w');
+  await expect(xAxis(page)).toHaveValue('return1m');
+  await expect(yAxis(page)).toHaveValue('return1w');
+  await expect(chart(page).getByRole('link',{name:'Current 1W and 1M in TradingView'})).toHaveAttribute('href', /markets\//);
   // This exact link was published in V1, where revenue was the implicit X axis.
   await page.goto('/overview/?y=cash');
   await expect(xAxis(page)).toHaveValue('revenue');
@@ -235,6 +241,37 @@ test('shareable axis and peer choices survive navigation, reload and invalid pai
   await page.goto('/overview/?q=not-a-company');
   await expect(marks(page)).toHaveCount(0);
   await expect(chart(page)).toContainText(/no |0 of 9/i);
+});
+
+test('per-company closing dates preserve complete matched horizons and shareable selections', async ({page}) => {
+  await page.goto('/overview/?x=return1w&y=return1m');
+  const catalog = await stored(page,'bubble-data');
+  const closes = chart(page).getByRole('combobox',{name:'Return periods'});
+  await expect(closes).toHaveValue('same');
+  await closes.selectOption('latest');
+  await page.reload();
+  await expect(closes).toHaveValue('latest');
+  const specs = ['return1w','return1m','return3m'];
+  for (const x of specs) {
+    for (const y of specs.filter(key => key !== x)) {
+      await page.goto('/overview/?returns=latest&x=' + x + '&y=' + y);
+      await expect(marks(page)).toHaveCount(9);
+      const dates = Object.values(catalog.companies).map(row => row.latest_returns[x].as_of).sort();
+      await expect(chart(page).locator('.bubble-period')).toContainText(dates[0] + ' to ' + dates.at(-1));
+    }
+  }
+  await page.goto('/overview/?returns=latest&x=return1m&y=return3m&peers=crwv');
+  const detail = chart(page).locator('#bubble-detail');
+  const selected = catalog.companies.CRWV.latest_returns;
+  for (const key of ['return1m','return3m']) {
+    await expect(detail).toContainText(selected[key].prior_as_of);
+    await expect(detail.getByRole('link',{name:selected[key].as_of}).first()).toHaveAttribute('href',selected[key].source_url);
+  }
+  await closes.selectOption('same');
+  expect(new URL(page.url()).searchParams.get('peers')).toBe('crwv');
+  expect(new URL(page.url()).searchParams.has('returns')).toBe(false);
+  await page.goto('/overview/?returns=unknown&x=return1m&y=return1w');
+  await expect(closes).toHaveValue('same');
 });
 
 test('labels fit the plot and do not collide at narrow mobile through desktop widths', async ({page}) => {

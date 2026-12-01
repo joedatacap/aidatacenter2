@@ -1,12 +1,12 @@
 # Bubble chart V1 data review
 
-Reviewed November 30, 2026. The historical 1M versus 1W price-return default plots three of the nine focus companies. Quarterly revenue versus YoY growth covers eight and revenue versus cash covers nine. The observations use issuer financial statements and the dated capitalization observations already displayed on the website. A selection may combine a quarter, a balance-sheet date and a later intraday market-cap date.
+The December 1 homepage default plots quarterly consolidated revenue versus year-over-year quarterly revenue growth for eight of the nine focus companies. Revenue versus cash covers all nine. Price returns remain available on either axis. Each return option shows its coverage across the nine-company cohort; the plot count reflects the intersection of both axes and the selected peers. The observations use issuer financial statements and the dated capitalization observations already displayed on the website. A selection may combine a quarter, a balance-sheet date and a later intraday market-cap date.
 
 ## Candidate coverage
 
 | Candidate | Usable coverage | Definition and public use | Decision |
 |---|---:|---|---|
-| 1W, 1M, 3M and YTD price returns | 5, 3, 5 and 3 of 9 | Dated USD closing-price fields in SEC settlement archives. Excludes dividends and requires matching ordinary-share identifiers and verified split basis. | Enable all four. The 1M versus 1W default covers NBIS, WULF and WYFI through October 28. |
+| 1W, 1M, 3M and YTD price returns | Common date: 8, 6, 8 and 3 of 9. Latest complete per company: 9, 9, 9 and 3. | Dated USD closing-price fields in SEC settlement archives. Excludes dividends and requires matching ordinary-share identifiers and verified split basis. | Show all four. The closing-date selector switches between the November 12 snapshot and company-specific dates. |
 | Quarterly revenue | 9/9 | Issuer-reported consolidated GAAP revenue, in USD, for three actual fiscal months. Continuing businesses follow the issuer’s presentation. | Enable. Dates, fiscal labels and changing business mix accompany each observation. |
 | Quarterly revenue growth YoY | 8/9 | Percentage change from the prior-year fiscal quarter using the current issuer presentation. The validated Watch calculation checks scope, currency, basis and period length. | Enable. AGPU has a zero prior-year continuing-operations denominator. |
 | Cash and cash equivalents | 9/9 | USD closing balance, excluding separately reported restricted cash, investments and digital assets. Hut 8 labels its unrestricted line “Cash.” | Enable. The observation carries its balance-sheet date. This compares consolidated balances and makes no claim about parent access. |
@@ -18,14 +18,16 @@ The chart presents selected facts, calculated growth, issuer links and original 
 
 ## Price return snapshot
 
-The last SEC archive listed at review on November 30 was October 2026, second half. Its price field gives the previous trading session’s close when available. October 28 was the latest common end with at least three peers on both default axes. Prices published later by TradingView remain accessible in its own widget. The SEC permits public redistribution under its website dissemination policy. The dates below refer to completed US trading sessions. Exact market-data publication times are unknown. [SEC file index, schedule and price definition](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data) · [SEC public use policy](https://www.sec.gov/about/privacy-information) · [Observations, settlement dates, archive checksums and split reviews](../neocloud/data/bubble_prices.json)
+The December 1 review uses the November first-half SEC archive. Its price field gives the previous trading session’s close when available. The same-date comparison uses November 12, 2026 for every company. TradingView’s widget displays more recent market performance separately. Exact archive publication times are unknown. [SEC file index and price definition](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data) · [SEC public use policy](https://www.sec.gov/about/privacy-information) · [Same-date observations and archive checksums](../neocloud/data/bubble_prices.json)
 
-| Window | Start | End | Companies with both closes |
+| Window | Start | End | Coverage at common close |
 | --- | --- | --- | --- |
-| 1W (5 sessions) | Oct 21, 2026 | Oct 28, 2026 | AGPU, IREN, NBIS, WULF, WYFI |
-| 1M (21 sessions) | Sep 29, 2026 | Oct 28, 2026 | NBIS, WULF, WYFI |
-| 3M (63 sessions) | Jul 30, 2026 | Oct 28, 2026 | APLD, IREN, NBIS, WULF, WYFI |
-| YTD | Dec 31, 2025 | Oct 28, 2026 | AGPU, APLD, WULF |
+| 1W (5 sessions) | Nov 5, 2026 | Nov 12, 2026 | 8 of 9. SHAZ lacks the starting close. |
+| 1M (21 sessions) | Oct 14, 2026 | Nov 12, 2026 | 6 of 9. CRWV, NBIS and AGPU lack the starting close. |
+| 3M (63 sessions) | Aug 14, 2026 | Nov 12, 2026 | 8 of 9. AGPU lacks the starting close. |
+| YTD | Dec 31, 2025 | Nov 12, 2026 | AGPU, APLD and WULF have both closes. |
+
+**Latest complete per company** compares all nine on any pair of 1W, 1M and 3M returns. For a given issuer, all three measures share the latest reviewed endpoint with exact 5-, 21- and 63-session lookbacks. CRWV ends October 19, SHAZ October 21, NBIS November 4, AGPU November 11, and APLD, HUT, IREN, WULF and WYFI November 12. YTD uses the same company-specific close where a prior-year close is available. The chart labels the range and shows individual dates in the detail and data table. [Per-company endpoints and sources](../neocloud/data/bubble_return_fallbacks.json)
 
 Each return equals 100 × (end close / starting close − 1). All included windows have a verified split factor of one. No dividends are included. A missing settlement row leaves the close missing and never means a flat return. No trading or short-selling signal is inferred from settlement coverage. The chart links both endpoint archives. The November 23 market-cap snapshot has its own date.
 

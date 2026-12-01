@@ -73,7 +73,39 @@ def reviewed_rpo(ticker, record):
 
 
 PRICE_FILE = RPO_FILE.with_name("bubble_prices.json")
+LATEST_PRICE_FILE = RPO_FILE.with_name("bubble_return_fallbacks.json")
 RETURN_WINDOWS = {"return1w": "1W", "return1m": "1M", "return3m": "3M", "returnytd": "YTD"}
+
+
+def price_return(start, end, start_close, end_close, start_url, end_url, reviewed_at):
+    first, last = Decimal(str(start_close)), Decimal(str(end_close))
+    if min(first, last) <= 0 or date.fromisoformat(start) >= date.fromisoformat(end):
+        raise ValueError(f"Invalid reference closes for {start} to {end}")
+    return {
+        "value": float(round((last / first - 1) * 100, 4)), "as_of": end, "prior_as_of": start,
+        "start_source_url": start_url, "source_url": end_url, "reviewed_at": reviewed_at,
+        "period_label": f"{start} to {end}",
+        "caveat": f"USD reference closes: ${first:.2f} to ${last:.2f}. Checked {reviewed_at}. The SEC archive can differ from other closing-price sources.",
+    }
+
+
+def latest_price_returns(ticker, prices):
+    """Keep all horizons for one issuer anchored to a single reviewed close."""
+    issuer = prices["companies"].get(ticker)
+    if not issuer:
+        return {}
+    if not issuer.get("security_id") or issuer.get("factor_in_windows") != 1 or not safe_url(issuer.get("split_review_url")):
+        raise ValueError(f"Missing verified share basis for {ticker} closing prices")
+    records = {}
+    for key, window in issuer["windows"].items():
+        if window.get("security_id") != issuer["security_id"]:
+            raise ValueError(f"Mismatched security for {ticker} {key}")
+        records[key] = price_return(
+            window["start"], issuer["end"], window["start_close"], issuer["end_close"],
+            prices["archives"][window["archive"]]["url"], prices["archives"][issuer["archive"]]["url"],
+            prices["reviewed_at"],
+        )
+    return records
 
 
 def add_price_returns(row, ticker, prices):
@@ -91,17 +123,13 @@ def add_price_returns(row, ticker, prices):
         if not security.get(end) or security[end] != security.get(start) or split.get("factor_in_windows") != 1:
             row["missing"][key] = "A comparable split-adjusted share basis was not verified."
             continue
-        first, last = (Decimal(str(quotes[day])) for day in (start, end))
-        if min(first, last) <= 0 or start >= end:
-            raise ValueError(f"Invalid reference closes for {ticker} {key}")
-        def archive_url(day):
-            return prices["archives"][prices["settlements"][day]["archive"]]["url"]
-        row[key] = {
-            "value": float(round((last / first - 1) * 100, 4)), "as_of": end, "prior_as_of": start,
-            "start_source_url": archive_url(start), "source_url": archive_url(end),
-            "reviewed_at": prices["reviewed_at"], "period_label": f"{start} to {end}",
-            "caveat": f"USD reference closes: ${first:.2f} to ${last:.2f}. Checked {prices['reviewed_at']}. The SEC archive can differ from other closing-price sources.",
-        }
+        archives = prices["archives"]
+        settlements = prices["settlements"]
+        row[key] = price_return(
+            start, end, quotes[start], quotes[end],
+            archives[settlements[start]["archive"]]["url"], archives[settlements[end]["archive"]]["url"],
+            prices["reviewed_at"],
+        )
 
 
 def chart_dataset(snapshot):
@@ -109,6 +137,7 @@ def chart_dataset(snapshot):
     sources = {s["id"]: s for s in snapshot["sources"]}
     rpo = json.loads(RPO_FILE.read_text())
     prices = json.loads(PRICE_FILE.read_text())
+    per_company = json.loads(LATEST_PRICE_FILE.read_text())
     catalog = dict(METRICS)
     for key, window in prices["windows"].items():
         sessions = window["sessions"]
@@ -149,13 +178,13 @@ def chart_dataset(snapshot):
         if ticker in rpo:
             row["rpo"] = reviewed_rpo(ticker, rpo[ticker])
         add_price_returns(row, ticker, prices)
+        row["latest_returns"] = latest_price_returns(ticker, per_company)
         for key in catalog:
             if row.get(key) is None:
                 row.pop(key, None)
                 row["missing"].setdefault(key, f"No comparable {catalog[key]['label'].lower()} observation reviewed.")
-    paired = sum("return1m" in row and "return1w" in row for row in companies.values())
     return {
         "companies": companies,
         "metrics": {key: meta for key, meta in catalog.items() if sum(key in row for row in companies.values()) >= 3},
-        "default_axes": {"x": "return1m", "y": "return1w"} if paired >= 3 else {"x": "revenue", "y": "growth"},
+        "default_axes": {"x": "revenue", "y": "growth"},
     }

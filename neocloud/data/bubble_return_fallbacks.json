@@ -1,0 +1,390 @@
+{
+  "reviewed_at": "2026-12-01",
+  "source_url": "https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data",
+  "rights_url": "https://www.sec.gov/about/privacy-information",
+  "calendar_url": "https://www.nyse.com/trade/hours-calendars",
+  "method": "Latest end for each stock on or after October 1, 2026 with complete 5-, 21- and 63-session windows in the reviewed SEC files. Search dates backwards without regard to price movement. Both axes use the same end for a given stock. Share identifiers match throughout and no split occurred inside an included window. Cash distributions excluded. YTD requires its own verified starting observation.",
+  "archives": {
+    "202610b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202610b.zip",
+      "sha256": "d54748d8ecba8c56c3caf41e8d0cd9cc1886275dff7a9dbd9b1c4da87cf56178",
+      "verified_available_on": "2026-12-01"
+    },
+    "202610a": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202610a.zip",
+      "sha256": "002b2bf3695ca52362281a3dfb90e45c6c5191358afe7d18eae172da1db67676",
+      "verified_available_on": "2026-12-01"
+    },
+    "202609b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202609b.zip",
+      "sha256": "a89615d5b7fe1e8dd0fc2872406467ac71e499f0d8216ef9c0afb8cc98bdd99e",
+      "verified_available_on": "2026-12-01"
+    },
+    "202607b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202607b.zip",
+      "sha256": "dc7d52c6eaf5c3cd18cbd8f6700ed1c8f9311a2a5d2c710b74f2a697384fbdea",
+      "verified_available_on": "2026-12-01"
+    },
+    "202611a": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611a.zip",
+      "sha256": "0f85828077ec7fe98c32c945112d28cfc50ce6bdd045d95b2129256c62740d77",
+      "verified_available_on": "2026-12-01"
+    },
+    "202608a": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202608a.zip",
+      "sha256": "7eac7eb87278af473d8ba63387da2bb1ce22432261589d732c54e2c54640fefa",
+      "verified_available_on": "2026-12-01"
+    },
+    "202608b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202608b.zip",
+      "sha256": "0c90519d0d0e959b86331c5fe546cefa027c8a17998111270001b0ee61bbf203",
+      "verified_available_on": "2026-12-01"
+    },
+    "202601a": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202601a.zip",
+      "sha256": "46c6a68d02a98a48ec1bf81b7ceede02703f80806e224a69c589bba336eaebb8",
+      "verified_available_on": "2026-12-01"
+    }
+  },
+  "companies": {
+    "CRWV": {
+      "end": "2026-10-19",
+      "end_close": 61.12,
+      "end_settlement": "2026-10-20",
+      "archive": "202610b",
+      "security_id": "21873S108",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/crwv/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-10-12",
+          "start_close": 80.26,
+          "start_settlement": "2026-10-13",
+          "archive": "202610a",
+          "sessions": 5,
+          "security_id": "21873S108"
+        },
+        "return1m": {
+          "start": "2026-09-18",
+          "start_close": 81.36,
+          "start_settlement": "2026-09-21",
+          "archive": "202609b",
+          "sessions": 21,
+          "security_id": "21873S108"
+        },
+        "return3m": {
+          "start": "2026-07-21",
+          "start_close": 79.58,
+          "start_settlement": "2026-07-22",
+          "archive": "202607b",
+          "sessions": 63,
+          "security_id": "21873S108"
+        }
+      }
+    },
+    "NBIS": {
+      "end": "2026-11-04",
+      "end_close": 141.52,
+      "end_settlement": "2026-11-05",
+      "archive": "202611a",
+      "security_id": "N97284108",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/nbis/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-10-28",
+          "start_close": 182.34,
+          "start_settlement": "2026-10-29",
+          "archive": "202610b",
+          "sessions": 5,
+          "security_id": "N97284108"
+        },
+        "return1m": {
+          "start": "2026-10-06",
+          "start_close": 249.87,
+          "start_settlement": "2026-10-07",
+          "archive": "202610a",
+          "sessions": 21,
+          "security_id": "N97284108"
+        },
+        "return3m": {
+          "start": "2026-08-06",
+          "start_close": 189.88,
+          "start_settlement": "2026-08-07",
+          "archive": "202608a",
+          "sessions": 63,
+          "security_id": "N97284108"
+        }
+      }
+    },
+    "IREN": {
+      "end": "2026-11-12",
+      "end_close": 19.48,
+      "end_settlement": "2026-11-13",
+      "archive": "202611a",
+      "security_id": "Q4982L109",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/iren/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-05",
+          "start_close": 18.03,
+          "start_settlement": "2026-11-06",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "Q4982L109"
+        },
+        "return1m": {
+          "start": "2026-10-14",
+          "start_close": 30.56,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 21,
+          "security_id": "Q4982L109"
+        },
+        "return3m": {
+          "start": "2026-08-14",
+          "start_close": 44.06,
+          "start_settlement": "2026-08-17",
+          "archive": "202608b",
+          "sessions": 63,
+          "security_id": "Q4982L109"
+        }
+      }
+    },
+    "APLD": {
+      "end": "2026-11-12",
+      "end_close": 16.95,
+      "end_settlement": "2026-11-13",
+      "archive": "202611a",
+      "security_id": "038169207",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/apld/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-05",
+          "start_close": 14.17,
+          "start_settlement": "2026-11-06",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "038169207"
+        },
+        "return1m": {
+          "start": "2026-10-14",
+          "start_close": 20.33,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 21,
+          "security_id": "038169207"
+        },
+        "return3m": {
+          "start": "2026-08-14",
+          "start_close": 31.2,
+          "start_settlement": "2026-08-17",
+          "archive": "202608b",
+          "sessions": 63,
+          "security_id": "038169207"
+        },
+        "returnytd": {
+          "start": "2025-12-31",
+          "start_close": 24.52,
+          "start_settlement": "2026-01-02",
+          "archive": "202601a",
+          "sessions": null,
+          "security_id": "038169207"
+        }
+      }
+    },
+    "HUT": {
+      "end": "2026-11-12",
+      "end_close": 61.98,
+      "end_settlement": "2026-11-13",
+      "archive": "202611a",
+      "security_id": "44812J104",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/hut/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-05",
+          "start_close": 45.95,
+          "start_settlement": "2026-11-06",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "44812J104"
+        },
+        "return1m": {
+          "start": "2026-10-14",
+          "start_close": 74.87,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 21,
+          "security_id": "44812J104"
+        },
+        "return3m": {
+          "start": "2026-08-14",
+          "start_close": 85.44,
+          "start_settlement": "2026-08-17",
+          "archive": "202608b",
+          "sessions": 63,
+          "security_id": "44812J104"
+        }
+      }
+    },
+    "WULF": {
+      "end": "2026-11-12",
+      "end_close": 13.04,
+      "end_settlement": "2026-11-13",
+      "archive": "202611a",
+      "security_id": "88080T104",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/wulf/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-05",
+          "start_close": 10.08,
+          "start_settlement": "2026-11-06",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "88080T104"
+        },
+        "return1m": {
+          "start": "2026-10-14",
+          "start_close": 11.54,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 21,
+          "security_id": "88080T104"
+        },
+        "return3m": {
+          "start": "2026-08-14",
+          "start_close": 17.38,
+          "start_settlement": "2026-08-17",
+          "archive": "202608b",
+          "sessions": 63,
+          "security_id": "88080T104"
+        },
+        "returnytd": {
+          "start": "2025-12-31",
+          "start_close": 11.49,
+          "start_settlement": "2026-01-02",
+          "archive": "202601a",
+          "sessions": null,
+          "security_id": "88080T104"
+        }
+      }
+    },
+    "WYFI": {
+      "end": "2026-11-12",
+      "end_close": 10.34,
+      "end_settlement": "2026-11-13",
+      "archive": "202611a",
+      "security_id": "G96115103",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-05",
+          "start_close": 7.8,
+          "start_settlement": "2026-11-06",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "G96115103"
+        },
+        "return1m": {
+          "start": "2026-10-14",
+          "start_close": 12.73,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 21,
+          "security_id": "G96115103"
+        },
+        "return3m": {
+          "start": "2026-08-14",
+          "start_close": 29.52,
+          "start_settlement": "2026-08-17",
+          "archive": "202608b",
+          "sessions": 63,
+          "security_id": "G96115103"
+        }
+      }
+    },
+    "SHAZ": {
+      "end": "2026-10-21",
+      "end_close": 28.0,
+      "end_settlement": "2026-10-22",
+      "archive": "202610b",
+      "security_id": "778920306",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/shaz/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-10-14",
+          "start_close": 31.0,
+          "start_settlement": "2026-10-15",
+          "archive": "202610b",
+          "sessions": 5,
+          "security_id": "778920306"
+        },
+        "return1m": {
+          "start": "2026-09-22",
+          "start_close": 63.21,
+          "start_settlement": "2026-09-23",
+          "archive": "202609b",
+          "sessions": 21,
+          "security_id": "778920306"
+        },
+        "return3m": {
+          "start": "2026-07-23",
+          "start_close": 70.18,
+          "start_settlement": "2026-07-24",
+          "archive": "202607b",
+          "sessions": 63,
+          "security_id": "778920306"
+        }
+      }
+    },
+    "AGPU": {
+      "end": "2026-11-11",
+      "end_close": 8.84,
+      "end_settlement": "2026-11-12",
+      "archive": "202611a",
+      "security_id": "74039M408",
+      "factor_in_windows": 1,
+      "split_review_url": "https://stockanalysis.com/stocks/agpu/statistics/",
+      "windows": {
+        "return1w": {
+          "start": "2026-11-04",
+          "start_close": 7.44,
+          "start_settlement": "2026-11-05",
+          "archive": "202611a",
+          "sessions": 5,
+          "security_id": "74039M408"
+        },
+        "return1m": {
+          "start": "2026-10-13",
+          "start_close": 9.66,
+          "start_settlement": "2026-10-14",
+          "archive": "202610a",
+          "sessions": 21,
+          "security_id": "74039M408"
+        },
+        "return3m": {
+          "start": "2026-08-13",
+          "start_close": 8.35,
+          "start_settlement": "2026-08-14",
+          "archive": "202608a",
+          "sessions": 63,
+          "security_id": "74039M408"
+        },
+        "returnytd": {
+          "start": "2025-12-31",
+          "start_close": 7.15,
+          "start_settlement": "2026-01-02",
+          "archive": "202601a",
+          "sessions": null,
+          "security_id": "74039M408"
+        }
+      }
+    }
+  }
+}

@@ -444,13 +444,20 @@ async function main() {
         assert.deepEqual(catalog, JSON.parse(sourceCatalog[1]), 'Served chart inputs match the accepted filing observations');
         const tickersFor = (x,y) => SYMBOLS.map(symbol => symbol.split(':')[1]).filter(ticker =>
           [x,y].every(metric => Number.isFinite(catalog.companies[ticker]?.[metric]?.value)));
-        const defaults = tickersFor('return1m','return1w').length >= 3 ? ['return1m','return1w'] : ['revenue','growth'];
+        const defaults = ['revenue','growth'];
         assert.equal(await chart.locator('#bubble-x').inputValue(), defaults[0]);
         assert.equal(await chart.locator('#bubble-y').inputValue(), defaults[1]);
         const renderedTickers = () => chart.locator('[data-bubble-ticker]').evaluateAll(nodes => nodes.map(n => n.dataset.bubbleTicker).sort());
         assert.deepEqual(await renderedTickers(), tickersFor(...defaults).sort());
         await chart.locator('.bubble-plot').waitFor();
         await chart.screenshot({path:path.join(OUTPUT,device.name+'-bubble-chart.png')});
+        await chart.locator('#bubble-x').selectOption('return1m');
+        await chart.locator('#bubble-y').selectOption('return1w');
+        assert.deepEqual(await renderedTickers(), tickersFor('return1m','return1w').sort());
+        await chart.locator('#bubble-closes').selectOption('latest');
+        assert.equal(new URL(page.url()).searchParams.get('returns'),'latest');
+        assert.deepEqual(await renderedTickers(), SYMBOLS.map(s => s.split(':')[1]).sort());
+        await chart.screenshot({path:path.join(OUTPUT,device.name+'-all-peer-returns.png')});
         await chart.locator('#bubble-x').selectOption('revenue');
         await chart.locator('#bubble-y').selectOption('cash');
         assert.equal(new URL(page.url()).searchParams.get('y'),'cash');
