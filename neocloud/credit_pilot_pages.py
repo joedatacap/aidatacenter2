@@ -17,7 +17,7 @@ CSS = """
 .cp-status{display:inline-block;padding:4px 8px;font-size:.8rem;background:#e7eee4;border:1px solid #bdcbbb;border-radius:3px}
 .cp-proposed{background:#f6eee0;border-color:#e2cfaa}
 .cp-unknown{color:var(--muted)}
-.cp-amounts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0}
+.cp-amounts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0}
 .cp-amounts>div{background:#f3f6ef;padding:11px;min-width:0}
 .cp-amounts small{display:block;font-size:.76rem;color:var(--muted)}
 .cp-amounts strong{display:block;font-size:1.05rem;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
@@ -62,6 +62,7 @@ STATUSES = {
     "documented_draw": "Documented draw",
     "conditional_commitment": "Conditional commitment",
     "proposed": "Proposed",
+    "in_syndication": "In syndication",
     "reviewed_no_documented_draw": "Reviewed; no documented draw",
     "seller_claim": "Seller claim",
 }
@@ -73,6 +74,7 @@ BALANCES = (
 )
 STAGES = (
     ("proposed_usd_m", "Proposed"),
+    ("marketed_usd_m", "Marketed"),
     ("committed_usd_m", "Committed"),
     ("drawn_usd_m", "Documented drawn"),
     ("seller_claim_usd_m", "Seller claim"),
@@ -175,7 +177,7 @@ def stage_amounts(record):
 
 def status(record):
     state = record.get("projection", {}).get("status")
-    return '<span class="cp-status' + (" cp-proposed" if state == "proposed" else "") + '" data-credit-status="' + e(state or "") + '">' + e(STATUSES.get(state, human(state) if state else "Status not verified")) + "</span>"
+    return '<span class="cp-status' + (" cp-proposed" if state in {"proposed", "in_syndication"} else "") + '" data-credit-status="' + e(state or "") + '">' + e(STATUSES.get(state, human(state) if state else "Status not verified")) + "</span>"
 
 
 def term_card(record, key, title):
@@ -281,7 +283,7 @@ def replay_view(replay, base, offline):
 def index_view(research, base, offline=False):
     pilot = research.get("credit_pilot", {})
     records = pilot.get("instruments", [])
-    body = '<section class="mast" id="credit-pilot"><p class="byline">NEOCLOUD WATCH / CREDIT PILOT</p><h1>Instrument credit comparison</h1><p>Three financing records, with legal scope, sourcing dates and separate proposal, commitment, draw and seller-claim states. Pricing talk, cash coupons, accounting estimates and market yields remain distinct.</p>'
+    body = '<section class="mast" id="credit-pilot"><p class="byline">NEOCLOUD WATCH / CREDIT PILOT</p><h1>Instrument credit comparison</h1><p>Three financing records, with legal scope, sourcing dates and distinct proposal, syndication, commitment, draw and seller-claim states. Pricing talk, cash coupons, accounting estimates and market yields remain distinct.</p>'
     body += '<p class="cp-note">Review date ' + show(pilot.get("review_date")) + "</p></section>"
     body += '<div class="cp-grid">'
     for record in records:

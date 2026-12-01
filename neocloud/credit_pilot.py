@@ -21,6 +21,7 @@ SCHEMA_VERSION = "1.0"
 INSTRUMENT_IDS = ("crwv-dalton", "lambda-compute-i", "agpu-georgia")
 KINDS = {
     "proposal",
+    "syndication",
     "commitment",
     "rating",
     "seller_claim",
@@ -461,6 +462,8 @@ def validate_credit_instrument(raw):
         raise ValueError("pricing_observations: typed observations array required")
     pricing_kinds = {
         "indicative_yield_range",
+        "indicative_spread",
+        "indicative_issue_price",
         "fixed_coupon",
         "stated_cash_interest",
         "accounting_discount",
@@ -480,7 +483,11 @@ def validate_credit_instrument(raw):
             raise ValueError(
                 "pricing observation: future economic observation/check date"
             )
-        expected_unit = "bp" if observation["kind"] == "floating_spread" else "percent"
+        expected_unit = {
+            "floating_spread": "bp",
+            "indicative_spread": "bp",
+            "indicative_issue_price": "percent of par",
+        }.get(observation["kind"], "percent")
         if observation.get("unit") != expected_unit:
             raise ValueError(
                 "pricing observation: distinguish basis points from percent"
@@ -564,6 +571,7 @@ def project_credit_instrument(raw):
     stage_amounts = {}
     for kind, field in (
         ("proposal", "proposed_usd_m"),
+        ("syndication", "marketed_usd_m"),
         ("commitment", "committed_usd_m"),
         ("draw", "drawn_usd_m"),
         ("seller_claim", "seller_claim_usd_m"),
@@ -587,22 +595,16 @@ def project_credit_instrument(raw):
             # headline, never add successive announcements of one facility.
             stage_amounts[field] = stage[-1]["amount_usd_m"]
     kinds = {event["kind"] for event in events}
-    status = (
-        "documented_draw"
-        if "draw" in kinds
-        else (
-            "conditional_commitment"
-            if "commitment" in kinds
-            else (
-                "proposed"
-                if "proposal" in kinds
-                else (
-                    "seller_claim"
-                    if "seller_claim" in kinds
-                    else "reviewed_no_documented_draw"
-                )
-            )
-        )
+    status_by_priority = (
+        ("draw", "documented_draw"),
+        ("commitment", "conditional_commitment"),
+        ("syndication", "in_syndication"),
+        ("proposal", "proposed"),
+        ("seller_claim", "seller_claim"),
+    )
+    status = next(
+        (label for kind, label in status_by_priority if kind in kinds),
+        "reviewed_no_documented_draw",
     )
     projection = {
         "status": status,
@@ -614,7 +616,7 @@ def project_credit_instrument(raw):
         "replay": replay_credit_events(
             events, scope_id=raw["id"], as_of=raw["review_date"]
         ),
-        "scope_note": "Instrument-specific evidence. Proposed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total.",
+        "scope_note": "Instrument-specific evidence. Proposed, marketed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total.",
     }
     return {**deepcopy(raw), "schema_version": SCHEMA_VERSION, "projection": projection}
 

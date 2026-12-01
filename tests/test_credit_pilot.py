@@ -414,7 +414,7 @@ def test_actual_three_reviewed_records_preserve_terms_sources_and_no_fabricated_
     }
     loaded = load_credit_pilot()
     expected = {
-        "crwv-dalton": ("proposed", 4500),
+        "crwv-dalton": ("in_syndication", 4300),
         "lambda-compute-i": ("conditional_commitment", 1008),
         "agpu-georgia": ("seller_claim", 42.9),
     }
@@ -424,6 +424,12 @@ def test_actual_three_reviewed_records_preserve_terms_sources_and_no_fabricated_
         assert row["sources"] == raw["sources"]
         assert row["events"] == raw["events"]
         assert row["projection"]["status"] == expected[row["id"]][0]
+        if row["id"] == "crwv-dalton":
+            assert row["projection"]["proposed_usd_m"] == 4500
+            assert row["projection"]["marketed_usd_m"] == expected[row["id"]][1]
+            assert row["projection"]["committed_usd_m"] is None
+            assert row["projection"]["event_history"][-1]["kind"] == "syndication"
+            assert all(v == 0 for v in row["projection"]["replay"]["known_net_movements"].values())
         assert row["projection"]["drawn_usd_m"] is None
         assert not row["projection"]["has_documented_draw"]
         replayed = row["projection"]["replay"]

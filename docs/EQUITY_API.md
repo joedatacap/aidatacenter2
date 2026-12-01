@@ -39,7 +39,7 @@ The current call in `justin/research.json` uses the base scenario's per-share va
 
 `/api/v1/justin/call-audit.json` contains the nine original calls, their source checks and the three ranked follow-ups. Versioned calls are recorded as previews by the existing history command. Recording a version does not register a public release or start a return measurement. See the [call audit](CALL_AUDIT_2026_11_27.md).
 
-## Instrument credit pilot, November 30 candidate
+## Instrument credit pilot, December 1 review
 
 `/research/credit/` compares the three instruments and opens their term evidence. CoreWeave and Axe show their records on their existing issuer reports. Lambda has a private-company comparable page at `/research/credit/lambda-compute-i/`.
 
@@ -50,9 +50,9 @@ The current call in `justin/research.json` uses the base scenario's per-share va
 | `credit/replay.json` | The DDTL 5.5 signing, documented draw, repeated observation and September statement replay |
 | `companies/{ticker}/financing.json` | The existing financing inventory plus `credit_instrument_ids` on CRWV and AGPU |
 
-Each credit resource uses the existing JSON envelope. The November 30 credit review has its own edition date. The earlier equity edition and underwriting scenarios keep theirs. The issuer package embeds the same record as the individual instrument JSON. Instrument IDs are `crwv-dalton`, `lambda-compute-i` and `agpu-georgia`. The ancillary replay reuses the existing `RATE-CRWV-DDTL55` facility reference.
+Each credit resource uses the existing JSON envelope. Each instrument has its own review date. The catalog takes the most recent date. The earlier equity edition and underwriting scenarios keep theirs. The issuer package embeds the same record as the individual instrument JSON. Instrument IDs are `crwv-dalton`, `lambda-compute-i` and `agpu-georgia`. The ancillary replay reuses the existing `RATE-CRWV-DDTL55` facility reference.
 
-`projection.proposed_usd_m`, `committed_usd_m`, `drawn_usd_m` and `seller_claim_usd_m` are distinct stages in USD millions. Null means the amount has not been established for that stage. Terms and pricing observations reference local `sources` by ID. Updating a record requires a dated observation, its supporting publication and the specific passage or section. Retain the prior observation when new evidence appears.
+`projection.proposed_usd_m`, `marketed_usd_m`, `committed_usd_m`, `drawn_usd_m` and `seller_claim_usd_m` are distinct stages in USD millions. Null means the amount has not been established for that stage. Terms and pricing observations reference local `sources` by ID. Updating a record requires a dated observation, its supporting publication and the specific passage or section. Retain the prior observation when new evidence appears.
 
 Bridge results distinguish posted movements from balance levels. The replay uses separate IDs for the observation and its underlying economic event. Applying the same draw to the previous replay result preserves the first posting. A reported principal balance already includes earlier events. For a project draw before fees, the gross proceeds and principal can be known while remaining cash and the net proceeds stay unknown.
 

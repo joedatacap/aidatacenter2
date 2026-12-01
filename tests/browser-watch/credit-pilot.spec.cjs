@@ -2,7 +2,7 @@ const {test, expect} = require('./support.cjs');
 const fs = require('node:fs');
 const {execFileSync} = require('node:child_process');
 
-const stages = ['proposed_usd_m', 'committed_usd_m', 'drawn_usd_m', 'seller_claim_usd_m'];
+const stages = ['proposed_usd_m', 'marketed_usd_m', 'committed_usd_m', 'drawn_usd_m', 'seller_claim_usd_m'];
 const locations = {
   'crwv-dalton': '/research/crwv/#credit-instruments',
   'lambda-compute-i': '/research/credit/lambda-compute-i/',

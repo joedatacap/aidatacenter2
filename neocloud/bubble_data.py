@@ -1,5 +1,6 @@
 """Display-only comparison of compatible, dated issuer observations."""
 from datetime import date
+from decimal import Decimal
 import json
 from pathlib import Path
 
@@ -71,10 +72,49 @@ def reviewed_rpo(ticker, record):
     return record
 
 
+PRICE_FILE = RPO_FILE.with_name("bubble_prices.json")
+RETURN_WINDOWS = {"return1w": "1W", "return1m": "1M", "return3m": "3M", "returnytd": "YTD"}
+
+
+def add_price_returns(row, ticker, prices):
+    """Use the SEC file's previous-session reference close at both endpoints."""
+    end = prices["end"]
+    quotes = prices["companies"].get(ticker, {})
+    security = prices["security_ids"].get(ticker, {})
+    split = prices["split_review"].get(ticker, {})
+    for key, window in prices["windows"].items():
+        start = window["start"]
+        absent = [day for day in (start, end) if day not in quotes]
+        if absent:
+            row["missing"][key] = "No SEC reference close for " + " or ".join(absent) + "."
+            continue
+        if not security.get(end) or security[end] != security.get(start) or split.get("factor_in_windows") != 1:
+            row["missing"][key] = "A comparable split-adjusted share basis was not verified."
+            continue
+        first, last = (Decimal(str(quotes[day])) for day in (start, end))
+        if min(first, last) <= 0 or start >= end:
+            raise ValueError(f"Invalid reference closes for {ticker} {key}")
+        def archive_url(day):
+            return prices["archives"][prices["settlements"][day]["archive"]]["url"]
+        row[key] = {
+            "value": float(round((last / first - 1) * 100, 4)), "as_of": end, "prior_as_of": start,
+            "start_source_url": archive_url(start), "source_url": archive_url(end),
+            "reviewed_at": prices["reviewed_at"], "period_label": f"{start} to {end}",
+            "caveat": f"USD reference closes: ${first:.2f} to ${last:.2f}. Checked {prices['reviewed_at']}. The SEC archive can differ from other closing-price sources.",
+        }
+
+
 def chart_dataset(snapshot):
     """Project the validated Watch snapshot; keep chart-only facts out of research exports."""
     sources = {s["id"]: s for s in snapshot["sources"]}
     rpo = json.loads(RPO_FILE.read_text())
+    prices = json.loads(PRICE_FILE.read_text())
+    catalog = dict(METRICS)
+    for key, window in prices["windows"].items():
+        sessions = window["sessions"]
+        period = f"{sessions} completed US trading sessions" if sessions else "the final US trading session of the prior year"
+        catalog[key] = {"label": f"{RETURN_WINDOWS[key]} price return", "kind": "return", "unit": "%",
+                        "as_of": prices["end"], "definition": f"Change in USD reference close from {period}{' ago' if sessions else ''}. Excludes dividends. Both closes use the same share basis."}
     companies = {}
     for company in snapshot["companies"]:
         ticker = company["ticker"]
@@ -108,12 +148,14 @@ def chart_dataset(snapshot):
             row["cash"] = observation(cash, sources, as_of, "Balance sheet", cash.get("basis", ""))
         if ticker in rpo:
             row["rpo"] = reviewed_rpo(ticker, rpo[ticker])
-        for key in METRICS:
+        add_price_returns(row, ticker, prices)
+        for key in catalog:
             if row.get(key) is None:
                 row.pop(key, None)
-                row["missing"].setdefault(key, f"No comparable {METRICS[key]['label'].lower()} observation reviewed.")
+                row["missing"].setdefault(key, f"No comparable {catalog[key]['label'].lower()} observation reviewed.")
+    paired = sum("return1m" in row and "return1w" in row for row in companies.values())
     return {
         "companies": companies,
-        "metrics": {key: metadata for key, metadata in METRICS.items() if sum(key in row for row in companies.values()) >= 3},
-        "deferred": "1W, 1M, 3M and YTD returns lack a reusable, method-matched price series. Reported backlog lacks three comparable issuer definitions.",
+        "metrics": {key: meta for key, meta in catalog.items() if sum(key in row for row in companies.values()) >= 3},
+        "default_axes": {"x": "return1m", "y": "return1w"} if paired >= 3 else {"x": "revenue", "y": "growth"},
     }

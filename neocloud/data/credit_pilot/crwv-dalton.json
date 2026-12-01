@@ -2,115 +2,126 @@
   "schema_version": "1.0",
   "id": "crwv-dalton",
   "issuer": "CRWV",
-  "name": "Dalton, Georgia — proposed Meta-linked GPU financing",
-  "review_date": "2026-11-30",
+  "name": "Dalton, Georgia · Meta-linked GPU term loan B 4.5",
+  "review_date": "2026-12-01",
   "terms": {
     "borrower": {
-      "value": null,
+      "value": "CoreWeave Financing DDTL IV-V, LLC (marketed borrower)",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "CoreWeave is the reported sponsor. No executed document establishing the exact legal borrower or SPV was verified."
+      "note": "The November 30 lender launch notice identifies this legal entity. Signed terms remain unverified."
     },
     "collateral": {
-      "value": "Reported GPU-backed financing for a Meta-serving data center in Dalton, Georgia",
+      "value": "First lien proposed on GPUs, assigned project contracts, collateral accounts and borrower equity",
       "source_ids": [
-        "bloomberg-syndication"
+        "lcd-launch"
       ],
-      "note": "This is the reported proposed collateral story. Final security interests, perfection, eligible asset pool and collateral coverage are unverified."
+      "note": "Marketing describes a pledge covering GPU assets, the compute and colocation contracts and equity of the borrower and its subsidiaries. Executed security documents remain unverified."
     },
     "offtaker_support": {
-      "value": "Reported linkage to a Meta customer contract",
+      "value": "Meta take-or-pay compute contract",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "Contract-supported project lending is not proof of an unconditional Meta debt guarantee. The credit agreement, direct agreement, termination protection and payment waterfall were not verified."
+      "note": "Payment depends on the contract. Contract rights provide project security. An unconditional Meta debt guarantee has not been verified."
     },
     "parent_recourse": {
       "value": null,
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "Parent guarantees and carve-outs were not disclosed in the reviewed proposal report. Do not inherit DDTL 4.0 limited recourse or DDTL 5.5 full parent recourse."
+      "note": "Public launch materials reviewed did not establish the scope of any CoreWeave parent guarantee or carve-outs."
     },
     "pricing": {
-      "value": "Initial discussion of 7%–7.5% yield",
+      "value": "Marketed at SOFR + 325 bp, 0% floor and an issue price of 98.50–99.00",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "Unpriced market talk from November 25, reproduced November 26. This is neither a signed coupon nor a verified SOFR spread, effective accounting rate, trade yield or future company-wide borrowing cost."
+      "note": "LCD estimated 7.91%–8.03% yield to maturity at launch terms. Final spread, issue price and allocations remain unverified."
     },
     "facility_size": {
-      "value": "Approximately $4.5B proposed",
+      "value": "$4.3B offered in syndication on November 30",
       "source_ids": [
-        "bloomberg-original",
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "Preliminary marketed size, not a signed commitment, drawn principal or cash received."
+      "note": "The November 25 proposed size was approximately $4.5B. The two announcements concern the same financing."
     },
     "arrangers": {
-      "value": "Morgan Stanley and MUFG, as reported",
+      "value": "Morgan Stanley and MUFG",
       "source_ids": [
-        "bloomberg-syndication"
+        "lcd-launch"
       ],
-      "note": "Reported preparation of a loan sale does not establish the banks’ final legal commitment or allocation."
+      "note": "LCD identifies Morgan Stanley as administrative agent and both banks as arrangers and bookrunners."
     },
     "use_of_proceeds": {
-      "value": "Reported escrow-funded GPU purchases for Dalton",
+      "value": "Intended GPU and infrastructure purchases for the Meta project",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "The report describes purpose-restricted access to an escrow account. No actual funded escrow or draw was verified; no unrestricted parent cash is inferred."
+      "note": "The launch terms contemplate funding into escrow at closing. Subsequent project releases depend on eligibility tests, including loan-to-cost and coverage. No documented funding, escrow withdrawal or unrestricted parent proceeds were located."
     },
     "amortization": {
-      "value": "Reported gradual repayment over the loan life",
+      "value": "Sculpted principal payments over the six-year term",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "No executed repayment calendar or maturity date was verified."
+      "note": "Marketing targets full repayment by maturity. Dollar repayment schedule remains unverified."
     },
     "maturity": {
-      "value": null,
+      "value": "Six years from closing, as marketed",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "The reviewed market report does not establish a contractual tenor or maturity."
+      "note": "The closing date and contractual maturity date remain unverified."
     },
     "rating": {
-      "value": "Investment-grade rating expected in market reporting; no assigned Dalton rating verified",
+      "value": "Investment grade expected in syndication",
       "source_ids": [
-        "bloomberg-syndication"
+        "lcd-launch"
       ],
-      "note": "The proposed rating agency, rated borrower and final rated instrument remain unverified. An expected rating is not a rating action."
+      "note": "No matching agency assignment for this specific borrower and TLB was located by December 1, before the US session. The existing DDTL 4.0 rating belongs to a separate facility."
     },
     "launch_timing": {
-      "value": "Reported as possible as soon as the week of November 30, 2026",
+      "value": "November 30 lender launch; indications due December 3 at 5 p.m. New York",
       "source_ids": [
-        "bloomberg-original",
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "Timing was being finalized and could change. The calendar reaching that week does not prove launch, commitment, closing or cash receipt."
+      "note": "The deadline corresponds to December 4 at 6 a.m. Singapore. Any commitment, allocation, closing, funding or subsequent draw requires separate evidence."
     },
     "investor_interest": {
-      "value": "Reported indications of interest approximately matching the proposed size",
+      "value": "November 25 pre-launch interest was reported near the preliminary size",
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-syndication",
+        "bloomberg-launch"
       ],
-      "note": "Nonbinding indications are not subscriptions, signed loan commitments or settled proceeds."
+      "note": "The November 30 notice establishes the response deadline. Allocations and executed commitments remain unverified."
     },
     "amount_drawn": {
       "value": null,
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch",
+        "sec-nov30-index"
       ],
-      "note": "No Dalton draw amount or draw date was verified. Missing data remain unknown, not a reported zero."
+      "note": "Reviewed sources describe an in-market transaction. Cash funding and actual escrow releases are unknown."
     },
     "fees_and_net_proceeds": {
       "value": null,
       "source_ids": [
-        "bloomberg-syndication"
+        "bloomberg-launch",
+        "lcd-launch"
       ],
-      "note": "No original-issue discount, upfront fees, net proceeds or actual unrestricted-cash contribution was verified."
+      "note": "The marketed price is 98.50–99.00 per 100 of par. Final issue price, other fees and actual net or unrestricted cash are unverified."
     },
     "existing_rated_facility_context": {
       "value": "Existing DDTL 4.0 is an $8.5B CCAC VIII facility, rated A (low)/Stable by DBRS on April 3",
@@ -141,6 +152,17 @@
         "bloomberg-syndication"
       ],
       "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds."
+    },
+    {
+      "id": "crwv-dalton-syndication-20261130",
+      "kind": "syndication",
+      "date": "2026-11-30",
+      "amount_usd_m": 4300,
+      "source_ids": [
+        "bloomberg-launch",
+        "lcd-launch"
+      ],
+      "description": "Banks launched the six-year TLB 4.5 at a revised $4.3B marketed size. Binding commitments, escrow funding and any draw remain unverified. The launch posts zero cash and zero debt."
     }
   ],
   "sources": {
@@ -182,6 +204,27 @@
       "locator": "CIK 1769628 filter on the latest completed US-session index before the early November 30 review.",
       "source_kind": "primary_filing_index",
       "note": "Parent research read this index directly and found no entry for CoreWeave CIK 1769628. This covers that daily index, not every intervening date or later November 30 filings."
+    },
+    "bloomberg-launch": {
+      "title": "Bloomberg News · launch notice for CoreWeave TLB 4.5",
+      "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+      "published": "2026-11-30",
+      "locator": "November 30, 12:44 UTC. Lender call and deadline, borrower, issue size, term, indicative pricing and escrow.",
+      "source_kind": "secondary_market_report"
+    },
+    "lcd-launch": {
+      "title": "PitchBook LCD · CoreWeave launches GPU financing",
+      "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+      "published": "2026-11-30",
+      "locator": "November 30 launch dispatch by Alvaro Ledgard, also syndicated the same day. Price talk, escrow, collateral, contract support and rating guidance.",
+      "source_kind": "secondary_market_report"
+    },
+    "sec-nov30-index": {
+      "title": "SEC EDGAR daily master index, November 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+      "published": "2026-11-30",
+      "locator": "Daily dissemination table, issuer CIK 1769628. No entry for this issuer.",
+      "source_kind": "primary_filing_index"
     }
   },
   "review": {
@@ -217,9 +260,21 @@
       {
         "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
         "finding": "November 25 headline/metadata located in search; full article access failed. Used accessible syndication for detailed claims. Dated November 27–28 secondary follow-ups still describe an unpriced proposed package, not new primary closing evidence."
+      },
+      {
+        "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+        "finding": "December 1 review found Bloomberg’s November 30 lender notice with named borrower, marketing terms and December 3 deadline."
+      },
+      {
+        "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+        "finding": "LCD corroborates the launch and identifies an estimated launch yield and collateral. Its rating language remains prospective."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+        "finding": "Read the completed November 30 daily index on December 1. It contained no CoreWeave CIK 1769628 entry. The issuer submissions feed at the time showed a November 24 Form 4 as the latest entry."
       }
     ],
-    "gap": "Review is a bounded public-source check early on November 30, before the US Monday session. Exact borrower, recourse, final pricing, assigned rating, signed commitments, escrow funding and draw records remain unverified. The November 27 SEC daily index has no CoreWeave entry; dynamic issuer rows and the complete parsed submissions history were unavailable in this research client. Keep the facility proposed until matching primary agreement/closing/rating evidence appears; only a documented cash draw may change debt/cash, with purpose-restricted escrow distinguished from unrestricted cash. No live or simulated draw event has been inserted."
+    "gap": "Reviewed December 1 before the US session. The November 30 launch is supported by two market reports. No public signed credit agreement, final pricing, instrument-specific rating action, funding into escrow, escrow withdrawal or parent-recourse terms were verified. Check the December 3 lender deadline and subsequent issuer filings. Cash and debt enter the bridge only on a documented economic event."
   },
   "pricing_observations": [
     {
@@ -265,6 +320,41 @@
         "bloomberg-syndication"
       ],
       "description": "No timestamped secondary yield for a uniquely identified Dalton instrument."
+    },
+    {
+      "kind": "indicative_spread",
+      "as_of": "2026-11-30",
+      "low": 325,
+      "high": 325,
+      "unit": "bp",
+      "source_ids": [
+        "bloomberg-launch",
+        "lcd-launch"
+      ],
+      "description": "Launch spread over SOFR, with a 0% floor. Contractual spread remains unverified."
+    },
+    {
+      "kind": "indicative_issue_price",
+      "as_of": "2026-11-30",
+      "low": 98.5,
+      "high": 99,
+      "unit": "percent of par",
+      "source_ids": [
+        "bloomberg-launch",
+        "lcd-launch"
+      ],
+      "description": "Price offered to lenders in syndication."
+    },
+    {
+      "kind": "indicative_yield_range",
+      "as_of": "2026-11-30",
+      "low": 7.91,
+      "high": 8.03,
+      "unit": "percent",
+      "source_ids": [
+        "lcd-launch"
+      ],
+      "description": "LCD estimated yield to maturity at the launch price and spread. No closing yield or secondary trade was observed."
     }
   ]
 }
