@@ -379,7 +379,7 @@ async function verifyAssets(page,origin) {
   await page.goto(origin+'/research/agpu/');
   const waterfall=page.locator('#georgia-cash');
   assert(await waterfall.isVisible(),'Georgia cash review is visible');
-  for (const scenario of axe.financing.georgia_seller_payoff.net_cash_hurdle.scenarios) {
+  for (const scenario of axe.financing.analysis.georgia_seller_payoff.net_cash_hurdle.scenarios) {
     assert((await waterfall.innerText()).includes(scenario.required_pre_seller_cash_margin_pct.toFixed(1)+'%'),
       'Published Georgia cash hurdle matches the issuer JSON');
   }
