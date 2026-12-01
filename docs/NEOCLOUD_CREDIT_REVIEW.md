@@ -2,6 +2,8 @@
 
 Week ending November 27, 2026, including the US Friday session. All dollar amounts are USD. Each issuer note links to the filing, company terms, rating notice, or dated trade source used. This research tests a proposed split between contracted project debt and parent unsecured credit. The financing models use the earlier cutoff recorded in the [research plan](NEOCLOUD_RESEARCH_PLAN.md).
 
+**December 1 update to the dated table below.** Dalton entered syndication on November 30 at $4.3B. Launch terms were SOFR +325 bp, offered at 98.50–99.00 per 100 of par. The proposal, syndication and actual receipt are separate observations. No signed allocation or funded draw was verified at this review. [Bloomberg launch notice](https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30) · [Instrument history and evidence](../neocloud/data/credit_pilot/crwv-dalton.json)
+
 | Issuer | Financing evidence | Treatment in a funding model |
 |---|---|---|
 | [CoreWeave](credit/CRWV_NBIS.md#coreweave) | DDTL 4.0 reported 7% effective with an IG customer and limited recourse. DDTL 5.5 reported 11% with a parent guarantee. Two parent 2031 unsecured bonds had secondary-reported Friday YTWs around 17%. | Use the contracted terms of each tranche. The $4.5B Dalton/Meta proposal was price talk at 7–7.5%. Draws, launch and rating remain unconfirmed. |

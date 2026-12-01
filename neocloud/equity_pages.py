@@ -8,11 +8,13 @@ from neocloud.underwriting_pages import (
     report as underwriting_report,
     call_audit as underwriting_audit,
 )
+from neocloud import credit_pilot_pages
 
 CSS = """
 :root{color-scheme:light;--ink:#112e33;--muted:#52666a;--line:#cad4d0;--green:#006858;--bg:#f5f6f1}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Inter',system-ui,sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}.top,main,footer{max-width:1140px;margin:auto;padding:18px clamp(16px,4vw,54px)}.top{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);align-items:center}.top b,.byline,th,.eyebrow{font-weight:700;letter-spacing:.065em}.eyebrow,.byline,th{font-size:.88rem}.mast{margin:26px 0 24px}.mast h1{font:500 clamp(2.15rem,5vw,4rem)/1.08 Georgia,serif;letter-spacing:-.045em;max-width:850px;margin:12px 0}.mast p,.lead{max-width:80ch}.mast p,.meta,.muted{color:var(--muted)}h2{font:500 2.15rem/1.15 Georgia,serif;margin:16px 0}h3{margin-bottom:6px}.strip,.tiles,.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.strip>*,.tiles>*,.facts>*{background:white;padding:16px}.strip b,.facts strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}.strip small,.facts small{color:var(--muted);font-size:.9rem}.tiles a{text-decoration:none;font-weight:700}.tiles p{margin:4px 0}.call{padding:16px 20px;background:#deefea;border-left:4px solid #087562}.call b{display:block}.scroll{overflow-x:auto}.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabbar a,.pill{background:white;border:1px solid var(--line);border-radius:3px;padding:7px 11px;font-size:.95rem;text-decoration:none}.tabbar a[aria-current=page]{background:var(--ink);color:white}.section{margin:32px 0}table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);text-align:left}th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e6ece8;white-space:nowrap;letter-spacing:.015em}td.number{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.kicker{color:var(--green);font-weight:650}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--green);font-weight:650}.source{font-size:.9rem}.pane{scroll-margin-top:12px;border-top:2px solid var(--ink);padding-top:24px}.printonly{display:none}dl{margin:0}dt{font-weight:650;color:var(--ink)}dd{margin:0 0 10px 0}li{margin:4px 0}ul{padding-left:22px}.data dd{overflow-wrap:anywhere}.data{padding:12px;background:white;border:1px solid var(--line)}.source a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted)}@media(max-width:700px){.strip,.tiles,.facts{grid-template-columns:1fr}.top{font-size:.9rem}td,th{padding:8px}h2{font-size:1.7rem}}@media print{.top,.tabbar{display:none}.scroll{overflow:visible}}
 """
 CSS += UNDERWRITING_CSS
+CSS += credit_pilot_pages.CSS
 LABELS = {"revenue":"Revenue","gross_profit":"Gross profit","ebitda":"EBITDA","net_income":"Net income","capex":"Capex","fcf":"FCF"}
 FEATURES = [
     ("NBIS", "Funding the ramp", "Compare 2027 revenue with the cash required to deploy capacity."),
@@ -88,6 +90,9 @@ def overview(research, href, base, offline):
                       f'{mult:.2f}×' if num(mult) else "—"])
     new_overview=underwriting_overview(research,href)
     doc=(new_overview or brief(research, href))
+    if research.get("credit_pilot"):
+        credit_href="#credit-pilot" if offline else base+"research/credit/"
+        doc='<p class="cp-route-link"><a href="'+e(credit_href)+'">Instrument credit pilot · CRWV Dalton, Lambda Compute I and AGPU Georgia</a></p>'+doc
     if not new_overview and research.get("call_audit"):
         doc+=underwriting_audit(research["call_audit"],href)
     if new_overview:
@@ -113,6 +118,10 @@ def company_view(t,c,research,href,base,offline):
     target=r["target_12m"]
     pane_class="pane pane-underwriting" if underwriting else "pane"
     doc=f'<article class="{pane_class}" id="{t}"><p class="eyebrow">JUSTIN / INVESTMENT RESEARCH · {e(c["as_of"])}</p><h2>{e(c["name"])} <small>{t}</small></h2>'+nav
+    credit_records=c.get("credit_instruments",[])
+    if credit_records:
+        credit_anchor=t.lower()+"-credit-instruments" if offline else "credit-instruments"
+        doc+='<p class="cp-route-link"><a href="#'+e(credit_anchor)+'">Read the separate instrument credit pilot</a></p>'
     supplements = {
         "NBIS": ("Financing and dilution stress tests", "NBIS_FINANCING_TESTS_2026_11_28.md"),
         "CRWV": ("Deposit timing and fleet replacement stress tests", "CRWV_FINANCING_TEST.md"),
@@ -159,6 +168,7 @@ def company_view(t,c,research,href,base,offline):
         doc+=f'<details><summary>{title}</summary>{body}</details>'
     if underwriting:
         doc+='</details>'
+    doc+=credit_pilot_pages.issuer_section(credit_records,t,base,offline)
     if not offline:doc+=f'<p><a href="{e(base)}api/v1/companies/{t}.json">Company research JSON</a> · <a href="{e(base)}research/">Back to the research brief</a></p>'
     return doc+'</article>'
 
@@ -171,8 +181,15 @@ def render(research,target,base,offline_path):
     for t,c in research["companies"].items():
         page=folder/t.lower()/"index.html";page.parent.mkdir(exist_ok=True)
         page.write_text(shell(t+" investment report",company_view(t,c,research,href,base,False),base,False))
+    credit_pilot_pages.render(research,folder,base,shell)
     anchor=lambda t:"#"+t
-    body=overview(research,anchor,"",True)+"".join(company_view(t,c,research,anchor,"",True) for t,c in research["companies"].items())
+    body=overview(research,anchor,"",True)
+    if research.get("credit_pilot"):
+        body+=credit_pilot_pages.index_view(research,"",True)
+    body+="".join(company_view(t,c,research,anchor,"",True) for t,c in research["companies"].items())
+    for instrument in research.get("credit_pilot",{}).get("instruments",[]):
+        if instrument["id"]=="lambda-compute-i":
+            body+=credit_pilot_pages.private_view(instrument,"",True)
     offline_path.write_text(shell("Equity research preview",body,"",True))
 
 
