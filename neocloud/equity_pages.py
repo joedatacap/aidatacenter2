@@ -8,11 +8,13 @@ from neocloud.underwriting_pages import (
     report as underwriting_report,
     call_audit as underwriting_audit,
 )
+from neocloud import credit_pilot_pages
 
 CSS = """
 :root{color-scheme:light;--ink:#112e33;--muted:#52666a;--line:#cad4d0;--green:#006858;--bg:#f5f6f1}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Inter',system-ui,sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}.top,main,footer{max-width:1140px;margin:auto;padding:18px clamp(16px,4vw,54px)}.top{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);align-items:center}.top b,.byline,th,.eyebrow{font-weight:700;letter-spacing:.065em}.eyebrow,.byline,th{font-size:.88rem}.mast{margin:26px 0 24px}.mast h1{font:500 clamp(2.15rem,5vw,4rem)/1.08 Georgia,serif;letter-spacing:-.045em;max-width:850px;margin:12px 0}.mast p,.lead{max-width:80ch}.mast p,.meta,.muted{color:var(--muted)}h2{font:500 2.15rem/1.15 Georgia,serif;margin:16px 0}h3{margin-bottom:6px}.strip,.tiles,.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.strip>*,.tiles>*,.facts>*{background:white;padding:16px}.strip b,.facts strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}.strip small,.facts small{color:var(--muted);font-size:.9rem}.tiles a{text-decoration:none;font-weight:700}.tiles p{margin:4px 0}.call{padding:16px 20px;background:#deefea;border-left:4px solid #087562}.call b{display:block}.scroll{overflow-x:auto}.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabbar a,.pill{background:white;border:1px solid var(--line);border-radius:3px;padding:7px 11px;font-size:.95rem;text-decoration:none}.tabbar a[aria-current=page]{background:var(--ink);color:white}.section{margin:32px 0}table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);text-align:left}th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e6ece8;white-space:nowrap;letter-spacing:.015em}td.number{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.kicker{color:var(--green);font-weight:650}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--green);font-weight:650}.source{font-size:.9rem}.pane{scroll-margin-top:12px;border-top:2px solid var(--ink);padding-top:24px}.printonly{display:none}dl{margin:0}dt{font-weight:650;color:var(--ink)}dd{margin:0 0 10px 0}li{margin:4px 0}ul{padding-left:22px}.data dd{overflow-wrap:anywhere}.data{padding:12px;background:white;border:1px solid var(--line)}.source a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted)}@media(max-width:700px){.strip,.tiles,.facts{grid-template-columns:1fr}.top{font-size:.9rem}td,th{padding:8px}h2{font-size:1.7rem}}@media print{.top,.tabbar{display:none}.scroll{overflow:visible}}
 """
 CSS += UNDERWRITING_CSS
+CSS += credit_pilot_pages.CSS
 LABELS = {"revenue":"Revenue","gross_profit":"Gross profit","ebitda":"EBITDA","net_income":"Net income","capex":"Capex","fcf":"FCF"}
 FEATURES = [
     ("NBIS", "Funding the ramp", "Compare 2027 revenue with the cash required to deploy capacity."),
@@ -88,6 +90,9 @@ def overview(research, href, base, offline):
                       f'{mult:.2f}×' if num(mult) else "—"])
     new_overview=underwriting_overview(research,href)
     doc=(new_overview or brief(research, href))
+    if research.get("credit_pilot"):
+        credit_href="#credit-pilot" if offline else base+"research/credit/"
+        doc='<p class="cp-route-link"><a href="'+e(credit_href)+'">Instrument credit pilot · CRWV Dalton, Lambda Compute I and AGPU Georgia</a></p>'+doc
     if not new_overview and research.get("call_audit"):
         doc+=underwriting_audit(research["call_audit"],href)
     if new_overview:
@@ -103,6 +108,47 @@ def overview(research, href, base, offline):
     return doc+'</section>'
 
 
+def georgia_review(company):
+    report = company["report"]
+    financing = company["financing"]["analysis"]
+    costs = financing["site_cost_review"]
+    hurdle = financing["georgia_seller_payoff"]["net_cash_hurdle"]
+    refinance = financing["seller_refinancing_review"]
+    bridge = company["audit"]["ownership"]["record_date_bridge"]
+    awards = bridge["award_reconciliation"]
+    hurdles = [[str(row["cash_generating_months"]), f'${row["required_monthly_net_cash_m"]:,.3f}M',
+                f'{row["required_pre_seller_cash_margin_pct"]:.1f}%'] for row in hurdle["scenarios"]]
+    interest = [[f'{row["rate_pct"]}%', f'${row["annual_cash_interest_m"]:.2f}M']
+                for row in refinance["interest_only_scenarios"]]
+    return (
+        '<section class="section" id="georgia-cash"><h3>Georgia cash available to common shareholders</h3>'
+        f'<p>{e(company["contracts"]["register"][0]["scope_note"])}</p>'
+        f'<p>{e(costs["axe_disclosure"])} {e(costs["duos_disclosure"])} {e(costs["evidence_needed"])}</p>'
+        + sources(company, ["duos_outlook", "georgia", "duos_q3", "release"])
+        + '<h4>Can the site pay the seller from operations?</h4>'
+        + f'<p>The illustration assumes ${hurdle["lifetime_revenue_m"]:.1f}M of customer revenue collected evenly over '
+          f'{hurdle["term_months"]} months, or ${hurdle["assumed_monthly_collections_m"]:.3f}M per producing month. '
+          'Each case funds the entire original seller face. Actual Georgia collections and net cash margin remain unknown.</p>'
+        + table(["Cash-producing months", "Required monthly net cash", "Share of assumed collections"], hurdles)
+        + f'<p>{e(hurdle["interpretation"])}</p>'
+        + '<h4>What a replacement loan could cost</h4>'
+        + f'<p>{e(refinance["assumptions"])} A ${refinance["gross_new_principal_m"]:.2f}M loan would pay the '
+          f'${refinance["seller_payoff_m"]:.2f}M seller balance after fees, leaving $0 for common holders at closing.</p>'
+        + table(["Assumed fixed rate", "Illustrative annual cash interest"], interest)
+        + f'<p>{e(refinance["failed_or_delayed"])} Actual replacement terms and draws remain unverified.</p>'
+        + sources(company, ["purchase_agreement", "q3"])
+        + '<h4>Which shares participate?</h4>'
+        + f'<p>The November 6 two-holder floor is {bridge["partial_economic_shares_floor"]:,} economic shares. '
+          f'The {awards["total_outstanding_awards"]:,} outstanding awards include {awards["unvested_included"]:,} unvested '
+          f'and {awards["vested_included"]:,} vested shares. The ungranted reserve and proposed increase are separate. '
+          'An all-holder rollforward and tranche-level exercise economics are still needed for fully diluted shares.</p>'
+        + sources(company, ["proxy", "q3"])
+        + '<h4>Strongest case for existing holders</h4>'
+        + f'<p>{e(report["strongest_counterargument"])}</p><h4>Two disclosures that would change the call</h4>'
+        + '<ol>' + ''.join(f'<li>{e(trigger)}</li>' for trigger in report["decision_triggers"]) + '</ol></section>'
+    )
+
+
 def company_view(t,c,research,href,base,offline):
     underwriting=c.get("underwriting")
     prior=c.get("prior_report",c["report"])
@@ -113,6 +159,10 @@ def company_view(t,c,research,href,base,offline):
     target=r["target_12m"]
     pane_class="pane pane-underwriting" if underwriting else "pane"
     doc=f'<article class="{pane_class}" id="{t}"><p class="eyebrow">JUSTIN / INVESTMENT RESEARCH · {e(c["as_of"])}</p><h2>{e(c["name"])} <small>{t}</small></h2>'+nav
+    credit_records=c.get("credit_instruments",[])
+    if credit_records:
+        credit_anchor=t.lower()+"-credit-instruments" if offline else "credit-instruments"
+        doc+='<p class="cp-route-link"><a href="#'+e(credit_anchor)+'">Read the separate instrument credit pilot</a></p>'
     supplements = {
         "NBIS": ("Financing and dilution stress tests", "NBIS_FINANCING_TESTS_2026_11_28.md"),
         "CRWV": ("Deposit timing and fleet replacement stress tests", "CRWV_FINANCING_TEST.md"),
@@ -135,11 +185,16 @@ def company_view(t,c,research,href,base,offline):
     if c.get("conflict_disclosure"):
         doc+=f'<p><b>Conflict disclosure.</b> {e(c["conflict_disclosure"]["text"])}</p>'
     tac=research["tactical"].get(t)
-    if tac:
+    if r.get("tactical_review"):
+        doc+=f'<p><b>30–90 day trading view.</b> {e(r["tactical_review"])}</p>'
+    elif tac:
         doc+=f'<p><b>30–90 day trading view.</b> {e(tac["rating"])} existing shares · {e(tac["new_money"])} on new capital. Conditional objective ${tac["objective"]["price"]:.2f}. {e(tac["objective"]["condition"])}</p>'
     else:
         doc+='<p class="muted">Tactical coverage has yet to open for this stock.</p>'
-    doc+='<section class="section"><h3>What changes the call</h3>'+table(["Next catalyst","Principal risk","Reassess if"],[[e(narrative(r[k][0])) if r[k] else "Unavailable" for k in ("catalysts","risks","invalidation")]])+'</section>'
+    if t == "AGPU" and "site_cost_review" in c["financing"]["analysis"]:
+        doc+=georgia_review(c)
+    else:
+        doc+='<section class="section"><h3>What changes the call</h3>'+table(["Next catalyst","Principal risk","Reassess if"],[[e(narrative(r[k][0])) if r[k] else "Unavailable" for k in ("catalysts","risks","invalidation")]])+'</section>'
     models=c["financials"]["models"]
     doc+='<h3>Forward financials</h3><p>Justin’s independent base case. Figures use each issuer’s fiscal year. Contract-only estimates appear under scenario assumptions.</p>'
     doc+=table(["Fiscal year",*LABELS.values()],[[str(m["year"]),*[cash(m["metrics"][k]) for k in METRICS]] for m in models if m["scenario"]=="base"])
@@ -159,6 +214,7 @@ def company_view(t,c,research,href,base,offline):
         doc+=f'<details><summary>{title}</summary>{body}</details>'
     if underwriting:
         doc+='</details>'
+    doc+=credit_pilot_pages.issuer_section(credit_records,t,base,offline)
     if not offline:doc+=f'<p><a href="{e(base)}api/v1/companies/{t}.json">Company research JSON</a> · <a href="{e(base)}research/">Back to the research brief</a></p>'
     return doc+'</article>'
 
@@ -171,8 +227,15 @@ def render(research,target,base,offline_path):
     for t,c in research["companies"].items():
         page=folder/t.lower()/"index.html";page.parent.mkdir(exist_ok=True)
         page.write_text(shell(t+" investment report",company_view(t,c,research,href,base,False),base,False))
+    credit_pilot_pages.render(research,folder,base,shell)
     anchor=lambda t:"#"+t
-    body=overview(research,anchor,"",True)+"".join(company_view(t,c,research,anchor,"",True) for t,c in research["companies"].items())
+    body=overview(research,anchor,"",True)
+    if research.get("credit_pilot"):
+        body+=credit_pilot_pages.index_view(research,"",True)
+    body+="".join(company_view(t,c,research,anchor,"",True) for t,c in research["companies"].items())
+    for instrument in research.get("credit_pilot",{}).get("instruments",[]):
+        if instrument["id"]=="lambda-compute-i":
+            body+=credit_pilot_pages.private_view(instrument,"",True)
     offline_path.write_text(shell("Equity research preview",body,"",True))
 
 

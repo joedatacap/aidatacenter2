@@ -355,14 +355,26 @@ async function researchChecks(page,origin,label) {
   return {json_companies:2,csv_companies:2,source_drawer:true,navigation:true,buildout_revised_target:true,apld_disclosures:await disclosures.count()};
 }
 
-async function verifyAssets(request,origin) {
+async function verifyAssets(page,origin) {
+  const request=page.request;
   const result={};
-  for(const asset of ['watch.js','watch.css','data.json']){
+  for(const asset of ['watch.js','watch.css','data.json','api/v1/credit/instruments.json','api/v1/credit/replay.json']){
     const expected=await fs.readFile(path.join(SITE,asset));
     const response=await request.get(origin+'/'+asset);assert(response.ok(),'Expected public asset served: '+asset);
     const actual=await response.body();assert.equal(hash(actual),hash(expected),'Served asset differs from accepted build: '+asset);
     result[asset]={sha256:hash(actual),bytes:actual.length};
   }
+  const catalog=JSON.parse(await fs.readFile(path.join(SITE,'api/v1/credit/instruments.json'),'utf8')).data.instruments;
+  for (const record of catalog) {
+    await page.goto(origin+'/research/credit/');
+    const card=page.locator('[data-credit-index="'+record.id+'"]');
+    assert.equal(await card.locator('[data-credit-status]').getAttribute('data-credit-status'),record.projection.status);
+    await card.locator('h3 a').click();
+    const article=page.locator('[data-credit-instrument="'+record.id+'"]');
+    assert(await article.isVisible(),'Linked credit record is visible: '+record.id);
+    assert.equal(await article.locator('[data-credit-status]').getAttribute('data-credit-status'),record.projection.status);
+  }
+  result.credit_issuer_links=catalog.map(record=>record.id);
   // Read only known application paths; never print or retain any returned body.
   for(const protectedPath of ['/.env','/neocloud/app.py','/AGENTS.md']){
     const response=await request.get(origin+protectedPath);const text=await response.text();
@@ -438,6 +450,29 @@ async function main() {
         assert.deepEqual(configured.flatMap(section=>section.symbols),SYMBOLS,'Native component receives exactly the nine public focus listings');
         assert.equal(await widget.getAttribute('view'),'performance');
         assert.equal(hash(await page.locator('#watch-data').textContent()),hash(embedded[1]),'Served embedded research matches the accepted build');
+        const chart = page.locator('#bubble-chart');
+        const catalog = JSON.parse(await page.locator('#bubble-data').textContent());
+        const sourceCatalog = acceptedHtml.match(/<script id="bubble-data" type="application\/json">([\s\S]*?)<\/script>/);
+        assert.deepEqual(catalog, JSON.parse(sourceCatalog[1]), 'Served chart inputs match the accepted filing observations');
+        const tickersFor = (x,y) => SYMBOLS.map(symbol => symbol.split(':')[1]).filter(ticker =>
+          [x,y].every(metric => Number.isFinite(catalog.companies[ticker]?.[metric]?.value)));
+        const defaults = tickersFor('return1m','return1w').length >= 3 ? ['return1m','return1w'] : ['revenue','growth'];
+        assert.equal(await chart.locator('#bubble-x').inputValue(), defaults[0]);
+        assert.equal(await chart.locator('#bubble-y').inputValue(), defaults[1]);
+        const renderedTickers = () => chart.locator('[data-bubble-ticker]').evaluateAll(nodes => nodes.map(n => n.dataset.bubbleTicker).sort());
+        assert.deepEqual(await renderedTickers(), tickersFor(...defaults).sort());
+        await chart.locator('.bubble-plot').waitFor();
+        await chart.screenshot({path:path.join(OUTPUT,device.name+'-bubble-chart.png')});
+        await chart.locator('#bubble-x').selectOption('revenue');
+        await chart.locator('#bubble-y').selectOption('cash');
+        assert.equal(new URL(page.url()).searchParams.get('y'),'cash');
+        await page.reload();
+        assert.equal(await chart.locator('#bubble-x').inputValue(), 'revenue');
+        assert.deepEqual(await renderedTickers(), tickersFor('revenue','cash').sort());
+        const axeLabel = chart.locator('[data-bubble-label="AGPU"] text');
+        if (device.touch) await axeLabel.tap(); else await axeLabel.click();
+        assert((await chart.locator('#bubble-detail').innerText()).includes('share basis unresolved'));
+        await page.goto(origin+'/');
         const cap_chart=await capChartChecks(page,acceptedData,SYMBOLS.map(symbol=>symbol.split(':')[1].toLowerCase()));
         await page.locator('#market-cap-chart').screenshot({path:path.join(OUTPUT,device.name+'-market-cap-chart.png')});
         const sizeTable=await sizeTableChecks(page,acceptedData,SYMBOLS.map(symbol=>symbol.split(':')[1].toLowerCase()));
@@ -462,7 +497,7 @@ async function main() {
         const peer_sizes=await peerSizeChecks(page,origin,acceptedData,device.name);
         await page.goto(origin+'/');
         const research=await researchChecks(page,origin,device.name);
-        const assets=await verifyAssets(context.request,origin);
+        const assets=await verifyAssets(page,origin);
         summary.devices.push({name:device.name,viewport:{width:device.width,height:device.height},touch:device.touch,component_registered:true,configured_symbols:SYMBOLS.length,monthly_screenshots,page_overflow:false,csp_header_present:Boolean(csp),document_csp:metaPolicy,document_csp_enforced:blocked,cap_chart,cap_groups,size_table:sizeTable,size_profiles,peer_sizes,research,assets,diagnostics});
       } catch(error){
         await page.screenshot({path:path.join(OUTPUT,device.name+'-failure.png'),fullPage:true}).catch(()=>{});

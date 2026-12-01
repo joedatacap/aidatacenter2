@@ -4,6 +4,8 @@ from __future__ import annotations
 import calendar
 import json
 import math
+from neocloud.credit_pilot import load_credit_pilot
+from neocloud.credit_replay_example import build_credit_replay
 from neocloud.equity_edition import investment_revision
 from neocloud.market_snapshot import load_market_snapshot
 from datetime import date, datetime, timezone
@@ -270,6 +272,7 @@ def build_research(watch):
     audit = read(DATA / "equity-audit.json")
     mappings = {c["ticker"]:c for c in audit["companies"]}
     watch_sources = {s["id"]:s for s in watch["sources"]}
+    credit = load_credit_pilot()
     companies = {}
     original = {}
     for ticker in watch["focus_tickers"]:
@@ -296,6 +299,10 @@ def build_research(watch):
             company["freshness"].update(research_reviewed=report["as_of"], underwriting_cutoff=model["cutoff"])
             for key, source in model["sources"].items():
                 company["sources"]["underwriting-" + key] = {**source, "last_verified_at": report["as_of"]}
+        facilities = [row for row in credit["instruments"] if row["issuer"] == ticker]
+        if facilities:
+            company["credit_instruments"] = facilities
+            company["financing"]["credit_instrument_ids"] = [row["id"] for row in facilities]
         companies[ticker] = company
         path = DATA / "justin" / (ticker.lower()+".json")
         if path.exists():
@@ -303,7 +310,8 @@ def build_research(watch):
     benchmark_citations = [{"ticker":b["ticker"],"return_pct":b["price_audit"]["return_pct"],
                             "source":audit["sources"][b["price_audit"]["sources"][0]]["url"]}
                            for b in audit["benchmarks"]]
-    return {"call_audit":read(DATA / "underwriting/audit.json"), "benchmark_citations":benchmark_citations, "edition":max(c["as_of"] for c in companies.values()), "companies":companies, "tactical":original,
+    return {"credit_pilot": credit, "credit_replay": build_credit_replay(watch),
+            "call_audit":read(DATA / "underwriting/audit.json"), "benchmark_citations":benchmark_citations, "edition":max(c["as_of"] for c in companies.values()), "companies":companies, "tactical":original,
             "quotes":quotes, "quote_date":rows["as_of"], "market":market_history(load_market_snapshot(DATA/"market_snapshot.json"), audit)}
 
 
@@ -353,9 +361,9 @@ def make_api(research, target, base="/", history_dir=None):
     edition = research["edition"]
     api_root = base + "api/v1/"
     endpoints = {}
-    def emit(name, data):
+    def emit(name, data, resource_edition=edition):
         endpoints[name] = api_root + name + ".json"
-        write_json(folder / (name + ".json"), {"schema_version":"1.0", "edition":edition, "data":data})
+        write_json(folder / (name + ".json"), {"schema_version":"1.0", "edition":resource_edition, "data":data})
     history_dir = Path(history_dir) if history_dir else DATA/"equity-history"
     # Scheduled previews consume the same run's immutable scoring result, including
     # any entitled observation source. Otherwise build from the reviewed archive.
@@ -375,6 +383,10 @@ def make_api(research, target, base="/", history_dir=None):
     emit("companies", listing)
     emit("overview", {"research_as_of":edition, "source_freshness":{t:c["freshness"] for t,c in rows.items()}, "cohort":listing, "benchmarks":["QQQ","NVDA"], "reference_price_date":research["quote_date"],
                       "market_history_status":market["status"], "data_policy":"Dated issuer evidence, independent scenario estimates and analyst judgment. Full source registers accompany company records."})
+    emit("credit/instruments", research["credit_pilot"], research["credit_pilot"]["review_date"])
+    for facility in research["credit_pilot"]["instruments"]:
+        emit("credit/instruments/" + facility["id"], facility, facility["review_date"])
+    emit("credit/replay", research["credit_replay"], research["credit_pilot"]["review_date"])
     emit("market/history", market)
     emit("justin/scorecard",scores)
     history = []

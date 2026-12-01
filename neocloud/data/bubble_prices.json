@@ -1,0 +1,202 @@
+{
+  "source_url": "https://www.sec.gov/data/foiadocsfailsdatahtm",
+  "rights_url": "https://www.sec.gov/about/privacy-information",
+  "reviewed_at": "2026-11-30",
+  "end": "2026-10-28",
+  "windows": {
+    "return1w": {
+      "start": "2026-10-21",
+      "sessions": 5
+    },
+    "return1m": {
+      "start": "2026-09-29",
+      "sessions": 21
+    },
+    "return3m": {
+      "start": "2026-07-30",
+      "sessions": 63
+    },
+    "returnytd": {
+      "start": "2025-12-31",
+      "sessions": null
+    }
+  },
+  "companies": {
+    "WYFI": {
+      "2026-10-28": 11.87,
+      "2026-10-21": 11.66,
+      "2026-09-29": 18.53,
+      "2026-07-30": 26.25
+    },
+    "NBIS": {
+      "2026-10-28": 182.34,
+      "2026-10-21": 171.57,
+      "2026-09-29": 237.36,
+      "2026-07-30": 188.43
+    },
+    "IREN": {
+      "2026-10-28": 28.84,
+      "2026-10-21": 27.84,
+      "2026-07-30": 38.26
+    },
+    "APLD": {
+      "2026-10-28": 20.39,
+      "2026-07-30": 27.97,
+      "2025-12-31": 24.52
+    },
+    "AGPU": {
+      "2026-10-28": 8.95,
+      "2026-10-21": 8.79,
+      "2025-12-31": 7.15
+    },
+    "WULF": {
+      "2026-10-28": 13.42,
+      "2026-10-21": 12.76,
+      "2026-09-29": 15.09,
+      "2026-07-30": 17.82,
+      "2025-12-31": 11.49
+    },
+    "SHAZ": {
+      "2026-10-21": 28.0,
+      "2026-09-29": 54.17,
+      "2026-07-30": 48.77
+    },
+    "HUT": {
+      "2026-09-29": 92.86
+    },
+    "CRWV": {
+      "2026-07-30": 73.9
+    }
+  },
+  "settlements": {
+    "2026-10-28": {
+      "settlement_date": "2026-10-29",
+      "archive": "202610b"
+    },
+    "2026-10-21": {
+      "settlement_date": "2026-10-22",
+      "archive": "202610b"
+    },
+    "2026-09-29": {
+      "settlement_date": "2026-09-30",
+      "archive": "202609b"
+    },
+    "2026-07-30": {
+      "settlement_date": "2026-07-31",
+      "archive": "202607b"
+    },
+    "2025-12-31": {
+      "settlement_date": "2026-01-02",
+      "archive": "202601a"
+    }
+  },
+  "archives": {
+    "202610b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202610b.zip",
+      "sha256": "d54748d8ecba8c56c3caf41e8d0cd9cc1886275dff7a9dbd9b1c4da87cf56178",
+      "verified_available_on": "2026-11-30"
+    },
+    "202609b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202609b.zip",
+      "sha256": "a89615d5b7fe1e8dd0fc2872406467ac71e499f0d8216ef9c0afb8cc98bdd99e",
+      "verified_available_on": "2026-11-30"
+    },
+    "202607b": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202607b.zip",
+      "sha256": "dc7d52c6eaf5c3cd18cbd8f6700ed1c8f9311a2a5d2c710b74f2a697384fbdea",
+      "verified_available_on": "2026-11-30"
+    },
+    "202601a": {
+      "url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202601a.zip",
+      "sha256": "46c6a68d02a98a48ec1bf81b7ceede02703f80806e224a69c589bba336eaebb8",
+      "verified_available_on": "2026-11-30"
+    }
+  },
+  "security_ids": {
+    "WYFI": {
+      "2026-10-28": "G96115103",
+      "2026-10-21": "G96115103",
+      "2026-09-29": "G96115103",
+      "2026-07-30": "G96115103"
+    },
+    "NBIS": {
+      "2026-10-28": "N97284108",
+      "2026-10-21": "N97284108",
+      "2026-09-29": "N97284108",
+      "2026-07-30": "N97284108"
+    },
+    "IREN": {
+      "2026-10-28": "Q4982L109",
+      "2026-10-21": "Q4982L109",
+      "2026-07-30": "Q4982L109"
+    },
+    "APLD": {
+      "2026-10-28": "038169207",
+      "2026-07-30": "038169207",
+      "2025-12-31": "038169207"
+    },
+    "AGPU": {
+      "2026-10-28": "74039M408",
+      "2026-10-21": "74039M408",
+      "2025-12-31": "74039M408"
+    },
+    "WULF": {
+      "2026-10-28": "88080T104",
+      "2026-10-21": "88080T104",
+      "2026-09-29": "88080T104",
+      "2026-07-30": "88080T104",
+      "2025-12-31": "88080T104"
+    },
+    "SHAZ": {
+      "2026-10-21": "778920306",
+      "2026-09-29": "778920306",
+      "2026-07-30": "778920306"
+    },
+    "HUT": {
+      "2026-09-29": "44812J104"
+    },
+    "CRWV": {
+      "2026-07-30": "21873S108"
+    }
+  },
+  "split_review": {
+    "AGPU": {
+      "source_url": "https://stockanalysis.com/stocks/agpu/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "Last recorded split was September 30, 2025, before the earliest base; also confirmed in November 2026 10-Q."
+    },
+    "APLD": {
+      "source_url": "https://stockanalysis.com/stocks/apld/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "Last recorded split was April 13, 2022."
+    },
+    "WULF": {
+      "source_url": "https://stockanalysis.com/stocks/wulf/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "No split in any included window."
+    },
+    "IREN": {
+      "source_url": "https://stockanalysis.com/stocks/iren/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "No split recorded."
+    },
+    "WYFI": {
+      "source_url": "https://stockanalysis.com/stocks/wyfi/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "No split recorded."
+    },
+    "NBIS": {
+      "source_url": "https://stockanalysis.com/stocks/nbis/statistics/",
+      "checked": "2026-11-30",
+      "factor_in_windows": 1,
+      "note": "No split recorded."
+    }
+  },
+  "calendar_url": "https://www.nasdaq.net/PublicPages/assets/MyMID/Trade_Calendar_2026.pdf",
+  "method": "Price returns, cash distributions excluded; 5, 21, and 63 completed U.S. sessions for 1W/1M/3M. YTD starts on the prior year\u2019s final completed session. USD reference closes from SEC fails-to-deliver records; matched security identifier at both endpoints. Latest package reviewed was October second half. Archived October 28 endpoint is the latest supporting three peers in both 1W and 1M. No backfilling."
+}

@@ -1,6 +1,6 @@
 {
   "ticker": "AGPU",
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-01",
   "business_model": "Transition from Access GPU-capacity resale and ATH treasury exposure to owned Build clusters. Public information only; historical Access economics do not establish future Build margins.",
   "sources": {
     "q3": {
@@ -56,6 +56,24 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005015/f424b3_072926.htm",
       "published": "2026-07-29",
       "period": "July 17 capitalization and Series B terms"
+    },
+    "duos_q3": {
+      "title": "Duos Technologies Q3 Form 10-Q, hosting policy and Note 14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+      "published": "2026-11-16",
+      "period": "Quarter ended September 30. Hosting accounting pp. 14–15 and sale of GPUaaS subsidiary p. 42."
+    },
+    "duos_outlook": {
+      "title": "Duos November 24 Columbus hosting outlook, 8-K exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001557/ex99x1.htm",
+      "published": "2026-11-24",
+      "period": "Q4 2026 outlook, hosting includes rented GPU capacity"
+    },
+    "purchase_agreement": {
+      "title": "September 30 Georgia equity purchase agreement, sections 2.3(a), (d)–(f)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
+      "published": "2026-11-17",
+      "period": "September 30, 2026 transaction"
     }
   },
   "facts": [
@@ -557,8 +575,8 @@
   "contracts": [
     {
       "customer": "Georgia: Duos Edge AI reseller; downstream Meta 1",
-      "description": "2,304 B300 GPU cluster. Axe owns GPU SPV; Duos owns/operates facility, bears five-year power/colocation and holds seller security. October direct Meta1 MSA termination removes direct recourse.",
-      "stage": "Issuer-reported energized/provisioned; customer acceptance pending at November17 observation",
+      "description": "Axe owns the 2,304-GPU SPV. Duos owns the facility, resells compute and holds a security interest. A direct Meta 1 agreement terminated in October. The allocation of net power costs remains unresolved.",
+      "stage": "Axe reported acceptance in progress November 17. Duos reported 5 MW online in early Q4 on November 24. Signed Axe customer acceptance, first bill and site collections remain unverified.",
       "original_timing": "May15 disclosure: Q3 2026 go-live,36-month take-or-pay,approximately$21M quarterly revenue.",
       "current_timing": "November17 roadmap: Q4 2026/Q1 2027 acceptance and service; five-year contract through2031.",
       "recognition": "Technical readiness, acceptance, commencement, billing, GAAP revenue and common cash are separate gates. All Q3 sales were Access. Subsequent Build recognition not verified. At level service, a quarter of the amended term represents $18.23M of illustrative Georgia revenue. Three seller installments total $2.145M if paid during that quarter, including while service is delayed. The difference cannot establish project cash margin.",
@@ -568,7 +586,9 @@
         "q1",
         "georgia",
         "q3",
-        "release"
+        "release",
+        "duos_q3",
+        "duos_outlook"
       ],
       "conversion_case": [
         {
@@ -594,9 +614,16 @@
           "event": "Energized/provisioned; acceptance underway and revisedQ4/Q1 roadmap.",
           "state": "technical stage, not accepted revenue",
           "source": "release"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Duos reported the start of 5 MW hosting early in Q4 at Columbus and projected more than $6.5M/month of gross hosting revenue.",
+          "state": "Counterparty operational update and forward estimate. Axe signed acceptance and collection remain unverified.",
+          "source": "duos_outlook"
         }
       ],
-      "next_evidence": "Dated customer acceptance and start; schedule of recognized revenue; contract-level margin and actual customer collection. Notice that customer advances are already funded obligations, not future cash to double count."
+      "next_evidence": "Dated customer acceptance and start; schedule of recognized revenue; contract-level margin and actual customer collection. Notice that customer advances are already funded obligations, not future cash to double count.",
+      "scope_note": "The Duos November 24 outlook anticipates over $6.5M of monthly gross hosting revenue including rented GPU compute. This measures Duos revenue. It does not establish an Axe invoice, cash receipt or margin."
     },
     {
       "customer": "Three July Build customers; identities not established",
@@ -639,7 +666,35 @@
       "proxy",
       "price",
       "georgia"
-    ]
+    ],
+    "common_residual_sensitivity": {
+      "scenario_status": "illustration",
+      "hypothetical_residual_m": 10,
+      "scenarios": [
+        {
+          "date": "2026-09-30",
+          "basis": "Dated common plus prefunded anchor",
+          "shares": 21370476,
+          "residual_per_share_usd": 0.468
+        },
+        {
+          "date": "2026-11-06",
+          "basis": "Two-holder floor gives an upper bound for a positive residual",
+          "shares": 20344393,
+          "residual_per_share_usd": 0.492
+        },
+        {
+          "date": null,
+          "basis": "Illustrative higher share count",
+          "shares": 25000000,
+          "residual_per_share_usd": 0.4
+        }
+      ],
+      "sources": [
+        "q3",
+        "proxy"
+      ]
+    }
   },
   "financing": {
     "gap_12m_m": null,
@@ -655,13 +710,17 @@
     ],
     "sources": [
       "q3",
-      "georgia"
+      "georgia",
+      "duos_q3",
+      "purchase_agreement"
     ],
     "georgia_seller_payoff": {
       "as_of": "2026-09-30",
       "sources": [
         "q3",
-        "georgia"
+        "georgia",
+        "duos_q3",
+        "purchase_agreement"
       ],
       "face_m": 42.9,
       "monthly_installment_m": 0.715,
@@ -690,40 +749,100 @@
         }
       ],
       "current_unpaid_m": null,
-      "reason": "The cases count hypothetical payments. Subsequent actual payments and refinancing proceeds have not been verified.",
+      "reason": "Amounts illustrate full scheduled installments with zero set-offs. Section 2.3(a) applies qualifying closing debt against initial installments. The actual offsets, cash payments and remaining principal are unknown.",
       "net_cash_hurdle": {
-        "review_date": "2026-11-30",
+        "review_date": "2026-12-01",
         "unit": "USD millions",
         "scope": "Seller principal funded entirely by Georgia net operating cash. Excludes corporate overhead, any other capital needs and use of existing corporate cash or financing. Timing may require earlier external liquidity.",
         "formula": "Original seller face divided by assumed months producing free cash before seller payments.",
         "scenarios": [
           {
             "cash_generating_months": 12,
-            "required_monthly_net_cash_m": 3.575
+            "required_monthly_net_cash_m": 3.575,
+            "required_pre_seller_cash_margin_pct": 58.8
           },
           {
             "cash_generating_months": 9,
-            "required_monthly_net_cash_m": 4.766667
+            "required_monthly_net_cash_m": 4.766667,
+            "required_pre_seller_cash_margin_pct": 78.4
           },
           {
             "cash_generating_months": 6,
-            "required_monthly_net_cash_m": 7.15
+            "required_monthly_net_cash_m": 7.15,
+            "required_pre_seller_cash_margin_pct": 117.7
           }
         ],
         "verified_site_collections_m": null,
         "realized_site_cash_margin_pct": null,
-        "evidence_needed": "Dated customer sign-off, period-specific cash collected, site operating cash costs and a reconciliation to the seller balance."
+        "evidence_needed": "Dated customer sign-off, period-specific cash collected, site operating cash costs and a reconciliation to the seller balance.",
+        "scenario_status": "illustration",
+        "lifetime_revenue_m": 364.6,
+        "term_months": 60,
+        "assumed_monthly_collections_m": 6.076667,
+        "receipts_assumption": "Level service and same-month cash collection of the full expected contract revenue. Timing, supplier charges and settlement offsets remain unverified.",
+        "interpretation": "Six producing months require more than 100% of assumed receipts before paying any site cost. External liquidity or earlier cash receipts would be needed in that case. Installments can come due before collections."
       }
     },
     "seller_refinancing_review": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-01",
       "sources": [
-        "q3"
+        "q3",
+        "purchase_agreement",
+        "duos_q3"
       ],
       "contractual_stated_interest_pct": 0,
       "issuer_imputed_rate_pct": 17.71,
       "replacement_loan_rate_pct": null,
-      "method": "Quarterly filing uses 17.71% as an accounting estimate for similar borrowing. An actual draw would have to pay off the remaining seller balance once. The $34.32M balloon assumes all twelve monthly installments have been paid."
+      "method": "Quarterly filing uses 17.71% as an accounting estimate for similar borrowing. An actual draw would have to pay off the remaining seller balance once. The $34.32M balloon assumes all twelve monthly installments have been paid.",
+      "scenario_status": "illustration",
+      "assumptions": "Repay seller after twelve assumed full installments with zero offsets. Withhold a 2% fee from new loan proceeds. Ignore amortization, reserves and other closing costs. Rates illustrate cash sensitivity.",
+      "seller_payoff_m": 34.32,
+      "withheld_fee_pct": 2.0,
+      "gross_new_principal_m": 35.020408,
+      "fee_m": 0.700408,
+      "net_proceeds_to_seller_m": 34.32,
+      "excess_proceeds_to_common_m": 0,
+      "interest_only_scenarios": [
+        {
+          "rate_pct": 12,
+          "annual_cash_interest_m": 4.202449
+        },
+        {
+          "rate_pct": 18,
+          "annual_cash_interest_m": 6.303673
+        }
+      ],
+      "actual_replacement_draw_m": null,
+      "actual_recourse": null,
+      "actual_amortization": null,
+      "actual_payment_dates": null,
+      "failed_or_delayed": "Corporate cash, dilutive equity or renegotiation may be needed. Default could expose the pledged cluster to foreclosure."
+    },
+    "site_cost_review": {
+      "as_of": "2026-12-01",
+      "axe_disclosure": "Axe says Duos covers colocation and energy for five years.",
+      "duos_disclosure": "Duos reports utilities and pass-throughs billed to Axe as consumed. Axe bears equipment-related operating responsibilities and applicable service taxes. Duos allocated $6.09M of sale consideration to five years of hosting. That accounting allocation establishes no separate monthly cash fee.",
+      "evidence_needed": "Reconcile actual gross invoices, service order, credits and reimbursement to the net cost Axe pays.",
+      "net_power_cost_m": null,
+      "sources": [
+        "georgia",
+        "duos_q3"
+      ]
+    },
+    "cash_to_common": {
+      "basis": "Verified Georgia-period cash in USD millions. Subtract only amounts actually paid once and reconcile any project-to-parent restrictions.",
+      "waterfall": [
+        "Cash paid by customers during the period, including actual advance receipts once",
+        "Less supplier, hosting and power cash payments net of reimbursements",
+        "Less maintenance or GPU replacement capex, cash taxes and incremental working capital or reserves not already counted",
+        "Less allocated overhead, seller or successor debt service and other senior claims",
+        "Residual cash available to common holders"
+      ],
+      "verified_site_collections_m": null,
+      "net_site_operating_cash_m": null,
+      "cash_available_to_common_m": null,
+      "per_share_residual_usd": null,
+      "scope": "The $569.3M group contract liability and $147.7M consolidated cash include other projects. Q3 Access margin cannot establish Georgia Build margin."
     }
   },
   "ownership_audit": {
@@ -769,22 +888,31 @@
       "partial_economic_shares_floor": 20344393,
       "all_holder_prefunded": null,
       "fully_diluted_shares": null,
-      "interpretation": "The 9.99% blockers limit immediate exercise. The underlying warrants still exist. Other holders are outside these two proxy footnotes. September warrants and November holdings overlap and cannot be summed."
+      "interpretation": "The 9.99% blockers limit immediate exercise. The underlying warrants still exist. Other holders are outside these two proxy footnotes. September warrants and November holdings overlap and cannot be summed.",
+      "award_reconciliation": {
+        "as_of": "2026-11-06",
+        "total_outstanding_awards": 1422883,
+        "unvested_included": 1420000,
+        "vested_included": 2883,
+        "weighted_exercise_price_usd": 6.64,
+        "available_for_future_grants": 417840,
+        "proposed_additional_plan_capacity": 2000000,
+        "treatment": "Vested and unvested awards partition the total. Ungranted reserve and proposed capacity supply no issued shares. For a higher stock price, calculate incremental dilution and exercise proceeds tranche by tranche.",
+        "source": "proxy"
+      }
     }
   },
   "report": {
     "rating": "Hold / evidence-gated speculative exposure; new capital waits for acceptance and funding economics",
-    "thesis": "The November 6 proxy supports at least 20,344,393 economic shares across legal common and two disclosed warrant holders. Georgia acceptance and collections determine how much of the five-year contract reaches those shares. If Axe makes twelve scheduled seller payments, $34.32M of the original face amount still comes due by September 30, 2027. Earlier cluster-secured financing accelerates payoff. Self-funding the entire original seller price from twelve months of project cash would require $3.575M per month after site operating cash costs. Actual collections and cash margin remain unverified.",
+    "thesis": "Axe owns the equipment, but equity value depends on cash collected after site costs and the secured seller claim. Duos reports that its 5 MW Columbus hosting operation came online early in Q4. Axe last described customer acceptance as underway. We could not verify site-specific cash received by Axe, its net power bill, the remaining seller balance or executable refinancing. The November proxy establishes a floor of 20,344,393 economic shares. A 12-month value remains withheld.",
     "conviction": "Low for forward equity value; higher for the dated share/contract and earnings-quality findings.",
     "target_12m": null,
     "catalysts": [
-      "Dated Georgia service acceptance, first Build revenue and customer receipts, followed by terms for refinancing the secured seller balance.",
-      "December17 shareholder vote on plan expansion.",
-      "Georgia acceptance/service evidence in revisedQ4 2026/Q1 2027 window.",
-      "Next results: Build contribution, margins, funding and actual share issuance; date unverified."
+      "Dated customer sign-off, first billing and cash collection, with supplier, hosting, net power, capex and actual site cash margin reconciled.",
+      "Executed seller repayment or refinancing showing actual draw, fees, recourse, debt service and remaining seller principal, together with an all-holder share and warrant rollforward."
     ],
     "risks": [
-      "Duos group combines reseller, facility/power provider and secured seller roles.",
+      "Duos is the capacity reseller, hosting operator and secured seller. Axe also guarantees payment on approved end-customer obligations under a side letter.",
       "Customer nonperformance, service delays, equity funding and GPU economic obsolescence.",
       "ATH gains, receivables and liquidity can move independently of compute performance."
     ],
@@ -802,7 +930,18 @@
       "q3",
       "proxy",
       "georgia",
-      "release"
+      "release",
+      "duos_q3",
+      "duos_outlook",
+      "purchase_agreement"
+    ],
+    "existing_holder": "Hold existing speculative exposure. Reassess if acceptance slips, cash collections disappoint or financing becomes impracticable.",
+    "new_money": "Wait for evidence of collections, cash costs and financing before committing new fundamental capital.",
+    "tactical_review": "Event-driven watch over one to three months. The December 1 review sets no current entry level or tactical price objective.",
+    "strongest_counterargument": "Customer-funded deployment and already-owned GPUs could generate recurring cash for a small common-equivalent share base if collections start, reimbursements cover site costs and affordable secured refinancing closes.",
+    "decision_triggers": [
+      "Dated customer sign-off, first billing and cash collection, with supplier, hosting, net power, capex and actual site cash margin reconciled.",
+      "Executed seller repayment or refinancing showing actual draw, fees, recourse, debt service and remaining seller principal, together with an all-holder share and warrant rollforward."
     ]
   },
   "conflict_disclosure": {

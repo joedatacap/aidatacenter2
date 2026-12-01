@@ -4,6 +4,8 @@ Evidence through the US session of November 27, 2026. Friday prints postdate the
 
 ## CoreWeave
 
+**December 1 update.** Bloomberg and LCD reported the November 30 launch of the six-year, $4.3B Dalton financing. LCD estimated a 7.91–8.03% yield to maturity on the offered terms. No executed commitment, funding into escrow or draw was verified. The table below preserves the November 27 comparison. [Launch terms](https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus) · [Current pilot record](../../neocloud/data/credit_pilot/crwv-dalton.json)
+
 | Instrument and state | Size or outstanding | Price and credit support |
 |---|---|---|
 | DDTL 4.0, closed in March | $8.5B commitment, $4.583B September principal | SOFR +225bp floating, Treasury +200bp fixed (~5.9% at close), 7% disclosed effective rate. Unnamed IG AI enterprise. First lien on borrower assets, equipment, service contract and leases. Parent has limited bad-act carve-outs. Moody’s A3, DBRS A(low)/Stable at issue. Morgan Stanley and MUFG co-structured. [Term sheet](https://s205.q4cdn.com/133937190/files/doc_presentations/2026/Mar/2026-03-DDTL-4-Overview.pdf) · [DBRS](https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc) |

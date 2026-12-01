@@ -11,6 +11,7 @@ import re
 import tempfile
 from urllib.parse import urlparse
 import importlib.util
+from neocloud.bubble_data import chart_dataset
 from neocloud.equity import build_research, make_api
 from neocloud.equity_pages import render as render_equity, api_docs
 from neocloud.directory import build_directory
@@ -109,7 +110,7 @@ def build(*,base='/',output=None,release=False,history_dir=None):
     )
     brief_text = escape(brief_text).replace("\\", "\\\\").replace("\n", " ")
     html=(source/'index.html').read_text()
-    embed = embedded_json('watch-data', data)
+    embed = embedded_json('watch-data', data) + embedded_json('bubble-data', chart_dataset(data))
     html=html.replace('</body>',embed+'</body>')
     hosted=hosted_document(html).replace('__WATCH_BASE__',base)
     hosted=hosted.replace('href="./watch.css"',f'href="{base}watch.css"').replace('src="./watch.js"',f'src="{base}watch.js"')
@@ -119,12 +120,12 @@ def build(*,base='/',output=None,release=False,history_dir=None):
     # The hosted and standalone editions share the same CSS and JS.
     # Keep chart functions inside the app closure to reuse evidence and URL helpers.
     js = (source/'watch.js').read_text().replace('__EQUITY_EDITION__',equity['edition']).replace('__EQUITY_BRIEF__',brief_text)
-    for component in ('overview-charts', 'tradingview', 'market-cap-chart'):
+    for component in ('overview-charts', 'tradingview', 'market-cap-chart', 'bubble-chart'):
         marker = f'/* @include {component}.js */'
         if js.count(marker) != 1:
             raise ValueError(f'Expected one include for {component} in watch.js')
         js = js.replace(marker, (source/f'{component}.js').read_text())
-    css = '\n'.join((source/f'{name}.css').read_text() for name in ('watch', 'overview-charts', 'tradingview', 'market-cap-chart'))
+    css = '\n'.join((source/f'{name}.css').read_text() for name in ('watch', 'overview-charts', 'tradingview', 'market-cap-chart', 'bubble-chart'))
     (target/'watch.js').write_text(js)
     (target/'watch.css').write_text(css)
     audit_html = (source/'audit.html').read_text()
