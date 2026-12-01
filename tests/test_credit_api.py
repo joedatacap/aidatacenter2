@@ -44,6 +44,24 @@ def test_credit_terms_match_issuer_and_json(site, ticker, instrument_id, route):
         assert ticker not in {c["ticker"] for c in resource(site, "companies")["data"]}
 
 
+@pytest.mark.parametrize("issuer, instrument, term, source_id, expected", [
+    ("agpu", "agpu-georgia", "face_amount", "agpu-georgia-acquisition", "$42.9 million deferred purchase price"),
+    ("agpu", "agpu-georgia", "pricing_accounting_discount", "agpu-q3-dpp", "imputed interest rate of 17.71%"),
+    ("agpu", "agpu-georgia", "parent_recourse", "agpu-georgia-epa", "by Buyer to Seller"),
+    ("agpu", "agpu-georgia", "parent_recourse", "agpu-q3-guarantee", "under agreements which the Company approves in writing"),
+    ("crwv", "crwv-dalton", "facility_size", "lcd-launch", "launched a $4.3 billion term loan B"),
+    ("crwv", "crwv-dalton", "pricing", "bloomberg-launch", "Price Talk: SOFR+325"),
+])
+def test_published_terms_include_supporting_passages(site, issuer, instrument, term, source_id, expected):
+    record = resource(site, "credit/instruments/" + instrument)["data"]
+    assert source_id in record["terms"][term]["source_ids"]
+    excerpt = record["sources"][source_id]["excerpt"]
+    assert expected in excerpt
+    page = BeautifulSoup((site / "research" / issuer / "index.html").read_text(), "html.parser")
+    passage = page.select_one(f'[data-credit-term="{term}"] [data-credit-source="{source_id}"] blockquote')
+    assert passage.get_text(strip=True) == excerpt
+
+
 def test_filed_draw_through_real_api_and_financing_sources(site):
     replay = resource(site, "credit/replay")["data"]
     before, drawn, repeated, carried = replay["steps"]

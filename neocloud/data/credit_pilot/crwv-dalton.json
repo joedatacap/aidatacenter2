@@ -210,14 +210,16 @@
       "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
       "published": "2026-11-30",
       "locator": "November 30, 12:44 UTC. Lender call and deadline, borrower, issue size, term, indicative pricing and escrow.",
-      "source_kind": "secondary_market_report"
+      "source_kind": "secondary_market_report",
+      "excerpt": "Price Talk: SOFR+325, 0.00%, 98.50-99.00"
     },
     "lcd-launch": {
       "title": "PitchBook LCD · CoreWeave launches GPU financing",
       "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
       "published": "2026-11-30",
       "locator": "November 30 launch dispatch by Alvaro Ledgard, also syndicated the same day. Price talk, escrow, collateral, contract support and rating guidance.",
-      "source_kind": "secondary_market_report"
+      "source_kind": "secondary_market_report",
+      "excerpt": "CoreWeave has launched a $4.3 billion term loan B"
     },
     "sec-nov30-index": {
       "title": "SEC EDGAR daily master index, November 30, 2026",
