@@ -38,8 +38,9 @@
     "parent_recourse": {
       "value": "Direct Axe payment obligation; no nonrecourse limitation established. Separately, Axe unconditionally guarantees unpaid amounts of certain Duos Edge customers under agreements Axe approves in writing.",
       "source_ids": [
+        "agpu-georgia-8k",
         "agpu-georgia-epa",
-        "agpu-q3-dpp"
+        "agpu-q3-guarantee"
       ],
       "note": "Note 8 values the Guarantee Side Letter at approximately $1.2M at inception under ASC 460. This accounting liability is not a $1.2M contractual guarantee cap; maximum exposure and triggers require full supporting agreements."
     },
@@ -81,6 +82,7 @@
     "face_amount": {
       "value": "$42.9M contractual deferred purchase price at September 30, 2026.",
       "source_ids": [
+        "agpu-georgia-acquisition",
         "agpu-q3-dpp",
         "agpu-georgia-8k"
       ],
@@ -189,25 +191,29 @@
       "title": "Axe Compute acquires Georgia cluster SPV and extends customer term",
       "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/exh_991.htm",
       "published": "2026-10-05",
-      "locator": "September 30 acquisition; approximately $87.8M loan payoff; $42.9M deferred consideration; $715,000 installments and accelerated final balance; expected $364.6M five-year customer agreement through 2031; Duos facility/power obligations."
+      "locator": "September 30 acquisition; approximately $87.8M loan payoff; $42.9M deferred consideration; $715,000 installments and accelerated final balance; expected $364.6M five-year customer agreement through 2031; Duos facility/power obligations.",
+      "excerpt": "a $42.9 million deferred purchase price payable to Duos in monthly installments of $715,000"
     },
     "agpu-georgia-8k": {
       "title": "Axe Compute Form 8-K: September 30 Georgia acquisition",
       "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326006386/f8k_100526.htm",
       "published": "2026-10-05",
-      "locator": "Item 1.01: Axe Compute acquires 100% SPV interests; repays approximately $87.8M pre-existing debt; sixty $715,000 installments subject to earlier twelve-month or Company/affiliate cluster-financing repayment."
+      "locator": "Item 1.01: Axe Compute acquires 100% SPV interests; repays approximately $87.8M pre-existing debt; sixty $715,000 installments subject to earlier twelve-month or Company/affiliate cluster-financing repayment.",
+      "excerpt": "agreed to pay Duos a deferred purchase price of $715,000 per month for a period of 60 months"
     },
     "agpu-q3-dpp": {
       "title": "Axe Compute Q3 2026 Form 10-Q: Georgia secured deferred purchase financing",
       "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
       "published": "2026-11-17",
-      "locator": "Note 1 Acquisition of Axe Compute Acquisition Co. I, LLC; Note 8 Deferred Purchase Price and Guarantee Side Letter; MD&A Deferred Purchase Price and Critical Accounting Estimates; Item 1A Georgia reseller/secured-creditor concentration. September 30 carrying value $36,597,577; face $42.9M; 17.71% imputed discount; no stated interest."
+      "locator": "Note 1 Acquisition of Axe Compute Acquisition Co. I, LLC; Note 8 Deferred Purchase Price and Guarantee Side Letter; MD&A Deferred Purchase Price and Critical Accounting Estimates; Item 1A Georgia reseller/secured-creditor concentration. September 30 carrying value $36,597,577; face $42.9M; 17.71% imputed discount; no stated interest.",
+      "excerpt": "imputed interest rate of 17.71%"
     },
     "agpu-georgia-epa": {
       "title": "September 30 Equity Purchase Agreement, filed with Q3 Form 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/ex_1047078.htm",
       "published": "2026-11-17",
-      "locator": "Preamble identifies Axe Compute (or designated wholly owned acquisition subsidiary) as Buyer and Duos Technologies Group as Seller; Deferred Purchase Price definition and section 2.3(f) payment acceleration. Agreement effective September 30, 2026."
+      "locator": "Preamble identifies Axe Compute (or designated wholly owned acquisition subsidiary) as Buyer and Duos Technologies Group as Seller; Deferred Purchase Price definition and section 2.3(f) payment acceleration. Agreement effective September 30, 2026.",
+      "excerpt": "the Deferred Purchase Price shall be payable, subject to Section 2.3(f), by Buyer to Seller"
     },
     "agpu-q3-georgia": {
       "title": "Axe Compute Q3 2026 results and revised Georgia deployment roadmap",
@@ -220,6 +226,13 @@
       "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
       "published": "2026-11-27",
       "locator": "Entire daily index filtered for issuer CIK 1446159: no matching filing. Review occurred November 30 03:29 UTC, before that day’s ordinary SEC acceptance window."
+    },
+    "agpu-q3-guarantee": {
+      "title": "Axe Compute Q3 2026 Form 10-Q, guarantee side letter",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+      "published": "2026-11-17",
+      "locator": "Note 8, Guarantee Side Letter. The Company is Axe Compute. The guarantee applies to Duos Edge customer agreements Axe approves in writing.",
+      "excerpt": "unconditionally guarantees payment of unpaid amounts owed by certain customers of Duos Edge under agreements which the Company approves in writing"
     }
   },
   "review": {
