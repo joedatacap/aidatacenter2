@@ -358,7 +358,7 @@ async function researchChecks(page,origin,label) {
 async function verifyAssets(page,origin) {
   const request=page.request;
   const result={};
-  for(const asset of ['watch.js','watch.css','data.json','api/v1/credit/instruments.json','api/v1/credit/replay.json']){
+  for(const asset of ['watch.js','watch.css','data.json','api/v1/credit/instruments.json','api/v1/credit/replay.json','api/v1/companies/AGPU.json']){
     const expected=await fs.readFile(path.join(SITE,asset));
     const response=await request.get(origin+'/'+asset);assert(response.ok(),'Expected public asset served: '+asset);
     const actual=await response.body();assert.equal(hash(actual),hash(expected),'Served asset differs from accepted build: '+asset);
@@ -375,6 +375,16 @@ async function verifyAssets(page,origin) {
     assert.equal(await article.locator('[data-credit-status]').getAttribute('data-credit-status'),record.projection.status);
   }
   result.credit_issuer_links=catalog.map(record=>record.id);
+  const axe=JSON.parse(await fs.readFile(path.join(SITE,'api/v1/companies/AGPU.json'),'utf8')).data;
+  await page.goto(origin+'/research/agpu/');
+  const waterfall=page.locator('#georgia-cash');
+  assert(await waterfall.isVisible(),'Georgia cash review is visible');
+  for (const scenario of axe.financing.analysis.georgia_seller_payoff.net_cash_hurdle.scenarios) {
+    assert((await waterfall.innerText()).includes(scenario.required_pre_seller_cash_margin_pct.toFixed(1)+'%'),
+      'Published Georgia cash hurdle matches the issuer JSON');
+  }
+  assert.equal(axe.report.target_12m,null,'No unsupported AGPU target');
+  result.axe_cash_review=true;
   // Read only known application paths; never print or retain any returned body.
   for(const protectedPath of ['/.env','/neocloud/app.py','/AGENTS.md']){
     const response=await request.get(origin+protectedPath);const text=await response.text();

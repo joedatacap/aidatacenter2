@@ -108,6 +108,47 @@ def overview(research, href, base, offline):
     return doc+'</section>'
 
 
+def georgia_review(company):
+    report = company["report"]
+    financing = company["financing"]["analysis"]
+    costs = financing["site_cost_review"]
+    hurdle = financing["georgia_seller_payoff"]["net_cash_hurdle"]
+    refinance = financing["seller_refinancing_review"]
+    bridge = company["audit"]["ownership"]["record_date_bridge"]
+    awards = bridge["award_reconciliation"]
+    hurdles = [[str(row["cash_generating_months"]), f'${row["required_monthly_net_cash_m"]:,.3f}M',
+                f'{row["required_pre_seller_cash_margin_pct"]:.1f}%'] for row in hurdle["scenarios"]]
+    interest = [[f'{row["rate_pct"]}%', f'${row["annual_cash_interest_m"]:.2f}M']
+                for row in refinance["interest_only_scenarios"]]
+    return (
+        '<section class="section" id="georgia-cash"><h3>Georgia cash available to common shareholders</h3>'
+        f'<p>{e(company["contracts"]["register"][0]["scope_note"])}</p>'
+        f'<p>{e(costs["axe_disclosure"])} {e(costs["duos_disclosure"])} {e(costs["evidence_needed"])}</p>'
+        + sources(company, ["duos_outlook", "georgia", "duos_q3", "release"])
+        + '<h4>Can the site pay the seller from operations?</h4>'
+        + f'<p>The illustration assumes ${hurdle["lifetime_revenue_m"]:.1f}M of customer revenue collected evenly over '
+          f'{hurdle["term_months"]} months, or ${hurdle["assumed_monthly_collections_m"]:.3f}M per producing month. '
+          'Each case funds the entire original seller face. Actual Georgia collections and net cash margin remain unknown.</p>'
+        + table(["Cash-producing months", "Required monthly net cash", "Share of assumed collections"], hurdles)
+        + f'<p>{e(hurdle["interpretation"])}</p>'
+        + '<h4>What a replacement loan could cost</h4>'
+        + f'<p>{e(refinance["assumptions"])} A ${refinance["gross_new_principal_m"]:.2f}M loan would pay the '
+          f'${refinance["seller_payoff_m"]:.2f}M seller balance after fees, leaving $0 for common holders at closing.</p>'
+        + table(["Assumed fixed rate", "Illustrative annual cash interest"], interest)
+        + f'<p>{e(refinance["failed_or_delayed"])} Actual replacement terms and draws remain unverified.</p>'
+        + sources(company, ["purchase_agreement", "q3"])
+        + '<h4>Which shares participate?</h4>'
+        + f'<p>The November 6 two-holder floor is {bridge["partial_economic_shares_floor"]:,} economic shares. '
+          f'The {awards["total_outstanding_awards"]:,} outstanding awards include {awards["unvested_included"]:,} unvested '
+          f'and {awards["vested_included"]:,} vested shares. The ungranted reserve and proposed increase are separate. '
+          'An all-holder rollforward and tranche-level exercise economics are still needed for fully diluted shares.</p>'
+        + sources(company, ["proxy", "q3"])
+        + '<h4>Strongest case for existing holders</h4>'
+        + f'<p>{e(report["strongest_counterargument"])}</p><h4>Two disclosures that would change the call</h4>'
+        + '<ol>' + ''.join(f'<li>{e(trigger)}</li>' for trigger in report["decision_triggers"]) + '</ol></section>'
+    )
+
+
 def company_view(t,c,research,href,base,offline):
     underwriting=c.get("underwriting")
     prior=c.get("prior_report",c["report"])
@@ -144,11 +185,16 @@ def company_view(t,c,research,href,base,offline):
     if c.get("conflict_disclosure"):
         doc+=f'<p><b>Conflict disclosure.</b> {e(c["conflict_disclosure"]["text"])}</p>'
     tac=research["tactical"].get(t)
-    if tac:
+    if r.get("tactical_review"):
+        doc+=f'<p><b>30–90 day trading view.</b> {e(r["tactical_review"])}</p>'
+    elif tac:
         doc+=f'<p><b>30–90 day trading view.</b> {e(tac["rating"])} existing shares · {e(tac["new_money"])} on new capital. Conditional objective ${tac["objective"]["price"]:.2f}. {e(tac["objective"]["condition"])}</p>'
     else:
         doc+='<p class="muted">Tactical coverage has yet to open for this stock.</p>'
-    doc+='<section class="section"><h3>What changes the call</h3>'+table(["Next catalyst","Principal risk","Reassess if"],[[e(narrative(r[k][0])) if r[k] else "Unavailable" for k in ("catalysts","risks","invalidation")]])+'</section>'
+    if t == "AGPU" and "site_cost_review" in c["financing"]["analysis"]:
+        doc+=georgia_review(c)
+    else:
+        doc+='<section class="section"><h3>What changes the call</h3>'+table(["Next catalyst","Principal risk","Reassess if"],[[e(narrative(r[k][0])) if r[k] else "Unavailable" for k in ("catalysts","risks","invalidation")]])+'</section>'
     models=c["financials"]["models"]
     doc+='<h3>Forward financials</h3><p>Justin’s independent base case. Figures use each issuer’s fiscal year. Contract-only estimates appear under scenario assumptions.</p>'
     doc+=table(["Fiscal year",*LABELS.values()],[[str(m["year"]),*[cash(m["metrics"][k]) for k in METRICS]] for m in models if m["scenario"]=="base"])
