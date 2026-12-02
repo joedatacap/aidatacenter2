@@ -1,0 +1,1292 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-12-02",
+  "data": {
+    "schema_version": "1.0",
+    "ticker": "CRWV",
+    "review_date": "2026-12-02",
+    "cutoff": "2026-11-27T09:00:00Z",
+    "target_date": "2027-11-27",
+    "unit": "USD millions and shares millions except modeled per-share USD and percent changes",
+    "reference": {
+      "price": null,
+      "as_of": "2026-11-25",
+      "source": "underwriting-quote",
+      "basis": "Dated attributed reference displayed in the existing underwriting report; raw provider price excluded from this decision resource."
+    },
+    "call": {
+      "rating": "Hold / no new fundamental Buy",
+      "summary": "At the 2026-11-25 reference session, the unchanged conditional base value is $48.60 (+14.17%). That is below the authored 30% upside hurdle. The newer financing evidence does not yet establish incremental usable cash or remove execution risk.",
+      "driver": "Collect the stated customer deposits, finance installed equipment with actually closed project facilities, and retain attractive renewal pricing. The base requires $7.74 billion net hypothetical equity and 206.19 million financing shares, far beyond the 35 million-share September 30 ATM capacity.",
+      "strongest_objection": "Management says project loans, prepayments and operating cash can cover the significant majority of capital needs; new contracts and paid-off GPUs may make this model too conservative. Conversely even 6.8 x EBITDA assumes 60% normalized unlevered cash conversion after maintenance replacement and tax, which is not established by disclosures.",
+      "falsifier": "A Buy case needs confirmed collection of the approximately $9 billion deposits expected by roughly February 2027, sufficient closed project financing to replace the hypothetical debt draws, and a credible replacement-capex burden. Failure to obtain that funding or cash conversion invalidates the base rather than creating an automatic equity rescue.",
+      "rating_hurdle": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified."
+    },
+    "holder": {
+      "label": "Existing holder",
+      "assessment": "Hold",
+      "rationale": "At the 2026-11-25 reference session, the unchanged conditional base value is $48.60 (+14.17%). That is below the authored 30% upside hurdle. The newer financing evidence does not yet establish incremental usable cash or remove execution risk."
+    },
+    "new_money": {
+      "label": "New fundamental money",
+      "assessment": "Wait",
+      "rationale": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified."
+    },
+    "prior_call": {
+      "as_of": "2026-11-27",
+      "rating": "Hold / no new fundamental Buy",
+      "thesis": "Hold / no new fundamental Buy at the dated reference close. The illustrative base value is $48.60 (+14.2%), below a 30% analyst risk-margin hurdle. Its cash path still needs $26.08 billion of gross new borrowing plus $7.90 billion of gross equity, neither assured. This is a conditional scenario, not a firm fair-value target.",
+      "target_12m": 48.601636089625664,
+      "target_date": "2027-11-27",
+      "expected_return_pct": 14.168748155099053,
+      "kind": "Justin investment judgment",
+      "conviction": "Conditional on modeled funding",
+      "version_id": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd",
+      "recorded_at": "2026-11-27T09:21:04.048194+00:00",
+      "source_path": "neocloud/data/equity-history/versions/crwv/12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd.json",
+      "reproducible": true,
+      "content_sha256": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd",
+      "unchanged": true,
+      "unchanged_basis": "Investment stance, target date, modeled value and return; new evidence commentary can change.",
+      "release": {
+        "published_at": "2026-11-28T02:22:12+00:00",
+        "source_url": "https://github.com/joedatacap/aidatacenter2/issues/30#issuecomment-7232315969"
+      },
+      "legacy_report": {
+        "rating": "Hold / no new fundamental Buy until financing and replacement economics are verified",
+        "thesis": "Contracted revenue supports a multi-year operating ramp, but a cash-intensive delivery model can increase debt faster than cash generation. The question is not whether backlog is large; it is how much sustainable unlevered cash survives hardware replacement and then belongs to common shareholders.",
+        "target_12m": null,
+        "target_reason": "No independently verified replacement-capex/cash-conversion or horizon fully diluted claims bridge. Publishing a single target would overstate the evidence.",
+        "conviction": "Low on fair value; moderate on identified financing and delivery risks. Six explicit cases are decision sensitivities, not consensus estimates.",
+        "as_of": "2026-11-26"
+      }
+    },
+    "instruments": [
+      {
+        "id": "crwv-dalton",
+        "name": "Dalton, Georgia · Meta-linked GPU term loan B 4.5",
+        "status": "in_syndication",
+        "period": "2026-11-30 syndication",
+        "amount_usd_m": 4300,
+        "amount_basis": "Latest reported marketed/committed/proposed size; not funded cash or outstanding debt.",
+        "rationale": "The latest facility terms and subsequent disclosure are evidence about possible funding. No verified draw enters the current bridge. Its rate is not substituted for the whole company's borrowing cost.",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch",
+          "ubs-cfo-20261201",
+          "sec-dec1-atom"
+        ],
+        "source_register": {
+          "bloomberg-syndication": {
+            "title": "Bloomberg via The Business Times — proposed Meta-linked Dalton GPU financing",
+            "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+            "published": "2026-11-26",
+            "locator": "Published November 26 at 07:58 Singapore; financing, escrow, initial-yield discussion and unfinished-terms paragraphs. Original dispatch reported November 25."
+          },
+          "bloomberg-original": {
+            "title": "Bloomberg — CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+            "published": "2026-11-25",
+            "locator": "Dated headline and search metadata; original article full text unavailable to review client. Details checked in accessible Bloomberg syndication."
+          },
+          "crwv-q3-10q": {
+            "title": "CoreWeave Q3 2026 Form 10-Q — existing debt at September 30",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+            "published": "2026-11-12",
+            "locator": "Note 10, debt obligations table and Delayed Draw Term Loans subsections; September 30 balance column."
+          },
+          "ddtl4-rating": {
+            "title": "Morningstar DBRS assigns A (low)/Stable to CCAC VIII and its existing $8.5B DDTL",
+            "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+            "published": "2026-04-03",
+            "locator": "Rating assignment and borrower description; $8.5B facility with Meta MSA, two tranches, three sites."
+          },
+          "sec-nov27-index": {
+            "title": "SEC daily master index — November 27, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+            "published": "2026-11-27",
+            "locator": "CIK 1769628 filter on the latest completed US-session index before the early November 30 review."
+          },
+          "bloomberg-launch": {
+            "title": "Bloomberg News · launch notice for CoreWeave TLB 4.5",
+            "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+            "published": "2026-11-30",
+            "locator": "November 30, 12:44 UTC. Lender call and deadline, borrower, issue size, term, indicative pricing and escrow."
+          },
+          "lcd-launch": {
+            "title": "PitchBook LCD · CoreWeave launches GPU financing",
+            "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+            "published": "2026-11-30",
+            "locator": "November 30 launch dispatch by Alvaro Ledgard, also syndicated the same day. Price talk, escrow, collateral, contract support and rating guidance."
+          },
+          "sec-nov30-index": {
+            "title": "SEC EDGAR daily master index, November 30, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+            "published": "2026-11-30",
+            "locator": "Daily dissemination table, issuer CIK 1769628. No entry for this issuer."
+          },
+          "ubs-cfo-20261201": {
+            "title": "CoreWeave CFO at UBS, December 1 — secondary-hosted conference transcript",
+            "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+            "published": "2026-12-01",
+            "locator": "CFO Nitin Agrawal, first credit-access question, transcript lines 168–176; later funding question, lines 277–281. Event December 1 at 11:35 a.m. Eastern."
+          },
+          "ubs-issuer-event-20261201": {
+            "title": "CoreWeave investor relations — December 1 UBS conference event",
+            "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+            "published": "2026-12-01",
+            "locator": "Issuer event page: December 1, 2026 at 11:35 a.m. Eastern, with webcast link."
+          },
+          "sec-dec1-atom": {
+            "title": "SEC CoreWeave issuer Atom feed — December 1 entries checked December 2",
+            "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+            "published": "2026-12-01",
+            "locator": "CIK 1769628, 20 most recent entries. Form 144, accession 0001950047-26-011717, December 1 at 16:34 ET, followed by November 24 Forms 4."
+          }
+        },
+        "events": [
+          {
+            "id": "crwv-dalton-market-proposal-20261125",
+            "kind": "proposal",
+            "date": "2026-11-25",
+            "amount_usd_m": 4500,
+            "source_ids": [
+              "bloomberg-original"
+            ],
+            "description": "Bloomberg reported banks preparing a possible $4.5B Meta-linked loan sale. The original dated headline was located; details were checked in its November 26 syndication. This is a reported proposal, not signed funding.",
+            "scope_id": "crwv-dalton",
+            "economic_id": "crwv-dalton-market-proposal-20261125",
+            "available_date": "2026-11-25"
+          },
+          {
+            "id": "crwv-dalton-proposal-detail-20261126",
+            "kind": "proposal",
+            "date": "2026-11-26",
+            "amount_usd_m": 4500,
+            "source_ids": [
+              "bloomberg-syndication"
+            ],
+            "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds.",
+            "scope_id": "crwv-dalton",
+            "economic_id": "crwv-dalton-proposal-detail-20261126",
+            "available_date": "2026-11-26"
+          },
+          {
+            "id": "crwv-dalton-syndication-20261130",
+            "kind": "syndication",
+            "date": "2026-11-30",
+            "amount_usd_m": 4300,
+            "source_ids": [
+              "bloomberg-launch",
+              "lcd-launch"
+            ],
+            "description": "Banks launched the six-year TLB 4.5 at a revised $4.3B marketed size. Binding commitments, escrow funding and any draw remain unverified. The launch posts zero cash and zero debt.",
+            "scope_id": "crwv-dalton",
+            "economic_id": "crwv-dalton-syndication-20261130",
+            "available_date": "2026-11-30"
+          }
+        ],
+        "review": {
+          "checked": [
+            {
+              "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+              "finding": "Read the accessible November 26 Singapore syndication on November 30. Its state is preparation/price talk; no binding commitment, assigned rating or actual draw is established."
+            },
+            {
+              "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+              "finding": "SEC submissions endpoint opened through web on November 30. The research client exposed raw JSON without a parsed complete recent-filing list, so this alone does not establish that no later filing exists."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+              "finding": "Direct SEC daily-index review by the integrating agent found no CIK 1769628 entry on November 27, the latest completed US filing session before this early November 30 check. This does not assert complete later-filing absence across every date."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+              "finding": "Primary November 12 filing is accessible. Existing September principal balances and Note 10 terms are precedents, not evidence of cash drawn on the subsequently reported Dalton loan."
+            },
+            {
+              "url": "https://investors.coreweave.com/news/",
+              "finding": "Issuer news index opened November 30, but dynamic announcement rows did not render. Targeted issuer searches did not identify a Dalton signed or closed financing announcement; issuer-index coverage is incomplete."
+            },
+            {
+              "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+              "finding": "Read the primary April 3 DBRS action identifying CCAC VIII and its existing $8.5B DDTL. No verified legal mapping connects that rating to the proposed $4.5B Dalton package. No Dalton-specific rating action was located in bounded DBRS, Moody’s and S&P searches."
+            },
+            {
+              "url": "https://ratings.moodys.com/ratings-news/467127",
+              "finding": "Existing CoreWeave rating page opened with no readable body. Its title/search context does not verify an assigned Dalton rating."
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+              "finding": "November 25 headline/metadata located in search; full article access failed. Used accessible syndication for detailed claims. Dated November 27–28 secondary follow-ups still describe an unpriced proposed package, not new primary closing evidence."
+            },
+            {
+              "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+              "finding": "December 1 review found Bloomberg’s November 30 lender notice with named borrower, marketing terms and December 3 deadline."
+            },
+            {
+              "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+              "finding": "LCD corroborates the launch and identifies an estimated launch yield and collateral. Its rating language remains prospective."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+              "finding": "Read the completed November 30 daily index on December 1. It contained no CoreWeave CIK 1769628 entry. The issuer submissions feed at the time showed a November 24 Form 4 as the latest entry."
+            },
+            {
+              "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+              "finding": "December 1 CFO comments corroborate the November 30 marketing launch and SOFR + 325 pricing discussion. He expresses confidence in closing rather than reporting a completed close or draw. The $4.3B amount is sourced to the older launch reports, not attributed to this CFO passage."
+            },
+            {
+              "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+              "finding": "Issuer event page verifies December 1 at 11:35 a.m. Eastern. Webcast playback was inaccessible after the public redirect; no audio verification is claimed. Management wording is sourced separately to the secondary-hosted transcript."
+            },
+            {
+              "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+              "finding": "On December 2, the latest entry was the December 1 Form 144 (accession 0001950047-26-011717); the next entry was a November 24 Form 4. The retrieved feed contained no intervening debt-agreement filing."
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261201.idx",
+              "finding": "December 1 daily index was inaccessible through the web review tool. The issuer Atom check above supplies a separately scoped primary filing review."
+            },
+            {
+              "url": "https://www.ajupress.com/view/20261201075900691",
+              "finding": "December 1, 08:00 Korea report, citing Bloomberg, repeats the $4.3B six-year loan sale and reports early demand above the offer size. This remains secondary market demand reporting, not signed allocations, final pricing or cash settlement."
+            }
+          ],
+          "gap": "Reviewed December 2 after the December 1 US session. The November 30 syndication and pricing discussion are corroborated by December 1 CFO remarks in a secondary-hosted transcript; issuer event timing is verified but webcast audio could not be inspected. The public SEC Atom feed check is scoped to its returned entries; the December 1 daily-index URL was inaccessible in the review client. No matching signed agreement, final allocation, agency rating assignment, funded escrow or actual withdrawal was verified. Preserve $4.3B as the November 30 marketed amount and the separate December 3 indication deadline. Review freshness changes no debt or cash; only separately documented economic events can do so."
+        },
+        "movements": {
+          "actual_incremental_unrestricted_cash_usd_m": 0.0,
+          "actual_incremental_restricted_cash_usd_m": 0.0,
+          "actual_incremental_debt_usd_m": 0.0,
+          "modeled_new_debt_delta_usd_m": 0.0,
+          "modeled_equity_delta_usd_m": 0.0,
+          "modeled_new_shares_delta_m": 0.0,
+          "modeled_dilution_delta_pct": 0.0,
+          "modeled_value_per_share_delta": 0.0
+        },
+        "replay": {
+          "schema_version": "1.0",
+          "scope_id": "crwv-dalton",
+          "as_of": "2026-12-02",
+          "balance_as_of": "2026-09-30",
+          "included_event_ids": [],
+          "balances": {
+            "unrestricted_cash_usd_m": null,
+            "restricted_cash_usd_m": null,
+            "debt_usd_m": null,
+            "customer_advance_liability_usd_m": null
+          },
+          "known_net_movements": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0,
+            "debt_usd_m": 0.0,
+            "customer_advance_liability_usd_m": 0.0
+          },
+          "gross_cash_inflows": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0
+          },
+          "applied_event_ids": [],
+          "already_in_opening_event_ids": [],
+          "duplicate_observation_ids": [],
+          "unknown_event_ids": [],
+          "history": [
+            {
+              "event_id": "crwv-dalton-market-proposal-20261125",
+              "economic_id": "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal",
+              "date": "2026-11-25",
+              "available_date": "2026-11-25",
+              "kind": "proposal",
+              "treatment": "evidence_only_no_cash_or_debt",
+              "before": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              },
+              "after": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              }
+            },
+            {
+              "event_id": "crwv-dalton-proposal-detail-20261126",
+              "economic_id": "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal",
+              "date": "2026-11-26",
+              "available_date": "2026-11-26",
+              "kind": "proposal",
+              "treatment": "evidence_only_no_cash_or_debt",
+              "before": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              },
+              "after": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              }
+            },
+            {
+              "event_id": "crwv-dalton-syndication-20261130",
+              "economic_id": "crwv-dalton/crwv-dalton-syndication-20261130/syndication",
+              "date": "2026-11-30",
+              "available_date": "2026-11-30",
+              "kind": "syndication",
+              "treatment": "evidence_only_no_cash_or_debt",
+              "before": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              },
+              "after": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": null,
+                "customer_advance_liability_usd_m": null
+              }
+            }
+          ],
+          "observations": {
+            "crwv-dalton/crwv-dalton-market-proposal-20261125": "4a0d6a892f105df93d31980feb04e06a12b2a54362af32e66955abf8a1590a7d",
+            "crwv-dalton/crwv-dalton-proposal-detail-20261126": "29b7402bfa77b823678b375a89ac56f6d53f9cf598f7e9f2321c4ca3bba2dbbb",
+            "crwv-dalton/crwv-dalton-syndication-20261130": "6263b8b554151b0aa51ce88a14800fe66963a42efc9316c6bae5afce2061b8d3"
+          },
+          "economic_events": {
+            "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal": "6b2cd97c1c430536d2b32ea81317c108e610b30e50ec830fd64f277c204ad985",
+            "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal": "c81b83fa5e27cce3798a67dd21d59b909e86ba74a844ecd360775b6703818945",
+            "crwv-dalton/crwv-dalton-syndication-20261130/syndication": "d9124f0d5eb98cca53b05b0fc2472f8ffedb0c32c376a38bf78eedd956da60e7"
+          },
+          "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity.",
+          "actual_incremental_movements": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0,
+            "debt_usd_m": 0.0,
+            "customer_advance_liability_usd_m": 0.0
+          }
+        }
+      },
+      {
+        "id": "RATE-CRWV-DDTL55",
+        "name": "CoreWeave DDTL 5.5",
+        "status": "draw_already_in_opening",
+        "period": "2026-08-12 disclosed-by date; opening 2026-09-30",
+        "amount_usd_m": 1200,
+        "amount_basis": "Historical documented gross draw; not a new post-opening cash receipt.",
+        "rationale": "The real earlier draw changes the historical event ledger. The September statement already contains this facility, so posting it again would double-count financing. Purpose-restricted gross proceeds do not establish net available parent cash.",
+        "source_ids": [
+          "ddtl55-first-draw",
+          "ddtl55-purposes",
+          "v2-crwv-q"
+        ],
+        "source_register": {
+          "rate-crwv-ddtl55": {
+            "title": "August financing 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+            "published": "2026-08-10",
+            "locator": "Item 1.01, DDTL 5.5 Facility"
+          },
+          "ddtl55-purposes": {
+            "title": "DDTL 5.5 credit agreement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm",
+            "published": "2026-08-10",
+            "locator": "Sections 3.11 and 5.08, permitted uses of proceeds"
+          },
+          "ddtl55-first-draw": {
+            "title": "CoreWeave June-quarter 10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+            "published": "2026-08-12",
+            "locator": "Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver."
+          },
+          "v2-crwv-q": {
+            "title": "CoreWeave September-quarter 10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+            "published": "2026-11-12",
+            "locator": "Note 10, debt table, DDTL 5.5 Facility, September 30 principal"
+          }
+        },
+        "historical_gross_project_receipt_usd_m": 1200.0,
+        "historical_net_project_receipt_usd_m": null,
+        "opening_facility_principal_usd_m": 1555.0,
+        "events": [
+          {
+            "id": "signed",
+            "kind": "commitment",
+            "date": "2026-08-07",
+            "available_date": "2026-08-10",
+            "amount_usd_m": 2600,
+            "source_ids": [
+              "rate-crwv-ddtl55"
+            ],
+            "description": "The borrower signed on August 7. The August 10 filing disclosed the conditional facility."
+          },
+          {
+            "id": "reported-draw",
+            "economic_id": "initial-ddtl55-funding",
+            "kind": "draw",
+            "date": "2026-08-12",
+            "date_precision": "disclosed_by",
+            "available_date": "2026-08-12",
+            "amount_usd_m": 1200,
+            "cash_scope": "restricted",
+            "cash_amount_basis": "gross_before_fees",
+            "source_ids": [
+              "ddtl55-first-draw",
+              "ddtl55-purposes"
+            ],
+            "description": "By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed."
+          }
+        ],
+        "movements": {
+          "actual_incremental_unrestricted_cash_usd_m": 0.0,
+          "actual_incremental_restricted_cash_usd_m": 0.0,
+          "actual_incremental_debt_usd_m": 0.0,
+          "modeled_new_debt_delta_usd_m": 0.0,
+          "modeled_equity_delta_usd_m": 0.0,
+          "modeled_new_shares_delta_m": 0.0,
+          "modeled_dilution_delta_pct": 0.0,
+          "modeled_value_per_share_delta": 0.0
+        },
+        "replay": {
+          "schema_version": "1.0",
+          "scope_id": "RATE-CRWV-DDTL55",
+          "as_of": "2026-12-02",
+          "balance_as_of": "2026-09-30",
+          "included_event_ids": [],
+          "balances": {
+            "unrestricted_cash_usd_m": null,
+            "restricted_cash_usd_m": null,
+            "debt_usd_m": 1555.0,
+            "customer_advance_liability_usd_m": null
+          },
+          "known_net_movements": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0,
+            "debt_usd_m": 0.0,
+            "customer_advance_liability_usd_m": 0.0
+          },
+          "gross_cash_inflows": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0
+          },
+          "applied_event_ids": [],
+          "already_in_opening_event_ids": [
+            "RATE-CRWV-DDTL55/initial-ddtl55-funding"
+          ],
+          "duplicate_observation_ids": [],
+          "unknown_event_ids": [],
+          "history": [
+            {
+              "event_id": "signed",
+              "economic_id": "RATE-CRWV-DDTL55/signed/commitment",
+              "date": "2026-08-07",
+              "available_date": "2026-08-10",
+              "kind": "commitment",
+              "treatment": "evidence_only_no_cash_or_debt",
+              "before": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": 1555.0,
+                "customer_advance_liability_usd_m": null
+              },
+              "after": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": 1555.0,
+                "customer_advance_liability_usd_m": null
+              }
+            },
+            {
+              "event_id": "reported-draw",
+              "economic_id": "RATE-CRWV-DDTL55/initial-ddtl55-funding",
+              "date": "2026-08-12",
+              "available_date": "2026-08-12",
+              "kind": "draw",
+              "treatment": "already_in_opening_no_movement",
+              "before": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": 1555.0,
+                "customer_advance_liability_usd_m": null
+              },
+              "after": {
+                "unrestricted_cash_usd_m": null,
+                "restricted_cash_usd_m": null,
+                "debt_usd_m": 1555.0,
+                "customer_advance_liability_usd_m": null
+              }
+            }
+          ],
+          "observations": {
+            "RATE-CRWV-DDTL55/signed": "a8a19e6eedb2ed3b23486d6e9064291fd4afd579b1b731d1881c3c4dab0416e5",
+            "RATE-CRWV-DDTL55/reported-draw": "083215b1f107eb6b945875a65689c2653300d8fa29e10b41f077f4cea3838661"
+          },
+          "economic_events": {
+            "RATE-CRWV-DDTL55/signed/commitment": "c283c96e67086451fde57645f6ec092797b16a6ae7f1ccf98c6f4609365e888d",
+            "RATE-CRWV-DDTL55/initial-ddtl55-funding": "2027538b4336887fca0a4d545091e43bf5961928dce969655db7bad2838c42aa"
+          },
+          "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity.",
+          "actual_incremental_movements": {
+            "unrestricted_cash_usd_m": 0.0,
+            "restricted_cash_usd_m": 0.0,
+            "debt_usd_m": 0.0,
+            "customer_advance_liability_usd_m": 0.0
+          }
+        }
+      }
+    ],
+    "funding": {
+      "as_of": "2026-09-30",
+      "period_start": "2026-10-01",
+      "period_end": "2027-11-27",
+      "base": {
+        "funding_gap": 7741.87819107825,
+        "gross_equity": 7899.875705181889,
+        "issuance_fees": 157.9975141036378,
+        "new_shares": 206.1930860329885,
+        "post_financing_shares": 777.3188100329885,
+        "dilution_pct": 28.455902929147094,
+        "financing_dilution_pct": 26.52619277593937,
+        "value_per_share": 48.601636089625664,
+        "return_pct": 14.168748155099053,
+        "target_debt": 58721.03406915583,
+        "target_cash": 3000.0,
+        "cash_interest": 4825.473308477081,
+        "new_debt": 26078.08219178082,
+        "total_principal_repayment": 14862.04812262499,
+        "scheduled_principal_repayment": 12384.764383561644,
+        "modeled_new_facility_amortization": 2477.283739063347
+      },
+      "after_evidenced_events": {
+        "funding_gap": 7741.87819107825,
+        "gross_equity": 7899.875705181889,
+        "issuance_fees": 157.9975141036378,
+        "new_shares": 206.1930860329885,
+        "post_financing_shares": 777.3188100329885,
+        "dilution_pct": 28.455902929147094,
+        "financing_dilution_pct": 26.52619277593937,
+        "value_per_share": 48.601636089625664,
+        "return_pct": 14.168748155099053,
+        "target_debt": 58721.03406915583,
+        "target_cash": 3000.0,
+        "cash_interest": 4825.473308477081,
+        "new_debt": 26078.08219178082,
+        "total_principal_repayment": 14862.04812262499,
+        "scheduled_principal_repayment": 12384.764383561644,
+        "modeled_new_facility_amortization": 2477.283739063347
+      },
+      "delta": {
+        "funding_gap": 0.0,
+        "gross_equity": 0.0,
+        "issuance_fees": 0.0,
+        "new_shares": 0.0,
+        "post_financing_shares": 0.0,
+        "dilution_pct": 0.0,
+        "financing_dilution_pct": 0.0,
+        "value_per_share": 0.0,
+        "return_pct": 0.0,
+        "target_debt": 0.0,
+        "target_cash": 0.0,
+        "cash_interest": 0.0,
+        "new_debt": 0.0,
+        "total_principal_repayment": 0.0,
+        "scheduled_principal_repayment": 0.0,
+        "modeled_new_facility_amortization": 0.0
+      },
+      "status": "no_incremental_evidenced_funding",
+      "assessment": "These observations add no post-opening financing; the dated conditional base case is unchanged.",
+      "sources_and_uses": {
+        "sources": {
+          "opening_usable_cash": 4122,
+          "operating_cash_flow_before_interest": 18428.975342465754,
+          "additional_prepayments": 0,
+          "closed_transaction_net_cash": 0,
+          "new_debt": 26078.08219178082,
+          "net_hypothetical_equity": 7741.878191078252
+        },
+        "uses": {
+          "capex": 33078.260869565216,
+          "cash_interest": 4825.473308477081,
+          "other_uses": 605.1534246575343,
+          "principal_repayment": 14862.04812262499,
+          "ending_cash": 3000.0
+        },
+        "residual_usd_m": 0.0,
+        "prepayments_already_in_ocf": 9000,
+        "note": "Embedded customer receipts are memorandum only, never an additional funding source. Gross equity less issuance fees equals the remaining net funding gap."
+      },
+      "periods": [
+        {
+          "id": "2026Q4",
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "days": 92,
+          "opening_cash": 4122,
+          "ocf_before_interest": 7634.400000000001,
+          "prepayments_embedded": 6000,
+          "prepayments_added": 0,
+          "capex": 9000,
+          "other_uses": 42.0,
+          "cash_interest": 938.8480355920602,
+          "new_debt": 2500,
+          "debt_repayment": 2433,
+          "transaction_net_cash": 0,
+          "transaction_debt_change": 0,
+          "transaction_shares": 0,
+          "convertible_principal_removed": 0.0,
+          "conversion_shares": 0.0,
+          "cash_before_equity": 1842.5519644079413,
+          "equity_gap": 1157.4480355920587,
+          "gross_equity": 1181.0694240735293,
+          "issuance_fees": 23.621388481470586,
+          "new_shares": 30.826858352870545,
+          "ending_cash": 3000.0,
+          "ending_debt": 47572,
+          "ending_shares": 586.9525823528705,
+          "note": "Full Q4 from reported September 30 opening. Revenue is within implied FY2026 outlook range, EBITDA margin and cash capex 9000 are analyst assumptions. Gross customer receipts enter OCF once; subtract 20% prepaid service recognition and 300 other cash working capital/tax use. Debt repayment 2433 is reported remainder 2026; new debt is conditional gross, inclusive of any refinancing.17 finance-lease cash payment plus 1% gross new-debt issuance fee is separate; no post-opening new-loan amortization starts before 2027 by analyst assumption. Receipt timing can cause a larger intraperiod deficit. Modeled cash capex excludes capitalized financing interest; interest is charged once by the debt model."
+        },
+        {
+          "id": "2027Q1",
+          "start": "2027-01-01",
+          "end": "2027-03-31",
+          "days": 90,
+          "opening_cash": 3000.0,
+          "ocf_before_interest": 4992.712328767123,
+          "prepayments_embedded": 3000,
+          "prepayments_added": 0,
+          "capex": 7800.0,
+          "other_uses": 153.12328767123287,
+          "cash_interest": 959.294245215151,
+          "new_debt": 6410.958904109589,
+          "debt_repayment": 2987.283918183524,
+          "transaction_net_cash": 0,
+          "transaction_debt_change": 0,
+          "transaction_shares": 0,
+          "convertible_principal_removed": 0.0,
+          "conversion_shares": 0.0,
+          "cash_before_equity": 2503.9697818068034,
+          "equity_gap": 496.03021819319656,
+          "gross_equity": 506.1532838706088,
+          "issuance_fees": 10.123065677412177,
+          "new_shares": 13.211006286915897,
+          "ending_cash": 3000.0,
+          "ending_debt": 50995.67498592607,
+          "ending_shares": 600.1635886397864,
+          "note": "Analyst quarter/stub timing: revenue weight 23% of FY, capex weight 30%; partialQ4 uses 58/92. Annual gross new debt 26000 and reported 2027 principal 10974 allocated by calendar days, not a verified contractual quarter schedule. Additional new-facility amortization 281.366 assumes 20% annual repayment on midpoint outstanding post-opening project draws, beginning 2027, separate from the disclosed old-debt schedule. Gross customer receipts 3000 already embedded in OCF; no financing add-back.20% revenue is assumed prepaid recognition, other working-capital/tax use 500/year. Finance leases 361/year and 1% gross new-debt issuance fees paid separately. New debt is conditional; scheduled repayments exclude further mandatory cash sweeps. Modeled cash capex excludes capitalized financing interest; interest is charged once by the debt model."
+        },
+        {
+          "id": "2027Q2",
+          "start": "2027-04-01",
+          "end": "2027-06-30",
+          "days": 91,
+          "opening_cash": 3000.0,
+          "ocf_before_interest": 2083.3424657534247,
+          "prepayments_embedded": 0,
+          "prepayments_added": 0,
+          "capex": 7020.000000000001,
+          "other_uses": 154.82465753424657,
+          "cash_interest": 1047.7991932922362,
+          "new_debt": 6482.191780821918,
+          "debt_repayment": 3327.891874134035,
+          "transaction_net_cash": 0,
+          "transaction_debt_change": 0,
+          "transaction_shares": 0,
+          "convertible_principal_removed": 0.0,
+          "conversion_shares": 0.0,
+          "cash_before_equity": 15.018521614823385,
+          "equity_gap": 2984.9814783851766,
+          "gross_equity": 3045.8994677399764,
+          "issuance_fees": 60.91798935479953,
+          "new_shares": 79.50041677080824,
+          "ending_cash": 3000.0000000000005,
+          "ending_debt": 54149.974892613944,
+          "ending_shares": 679.6640054105947,
+          "note": "Analyst quarter/stub timing: revenue weight 24% of FY, capex weight 27%; partialQ4 uses 58/92. Annual gross new debt 26000 and reported 2027 principal 10974 allocated by calendar days, not a verified contractual quarter schedule. Additional new-facility amortization 591.908 assumes 20% annual repayment on midpoint outstanding post-opening project draws, beginning 2027, separate from the disclosed old-debt schedule. Gross customer receipts 0 already embedded in OCF; no financing add-back.20% revenue is assumed prepaid recognition, other working-capital/tax use 500/year. Finance leases 361/year and 1% gross new-debt issuance fees paid separately. New debt is conditional; scheduled repayments exclude further mandatory cash sweeps. Modeled cash capex excludes capitalized financing interest; interest is charged once by the debt model."
+        },
+        {
+          "id": "2027Q3",
+          "start": "2027-07-01",
+          "end": "2027-09-30",
+          "days": 92,
+          "opening_cash": 3000.0000000000005,
+          "ocf_before_interest": 2173.972602739726,
+          "prepayments_embedded": 0,
+          "prepayments_added": 0,
+          "capex": 5980.0,
+          "other_uses": 156.5260273972603,
+          "cash_interest": 1131.6327186256963,
+          "new_debt": 6553.424657534247,
+          "debt_repayment": 3663.1924111750445,
+          "transaction_net_cash": 0,
+          "transaction_debt_change": 0,
+          "transaction_shares": 0,
+          "convertible_principal_removed": 0.0,
+          "conversion_shares": 0.0,
+          "cash_before_equity": 796.0461030759725,
+          "equity_gap": 2203.9538969240275,
+          "gross_equity": 2248.932547881661,
+          "issuance_fees": 44.97865095763322,
+          "new_shares": 58.698941557217154,
+          "ending_cash": 3000.0,
+          "ending_debt": 57040.20713897315,
+          "ending_shares": 738.3629469678118,
+          "note": "Analyst quarter/stub timing: revenue weight 25% of FY, capex weight 23%; partialQ4 uses 58/92. Annual gross new debt 26000 and reported 2027 principal 10974 allocated by calendar days, not a verified contractual quarter schedule. Additional new-facility amortization 897.143 assumes 20% annual repayment on midpoint outstanding post-opening project draws, beginning 2027, separate from the disclosed old-debt schedule. Gross customer receipts 0 already embedded in OCF; no financing add-back.20% revenue is assumed prepaid recognition, other working-capital/tax use 500/year. Finance leases 361/year and 1% gross new-debt issuance fees paid separately. New debt is conditional; scheduled repayments exclude further mandatory cash sweeps. Modeled cash capex excludes capitalized financing interest; interest is charged once by the debt model."
+        },
+        {
+          "id": "2027Q4stub",
+          "start": "2027-10-01",
+          "end": "2027-11-27",
+          "days": 58,
+          "opening_cash": 3000.0,
+          "ocf_before_interest": 1544.5479452054797,
+          "prepayments_embedded": 0,
+          "prepayments_added": 0,
+          "capex": 3278.2608695652175,
+          "other_uses": 98.67945205479452,
+          "cash_interest": 747.899115751938,
+          "new_debt": 4131.506849315068,
+          "debt_repayment": 2450.6799191323876,
+          "transaction_net_cash": 0,
+          "transaction_debt_change": 0,
+          "transaction_shares": 0,
+          "convertible_principal_removed": 0.0,
+          "conversion_shares": 0.0,
+          "cash_before_equity": 2100.535438016209,
+          "equity_gap": 899.4645619837911,
+          "gross_equity": 917.8209816161135,
+          "issuance_fees": 18.35641963232227,
+          "new_shares": 23.95586306517666,
+          "ending_cash": 3000.0,
+          "ending_debt": 58721.03406915583,
+          "ending_shares": 762.3188100329885,
+          "note": "Analyst quarter/stub timing: revenue weight 28% of FY, capex weight 20%; partialQ4 uses 58/92. Annual gross new debt 26000 and reported 2027 principal 10974 allocated by calendar days, not a verified contractual quarter schedule. Additional new-facility amortization 706.866 assumes 20% annual repayment on midpoint outstanding post-opening project draws, beginning 2027, separate from the disclosed old-debt schedule. Gross customer receipts 0 already embedded in OCF; no financing add-back.20% revenue is assumed prepaid recognition, other working-capital/tax use 500/year. Finance leases 361/year and 1% gross new-debt issuance fees paid separately. New debt is conditional; scheduled repayments exclude further mandatory cash sweeps. Modeled cash capex excludes capitalized financing interest; interest is charged once by the debt model."
+        }
+      ],
+      "additional_award_shares_m": 15,
+      "equity_capacity": {
+        "as_of": "2026-09-30",
+        "kind": "shares",
+        "amount": 35,
+        "source_ids": [
+          "shares"
+        ],
+        "note": "The Q3 10-Q explicitly reports 35 million ATM shares remaining at September 30 and no ATM sales or collared forwards during the first nine months. Remaining capacity at the November 27 cutoff is unknown. This dated checkpoint is not proof of current issuance capacity or a guarantee that additional offerings can close.",
+        "remaining_at_cutoff": null,
+        "modeled_new_shares": 206.1930860329885,
+        "modeled_gross_equity": 7899.875705181889,
+        "modeled_beyond_observed_capacity": 171.1930860329885,
+        "comparison_unit": "shares millions",
+        "cutoff_status": "unknown_not_assured_capacity"
+      },
+      "issue_price_after_discount": 38.313,
+      "issuance_discount": 0.1,
+      "issuance_fee_rate": 0.02,
+      "valuation": {
+        "method": "ev_ebitda",
+        "multiple": 6.8,
+        "other_ev_claims": 340,
+        "anchor": {
+          "normalized_unlevered_cash_conversion": 0.6,
+          "required_return": 0.11,
+          "perpetual_growth": 0.02,
+          "formula": "conversion*(1+g)/(required_return-g)",
+          "status": "illustrative_unverified_mature_fleet_cash_conversion"
+        }
+      },
+      "annual_operating": {
+        "year": 2027,
+        "revenue": 23000,
+        "ebitda_margin": 0.6,
+        "ocf_before_interest": 11700.0,
+        "capex": 26000,
+        "prepayments_embedded": 3000,
+        "free_cash_flow_before_interest": -14300.0,
+        "cash_interest_assumption": 5000,
+        "cash_free_cash_flow": -19300.0,
+        "note": "Analyst full calendar FY2027, not issuer guidance and not the target-date stub. Cash FCF=OCF before interest−separate annual cash-interest assumption−cash capex; finance-lease principal is outside standard OCF/capex FCF. OCF=issuer-adjusted EBITDA proxy +new cash customer receipts−20% revenue previously prepaid−500 other working capital/tax use. Cash-interest assumption includes finance-lease interest; target bridge separately models nonlease interest plus all finance-lease cash payments. FY figures include November 28–December 31, the 34 days after November 27 that the target bridge excludes; no subsequent cash is added to target. Modeled cash capex excludes capitalized financing interest, because all modeled cash interest is a separate cash use; these forecast capex assumptions are not a reconciliation to reported/guided accounting capex."
+      }
+    },
+    "sensitivity": {
+      "x": {
+        "field": "multiple",
+        "values": [
+          4,
+          6,
+          6.8,
+          8,
+          10,
+          12
+        ]
+      },
+      "y": {
+        "field": "capex_scale",
+        "values": [
+          0.8,
+          1,
+          1.2
+        ]
+      },
+      "cells": [
+        {
+          "x": 4,
+          "y": 0.8,
+          "value_per_share": 0.0,
+          "return_pct": -100.0,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "value_per_share": 0.0,
+          "return_pct": -100.0,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 4,
+          "y": 1.2,
+          "value_per_share": 0.0,
+          "return_pct": -100.0,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6,
+          "y": 0.8,
+          "value_per_share": 44.48183397927438,
+          "return_pct": 4.49103589211739,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "value_per_share": 34.39896936201685,
+          "return_pct": -19.194340234867635,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6,
+          "y": 1.2,
+          "value_per_share": 28.042475878655974,
+          "return_pct": -34.12620183543347,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6.8,
+          "y": 0.8,
+          "value_per_share": 62.847519787816246,
+          "return_pct": 47.63335632561956,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6.8,
+          "y": 1,
+          "value_per_share": 48.601636089625664,
+          "return_pct": 14.168748155099053,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 6.8,
+          "y": 1.2,
+          "value_per_share": 39.620669833540454,
+          "return_pct": -6.928189256423645,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 8,
+          "y": 0.8,
+          "value_per_share": 90.39604850062904,
+          "return_pct": 112.34683697587275,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "value_per_share": 69.90563618103889,
+          "return_pct": 64.21338074004905,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 8,
+          "y": 1.2,
+          "value_per_share": 56.98796076586717,
+          "return_pct": 33.868829612091076,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 10,
+          "y": 0.8,
+          "value_per_share": 136.3102630219837,
+          "return_pct": 220.20263805962816,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 10,
+          "y": 1,
+          "value_per_share": 105.4123030000609,
+          "return_pct": 147.6211017149657,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 10,
+          "y": 1.2,
+          "value_per_share": 85.93344565307835,
+          "return_pct": 101.86386105961556,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 12,
+          "y": 0.8,
+          "value_per_share": 182.22447754333834,
+          "return_pct": 328.0584391433835,
+          "funding_gap": 1126.2260171652065,
+          "dilution_pct": 7.485232635580896,
+          "post_financing_shares": 601.1210316396301,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 12,
+          "y": 1,
+          "value_per_share": 140.91896981908292,
+          "return_pct": 231.02882268988236,
+          "funding_gap": 7741.87819107825,
+          "dilution_pct": 28.455902929147094,
+          "post_financing_shares": 777.3188100329885,
+          "target_debt": 58721.03406915583
+        },
+        {
+          "x": 12,
+          "y": 1.2,
+          "value_per_share": 114.87893054028956,
+          "return_pct": 169.85889250714013,
+          "funding_gap": 14357.530364991291,
+          "dilution_pct": 41.676345146987735,
+          "post_financing_shares": 953.5165884263469,
+          "target_debt": 58721.03406915583
+        }
+      ],
+      "method": "Each cell reruns the entire funding/equity/interest/valuation path. Issue-price axis is pre-discount; capex scale multiplies modeled period capex; revenue axis changes fiscal-year recurring OCF at fixed EBITDA margin with calendar-day stub weights, leaving prepayments/capex fixed."
+    },
+    "triggers": [
+      {
+        "id": "customer-receipts",
+        "label": "Verify customer cash collection",
+        "threshold": "A Buy case needs confirmed collection of the approximately $9 billion deposits expected by roughly February 2027, sufficient closed project financing to replace the hypothetical debt draws, and a credible replacement-capex burden. Failure to obtain that funding or cash conversion invalidates the base rather than creating an automatic equity rescue.",
+        "amount_usd_m": 9000,
+        "status": "Expected/modelled receipts; collection not independently reconciled",
+        "rationale": "Receipts already embedded in modeled OCF must be verified, not added again as financing.",
+        "source_ids": [
+          "underwriting-call",
+          "underwriting-customers"
+        ]
+      },
+      {
+        "id": "closed-financing",
+        "label": "Replace hypothetical funding with documented financing",
+        "threshold": "Execute financing, satisfy draw conditions and identify net cash and repayment timing.",
+        "amount_usd_m": 26078.08219178082,
+        "status": "Modeled new borrowing remains conditional",
+        "rationale": "The marketed Dalton size is neither a new draw nor automatically additional to this modeled debt requirement.",
+        "source_ids": [
+          "underwriting-facilities",
+          "underwriting-debt"
+        ]
+      },
+      {
+        "id": "valuation-and-risk-margin",
+        "label": "Require the existing risk margin and financing evidence",
+        "threshold": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified.",
+        "upside_hurdle_pct": 30.0,
+        "modeled_entry_price_for_hurdle": 37.38587391509667,
+        "required_modeled_value_for_hurdle": 55.341,
+        "status": "Authored investment criterion, not a trading instruction",
+        "rationale": "Meeting the price/value hurdle alone does not establish executable funding or replacement economics.",
+        "source_ids": [
+          "underwriting-call"
+        ]
+      }
+    ],
+    "sources": {
+      "underwriting-balance": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: cash and claims",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "p6 balance sheet; p12 cash reconciliation",
+        "period": "2026-09-30",
+        "unit": "USD millions"
+      },
+      "underwriting-cashflow": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: historical operating and investing cash",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "p12 nine-month cash-flow statement and supplemental cash interest",
+        "period": "2026-01-01/2026-09-30",
+        "unit": "USD millions"
+      },
+      "underwriting-customers": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: revenue, deferred revenue and concentration",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 2, pp16–18, Revenue, Deferred Revenue, Remaining Performance Obligations and Concentration",
+        "period": "Q3 and nine months ended2026-09-30; RPO recognition begins2026-10-01",
+        "unit": "USD millions; concentration percentages"
+      },
+      "underwriting-debt": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: principal, carrying values and amortization",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 10, pp30–34; p31 future-principal table; pp53–54 liquidity",
+        "period": "2026-09-30; future principal maturities2026 onward",
+        "unit": "USD millions; annual interest rates"
+      },
+      "underwriting-facilities": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: project recourse, draw conditions and cash sweep",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 10, pp31–34, Non-Recourse Debt, DDTL 4.0, 5.0 and 5.5; p52 liquidity footnote",
+        "period": "2026-09-30 outstanding and available;2026-2027 draw/service terms",
+        "unit": "USD millions; annual interest rates; basis points where specified"
+      },
+      "underwriting-converts": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: convertible notes",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 10, pp32–34, 2032 and 2033 Convertible Senior Notes; p30 principal table",
+        "period": "Outstanding2026-09-30; April/September2026 issuances",
+        "unit": "USD millions in model; conversion shares perUSD1000 principal; per-shareUSD strikes; annual coupon decimals"
+      },
+      "underwriting-convert2031": {
+        "title": "CoreWeave 2031 convertible pricing",
+        "url": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Prices-Upsized-2-25-Billion-Convertible-Senior-Notes-Offering/default.aspx",
+        "published": "2025-12-09",
+        "section": "Pricing release, conversion and settlement paragraphs",
+        "period": "2031 notes priced2025-12-09; subsequent outstanding balance2026-09-30 fromdebt source",
+        "unit": "USD; initial conversion shares perUSD1000 principal; model cash/shares millions"
+      },
+      "underwriting-shares": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: basic shares and equity overhang",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Cover, October30 shares; Note11, Equity Distribution Agreement:35million shares remaining at September30, maximum2% fee; Note13 EPS exclusions",
+        "period": "Basic shares2026-10-30; ATM checkpoint2026-09-30",
+        "unit": "Actual shares in cover excerpt; model shares millions; ATM fee percent"
+      },
+      "underwriting-leases": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: lease commitments and customer-supplier offset",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 8 pp26–29, maturities and uncommenced leases; p6 balance sheet; pp53–54 commitments",
+        "period": "2026-09-30 balance; remaining2026 andFY2027 cash maturities; future commitments",
+        "unit": "USD millions"
+      },
+      "underwriting-guidance": {
+        "title": "CoreWeave Q3 2026 earnings release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+        "published": "2026-11-10",
+        "section": "Financial highlights, FY2026 outlook and non-GAAP reconciliation",
+        "period": "Q3 and nine months2026; FY2026 outlook; December2026 exitARR",
+        "unit": "USD millions; annualized run-rate for exitARR; powerGW where stated"
+      },
+      "underwriting-call": {
+        "title": "CoreWeave Q3 2026 issuer-hosted earnings call transcript",
+        "url": "https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf",
+        "published": "2026-11-11",
+        "section": "PDF pp2–3, CEO financing, prepayments and GPU renewal discussion; call held November10",
+        "period": "Call held2026-11-10; prospective receipts nextthree months;2027-2028 renewals",
+        "unit": "USD billions in quoted passage; modelUSD millions; GPU units andGW only where specifically disclosed"
+      },
+      "underwriting-quote": {
+        "title": "Stock Analysis: CRWV historical quote observation",
+        "url": "https://stockanalysis.com/stocks/crwv/history/",
+        "published": "2026-11-25",
+        "section": "Single November25 regular-session closing observation; displayed close time4:00PM EST",
+        "period": "2026-11-25 regular-session close",
+        "unit": "USD perClassA common share"
+      },
+      "underwriting-indenture2031": {
+        "title": "CoreWeave 2031 convertible indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000105/exhibit41-indenture.htm",
+        "published": "2025-12-11",
+        "section": "Section13.01(b)(iv), conversion privilege; Section15.01 redemption",
+        "period": "2031 notes issued2025-12-11; contingent conversion through2031",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages"
+      },
+      "underwriting-indenture2032": {
+        "title": "CoreWeave 2032 convertible indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000164/ex43.htm",
+        "published": "2026-04-14",
+        "section": "Section13.01(b)(iii), conversion privilege; Section15.01 redemption",
+        "period": "2032 notes issued2026-04-14; contingent conversion through2032",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages"
+      },
+      "underwriting-indenture2033": {
+        "title": "CoreWeave 2033 convertible indenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/ex41-indenture.htm",
+        "published": "2026-09-22",
+        "section": "Section13.01(b)(iii), prior-quarter price test;13.02 settlement;15.01 redemption",
+        "period": "2033 notes issued2026-09-22; contingent conversion through2033",
+        "unit": "USD principal; shares perUSD1000; trading-day counts and price-threshold percentages"
+      },
+      "underwriting-dcsp": {
+        "title": "CoreWeave Q3 2026 Form 10-Q: DCSP net settlement and VIE exposure",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "section": "Note 10, pp37–38, DCSP Financing Arrangements; ASC210 offset paragraph",
+        "period": "2026-09-30",
+        "unit": "USD millions"
+      },
+      "dalton-bloomberg-syndication": {
+        "title": "Bloomberg via The Business Times — proposed Meta-linked Dalton GPU financing",
+        "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+        "published": "2026-11-26",
+        "locator": "Published November 26 at 07:58 Singapore; financing, escrow, initial-yield discussion and unfinished-terms paragraphs. Original dispatch reported November 25."
+      },
+      "dalton-bloomberg-original": {
+        "title": "Bloomberg — CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+        "published": "2026-11-25",
+        "locator": "Dated headline and search metadata; original article full text unavailable to review client. Details checked in accessible Bloomberg syndication."
+      },
+      "dalton-crwv-q3-10q": {
+        "title": "CoreWeave Q3 2026 Form 10-Q — existing debt at September 30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "locator": "Note 10, debt obligations table and Delayed Draw Term Loans subsections; September 30 balance column."
+      },
+      "dalton-ddtl4-rating": {
+        "title": "Morningstar DBRS assigns A (low)/Stable to CCAC VIII and its existing $8.5B DDTL",
+        "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+        "published": "2026-04-03",
+        "locator": "Rating assignment and borrower description; $8.5B facility with Meta MSA, two tranches, three sites."
+      },
+      "dalton-sec-nov27-index": {
+        "title": "SEC daily master index — November 27, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+        "published": "2026-11-27",
+        "locator": "CIK 1769628 filter on the latest completed US-session index before the early November 30 review."
+      },
+      "dalton-bloomberg-launch": {
+        "title": "Bloomberg News · launch notice for CoreWeave TLB 4.5",
+        "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+        "published": "2026-11-30",
+        "locator": "November 30, 12:44 UTC. Lender call and deadline, borrower, issue size, term, indicative pricing and escrow."
+      },
+      "dalton-lcd-launch": {
+        "title": "PitchBook LCD · CoreWeave launches GPU financing",
+        "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+        "published": "2026-11-30",
+        "locator": "November 30 launch dispatch by Alvaro Ledgard, also syndicated the same day. Price talk, escrow, collateral, contract support and rating guidance."
+      },
+      "dalton-sec-nov30-index": {
+        "title": "SEC EDGAR daily master index, November 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+        "published": "2026-11-30",
+        "locator": "Daily dissemination table, issuer CIK 1769628. No entry for this issuer."
+      },
+      "dalton-ubs-cfo-20261201": {
+        "title": "CoreWeave CFO at UBS, December 1 — secondary-hosted conference transcript",
+        "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+        "published": "2026-12-01",
+        "locator": "CFO Nitin Agrawal, first credit-access question, transcript lines 168–176; later funding question, lines 277–281. Event December 1 at 11:35 a.m. Eastern."
+      },
+      "dalton-ubs-issuer-event-20261201": {
+        "title": "CoreWeave investor relations — December 1 UBS conference event",
+        "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+        "published": "2026-12-01",
+        "locator": "Issuer event page: December 1, 2026 at 11:35 a.m. Eastern, with webcast link."
+      },
+      "dalton-sec-dec1-atom": {
+        "title": "SEC CoreWeave issuer Atom feed — December 1 entries checked December 2",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+        "published": "2026-12-01",
+        "locator": "CIK 1769628, 20 most recent entries. Form 144, accession 0001950047-26-011717, December 1 at 16:34 ET, followed by November 24 Forms 4."
+      },
+      "ddtl55-rate-crwv-ddtl55": {
+        "title": "August financing 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+        "published": "2026-08-10",
+        "locator": "Item 1.01, DDTL 5.5 Facility"
+      },
+      "ddtl55-ddtl55-purposes": {
+        "title": "DDTL 5.5 credit agreement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm",
+        "published": "2026-08-10",
+        "locator": "Sections 3.11 and 5.08, permitted uses of proceeds"
+      },
+      "ddtl55-ddtl55-first-draw": {
+        "title": "CoreWeave June-quarter 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+        "published": "2026-08-12",
+        "locator": "Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver."
+      },
+      "ddtl55-v2-crwv-q": {
+        "title": "CoreWeave September-quarter 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "locator": "Note 10, debt table, DDTL 5.5 Facility, September 30 principal"
+      }
+    },
+    "limitations": [
+      "Evidence review and the financial model have different dates; the financing/valuation model retains its explicit cutoff.",
+      "Zero incremental postings mean these specific observations do not add post-opening funding; they do not prove the company had no other cash or debt movements.",
+      "A facility entering syndication, prospective deposits, construction-in-progress assets and undrawn conditional capacity are not interchangeable cash receipts.",
+      "The base scenario still assumes new debt and hypothetical equity; marketing evidence does not make that path assured.",
+      "A newly documented economic draw or amended financial terms requires another underwriting review; unknown outcomes are withheld rather than assigned zero."
+    ],
+    "change_summary": "Dalton moved from a $4.5B proposal to a $4.3B lender offering. On December 1 the CFO confirmed marketing. A commitment and draw remain unverified. The separate $1.2B DDTL 5.5 draw is already in the September 30 opening. At the November 25 reference close the base case offered 14.17% upside against the 30% hurdle for a new Buy.",
+    "comparison_basis": {
+      "reference_session": "2026-11-25",
+      "upside_hurdle_pct": 30.0,
+      "note": "Scenario return and Hold/Wait comparison use the dated reference session, not today's quote. The authored risk margin alone is insufficient without financing and replacement-economics evidence."
+    }
+  }
+}

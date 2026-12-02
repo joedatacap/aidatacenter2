@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-12-02",
+  "data": {
+    "schema_version": "1.0",
+    "instrument_id": "RATE-CRWV-DDTL55",
+    "issuer": "CRWV",
+    "name": "CoreWeave DDTL 5.5",
+    "borrower": "CoreWeave Financing DDTL V-V, LLC",
+    "unit": "USD millions",
+    "description": "This separate facility demonstrates a documented draw. Totals are cumulative postings from the stated opening. Permitted uses include equipment, a liquidity account and fees. Gross project proceeds do not establish a GAAP restricted-cash balance or funds available to the parent.",
+    "sources": {
+      "rate-crwv-ddtl55": {
+        "title": "August financing 8-K",
+        "published": "2026-08-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/crwv-20260807.htm",
+        "locator": "Item 1.01, DDTL 5.5 Facility"
+      },
+      "ddtl55-purposes": {
+        "title": "DDTL 5.5 credit agreement",
+        "published": "2026-08-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000357/ex101creditagreement.htm",
+        "locator": "Sections 3.11 and 5.08, permitted uses of proceeds"
+      },
+      "ddtl55-first-draw": {
+        "title": "CoreWeave June-quarter 10-Q",
+        "published": "2026-08-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+        "locator": "Subsequent Events, August DDTL 5.5 paragraph. The following paragraph describes a separate revolver."
+      },
+      "v2-crwv-q": {
+        "title": "CoreWeave September-quarter 10-Q",
+        "published": "2026-11-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "locator": "Note 10, debt table, DDTL 5.5 Facility, September 30 principal"
+      }
+    },
+    "events": [
+      {
+        "id": "signed",
+        "kind": "commitment",
+        "date": "2026-08-07",
+        "available_date": "2026-08-10",
+        "amount_usd_m": 2600,
+        "source_ids": [
+          "rate-crwv-ddtl55"
+        ],
+        "description": "The borrower signed on August 7. The August 10 filing disclosed the conditional facility."
+      },
+      {
+        "id": "reported-draw",
+        "economic_id": "initial-ddtl55-funding",
+        "kind": "draw",
+        "date": "2026-08-12",
+        "date_precision": "disclosed_by",
+        "available_date": "2026-08-12",
+        "amount_usd_m": 1200,
+        "cash_scope": "restricted",
+        "cash_amount_basis": "gross_before_fees",
+        "source_ids": [
+          "ddtl55-first-draw",
+          "ddtl55-purposes"
+        ],
+        "description": "By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed."
+      }
+    ],
+    "steps": [
+      {
+        "label": "Agreement disclosed",
+        "as_of": "2026-08-10",
+        "description": "The borrower signed on August 7. The August 10 filing disclosed the conditional facility.",
+        "source_ids": [
+          "rate-crwv-ddtl55"
+        ],
+        "committed_usd_m": 2600,
+        "project_gross_cash_inflow_usd_m": 0.0,
+        "debt_added_usd_m": 0.0,
+        "parent_unrestricted_cash_added_usd_m": 0.0,
+        "net_project_cash_usd_m": null,
+        "principal_balance_usd_m": null,
+        "applied_event_ids": [],
+        "already_in_opening_event_ids": []
+      },
+      {
+        "label": "Draw disclosed",
+        "as_of": "2026-08-12",
+        "description": "By August 12 the borrower had drawn $1.2B. The precise settlement day, fees paid from proceeds and remaining cash were undisclosed.",
+        "source_ids": [
+          "ddtl55-first-draw",
+          "ddtl55-purposes"
+        ],
+        "committed_usd_m": 2600,
+        "project_gross_cash_inflow_usd_m": 1200.0,
+        "debt_added_usd_m": 1200.0,
+        "parent_unrestricted_cash_added_usd_m": 0.0,
+        "net_project_cash_usd_m": null,
+        "principal_balance_usd_m": null,
+        "applied_event_ids": [
+          "RATE-CRWV-DDTL55/initial-ddtl55-funding"
+        ],
+        "already_in_opening_event_ids": []
+      },
+      {
+        "label": "Same draw replayed",
+        "as_of": "2026-08-12",
+        "description": "Reprocessing the same disclosure preserves the first posting. Incremental cash and principal are both zero.",
+        "source_ids": [
+          "ddtl55-first-draw",
+          "ddtl55-purposes"
+        ],
+        "committed_usd_m": 2600,
+        "project_gross_cash_inflow_usd_m": 1200.0,
+        "debt_added_usd_m": 1200.0,
+        "parent_unrestricted_cash_added_usd_m": 0.0,
+        "net_project_cash_usd_m": null,
+        "principal_balance_usd_m": null,
+        "applied_event_ids": [
+          "RATE-CRWV-DDTL55/initial-ddtl55-funding"
+        ],
+        "already_in_opening_event_ids": []
+      },
+      {
+        "label": "Replay against the September statement",
+        "as_of": "2026-11-12",
+        "description": "The September 30 opening already contains $1,555M of principal. Replaying the earlier draw against this opening posts zero additional principal or cash.",
+        "source_ids": [
+          "v2-crwv-q",
+          "ddtl55-first-draw"
+        ],
+        "committed_usd_m": 2600,
+        "project_gross_cash_inflow_usd_m": 0.0,
+        "debt_added_usd_m": 0.0,
+        "parent_unrestricted_cash_added_usd_m": 0.0,
+        "net_project_cash_usd_m": null,
+        "principal_balance_usd_m": 1555.0,
+        "applied_event_ids": [],
+        "already_in_opening_event_ids": [
+          "RATE-CRWV-DDTL55/initial-ddtl55-funding"
+        ]
+      }
+    ]
+  }
+}

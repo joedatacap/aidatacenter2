@@ -1,0 +1,20 @@
+name: Verify the shared CoreWeave draft
+on:
+  push:
+    branches: [review-crwv-v19]
+permissions:
+  contents: read
+jobs:
+  public-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the HTTPS report and JSON on desktop and mobile
+        run: |
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/review" playwright-core@1.65.0
+          NODE_PATH="$RUNNER_TEMP/review/node_modules" node .github/verify.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coreweave-review-desktop-mobile
+          path: screenshots/

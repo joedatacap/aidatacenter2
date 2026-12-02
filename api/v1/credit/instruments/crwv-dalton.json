@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition": "2026-12-02",
+  "data": {
+    "schema_version": "1.0",
+    "id": "crwv-dalton",
+    "issuer": "CRWV",
+    "name": "Dalton, Georgia · Meta-linked GPU term loan B 4.5",
+    "review_date": "2026-12-02",
+    "terms": {
+      "borrower": {
+        "value": "CoreWeave Financing DDTL IV-V, LLC (marketed borrower)",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The November 30 lender launch notice identifies this legal entity. Signed terms remain unverified."
+      },
+      "collateral": {
+        "value": "First lien proposed on GPUs, assigned project contracts, collateral accounts and borrower equity",
+        "source_ids": [
+          "lcd-launch"
+        ],
+        "note": "Marketing describes a pledge covering GPU assets, the compute and colocation contracts and equity of the borrower and its subsidiaries. Executed security documents remain unverified."
+      },
+      "offtaker_support": {
+        "value": "Meta take-or-pay compute contract",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "Payment depends on the contract. Contract rights provide project security. An unconditional Meta debt guarantee has not been verified."
+      },
+      "parent_recourse": {
+        "value": null,
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "Public launch materials reviewed did not establish the scope of any CoreWeave parent guarantee or carve-outs."
+      },
+      "pricing": {
+        "value": "Marketed at SOFR + 325 bp, 0% floor and an issue price of 98.50–99.00",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "LCD estimated 7.91%–8.03% yield to maturity at launch terms. Final spread, issue price and allocations remain unverified."
+      },
+      "facility_size": {
+        "value": "$4.3B offered in syndication on November 30",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The November 25 proposed size was approximately $4.5B. The two announcements concern the same financing."
+      },
+      "arrangers": {
+        "value": "Morgan Stanley and MUFG",
+        "source_ids": [
+          "lcd-launch"
+        ],
+        "note": "LCD identifies Morgan Stanley as administrative agent and both banks as arrangers and bookrunners."
+      },
+      "use_of_proceeds": {
+        "value": "Intended GPU and infrastructure purchases for the Meta project",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The launch terms contemplate funding into escrow at closing. Subsequent project releases depend on eligibility tests, including loan-to-cost and coverage. No documented funding, escrow withdrawal or unrestricted parent proceeds were located."
+      },
+      "amortization": {
+        "value": "Sculpted principal payments over the six-year term",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "Marketing targets full repayment by maturity. Dollar repayment schedule remains unverified."
+      },
+      "maturity": {
+        "value": "Six years from closing, as marketed",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The closing date and contractual maturity date remain unverified."
+      },
+      "rating": {
+        "value": "Investment grade expected in syndication",
+        "source_ids": [
+          "lcd-launch"
+        ],
+        "note": "Investment-grade treatment remains market guidance. No matching agency assignment for this specific borrower and TLB was verified in the bounded December 2 review; the existing DDTL 4.0 rating is not evidence of a rating for this package."
+      },
+      "launch_timing": {
+        "value": "November 30 lender launch; indications due December 3 at 5 p.m. New York",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The deadline corresponds to December 4 at 6 a.m. Singapore. Any commitment, allocation, closing, funding or subsequent draw requires separate evidence."
+      },
+      "investor_interest": {
+        "value": "November 25 pre-launch interest was reported near the preliminary size",
+        "source_ids": [
+          "bloomberg-syndication",
+          "bloomberg-launch"
+        ],
+        "note": "The November 30 notice establishes the response deadline. Allocations and executed commitments remain unverified."
+      },
+      "amount_drawn": {
+        "value": null,
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch",
+          "sec-nov30-index"
+        ],
+        "note": "Reviewed sources describe an in-market transaction. Cash funding and actual escrow releases are unknown."
+      },
+      "fees_and_net_proceeds": {
+        "value": null,
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "note": "The marketed price is 98.50–99.00 per 100 of par. Final issue price, other fees and actual net or unrestricted cash are unverified."
+      },
+      "existing_rated_facility_context": {
+        "value": "Existing DDTL 4.0 is an $8.5B CCAC VIII facility, rated A (low)/Stable by DBRS on April 3",
+        "source_ids": [
+          "ddtl4-rating",
+          "crwv-q3-10q"
+        ],
+        "note": "DBRS explicitly names Meta in that existing facility’s MSA. This is a comparator, not legal evidence that Dalton is the same instrument, shares its borrower or has the same recourse, price or rating."
+      },
+      "financing_status": {
+        "value": "In syndication: November 30 launch corroborated by the CFO on December 1; closing and funding remain unverified",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch",
+          "ubs-cfo-20261201",
+          "sec-dec1-atom"
+        ],
+        "note": "At UBS, the CFO called the prior-day launch a marketing launch and described SOFR + 325 as current marketing pricing. This does not establish a signed commitment, assigned rating, settled escrow funding or a cash draw. The $4.3B marketed amount remains the November 30 market-report observation, not a CFO-supplied amount."
+      }
+    },
+    "events": [
+      {
+        "id": "crwv-dalton-market-proposal-20261125",
+        "kind": "proposal",
+        "date": "2026-11-25",
+        "amount_usd_m": 4500,
+        "source_ids": [
+          "bloomberg-original"
+        ],
+        "description": "Bloomberg reported banks preparing a possible $4.5B Meta-linked loan sale. The original dated headline was located; details were checked in its November 26 syndication. This is a reported proposal, not signed funding."
+      },
+      {
+        "id": "crwv-dalton-proposal-detail-20261126",
+        "kind": "proposal",
+        "date": "2026-11-26",
+        "amount_usd_m": 4500,
+        "source_ids": [
+          "bloomberg-syndication"
+        ],
+        "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds."
+      },
+      {
+        "id": "crwv-dalton-syndication-20261130",
+        "kind": "syndication",
+        "date": "2026-11-30",
+        "amount_usd_m": 4300,
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "description": "Banks launched the six-year TLB 4.5 at a revised $4.3B marketed size. Binding commitments, escrow funding and any draw remain unverified. The launch posts zero cash and zero debt."
+      }
+    ],
+    "sources": {
+      "bloomberg-syndication": {
+        "title": "Bloomberg via The Business Times — proposed Meta-linked Dalton GPU financing",
+        "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+        "published": "2026-11-26",
+        "locator": "Published November 26 at 07:58 Singapore; financing, escrow, initial-yield discussion and unfinished-terms paragraphs. Original dispatch reported November 25.",
+        "source_kind": "secondary_market_report",
+        "note": "Accessible syndicated report, citing unnamed people; not an issuer credit agreement, lender commitment or executed trade."
+      },
+      "bloomberg-original": {
+        "title": "Bloomberg — CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+        "published": "2026-11-25",
+        "locator": "Dated headline and search metadata; original article full text unavailable to review client. Details checked in accessible Bloomberg syndication.",
+        "source_kind": "secondary_market_report"
+      },
+      "crwv-q3-10q": {
+        "title": "CoreWeave Q3 2026 Form 10-Q — existing debt at September 30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        "published": "2026-11-12",
+        "locator": "Note 10, debt obligations table and Delayed Draw Term Loans subsections; September 30 balance column.",
+        "source_kind": "primary_filing",
+        "note": "DDTL 4.0 $4,583M principal, DDTL 5.0 $2,749M and DDTL 5.5 $1,555M are existing balances, not the later Dalton proposal."
+      },
+      "ddtl4-rating": {
+        "title": "Morningstar DBRS assigns A (low)/Stable to CCAC VIII and its existing $8.5B DDTL",
+        "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+        "published": "2026-04-03",
+        "locator": "Rating assignment and borrower description; $8.5B facility with Meta MSA, two tranches, three sites.",
+        "source_kind": "primary_rating_action",
+        "note": "An actual rating action identifying the existing DDTL 4.0 borrower and $8.5B commitment. No verified legal mapping ties it to the proposed $4.5B Dalton package; do not transfer that rating."
+      },
+      "sec-nov27-index": {
+        "title": "SEC daily master index — November 27, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+        "published": "2026-11-27",
+        "locator": "CIK 1769628 filter on the latest completed US-session index before the early November 30 review.",
+        "source_kind": "primary_filing_index",
+        "note": "Parent research read this index directly and found no entry for CoreWeave CIK 1769628. This covers that daily index, not every intervening date or later November 30 filings."
+      },
+      "bloomberg-launch": {
+        "title": "Bloomberg News · launch notice for CoreWeave TLB 4.5",
+        "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+        "published": "2026-11-30",
+        "locator": "November 30, 12:44 UTC. Lender call and deadline, borrower, issue size, term, indicative pricing and escrow.",
+        "source_kind": "secondary_market_report",
+        "excerpt": "Price Talk: SOFR+325, 0.00%, 98.50-99.00"
+      },
+      "lcd-launch": {
+        "title": "PitchBook LCD · CoreWeave launches GPU financing",
+        "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+        "published": "2026-11-30",
+        "locator": "November 30 launch dispatch by Alvaro Ledgard, also syndicated the same day. Price talk, escrow, collateral, contract support and rating guidance.",
+        "source_kind": "secondary_market_report",
+        "excerpt": "CoreWeave has launched a $4.3 billion term loan B"
+      },
+      "sec-nov30-index": {
+        "title": "SEC EDGAR daily master index, November 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+        "published": "2026-11-30",
+        "locator": "Daily dissemination table, issuer CIK 1769628. No entry for this issuer.",
+        "source_kind": "primary_filing_index"
+      },
+      "ubs-cfo-20261201": {
+        "title": "CoreWeave CFO at UBS, December 1 — secondary-hosted conference transcript",
+        "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+        "published": "2026-12-01",
+        "locator": "CFO Nitin Agrawal, first credit-access question, transcript lines 168–176; later funding question, lines 277–281. Event December 1 at 11:35 a.m. Eastern.",
+        "source_kind": "secondary_hosted_management_remarks",
+        "excerpt": "we launched it publicly, from a marketing perspective, yesterday.",
+        "note": "Reviewed December 2. This is attributed management commentary reproduced by a secondary transcript provider, not an issuer-certified transcript or independently checked webcast audio. It corroborates marketing, not final pricing, commitments, closing or a draw. The CFO passage does not supply the $4.3B amount."
+      },
+      "ubs-issuer-event-20261201": {
+        "title": "CoreWeave investor relations — December 1 UBS conference event",
+        "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+        "published": "2026-12-01",
+        "locator": "Issuer event page: December 1, 2026 at 11:35 a.m. Eastern, with webcast link.",
+        "source_kind": "primary_issuer_event_listing",
+        "note": "Confirms event identity and timing only. The linked webcast redirects to cc.webcasts.com/ubsx001/113026a_js/?entity=146_NLNQVPY and could not be played in the review client. The issuer page is not evidence of particular spoken financing terms."
+      },
+      "sec-dec1-atom": {
+        "title": "SEC CoreWeave issuer Atom feed — December 1 entries checked December 2",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+        "published": "2026-12-01",
+        "locator": "CIK 1769628, 20 most recent entries. Form 144, accession 0001950047-26-011717, December 1 at 16:34 ET, followed by November 24 Forms 4.",
+        "source_kind": "primary_filing_index",
+        "note": "The December 1 entry reports a proposed sale of securities. The retrieved feed showed no new corporate debt agreement. The December 1 daily index could not be accessed."
+      }
+    },
+    "review": {
+      "checked": [
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
+          "finding": "Read the accessible November 26 Singapore syndication on November 30. Its state is preparation/price talk; no binding commitment, assigned rating or actual draw is established."
+        },
+        {
+          "url": "https://data.sec.gov/submissions/CIK0001769628.json",
+          "finding": "SEC submissions endpoint opened through web on November 30. The research client exposed raw JSON without a parsed complete recent-filing list, so this alone does not establish that no later filing exists."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
+          "finding": "Direct SEC daily-index review by the integrating agent found no CIK 1769628 entry on November 27, the latest completed US filing session before this early November 30 check. This does not assert complete later-filing absence across every date."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+          "finding": "Primary November 12 filing is accessible. Existing September principal balances and Note 10 terms are precedents, not evidence of cash drawn on the subsequently reported Dalton loan."
+        },
+        {
+          "url": "https://investors.coreweave.com/news/",
+          "finding": "Issuer news index opened November 30, but dynamic announcement rows did not render. Targeted issuer searches did not identify a Dalton signed or closed financing announcement; issuer-index coverage is incomplete."
+        },
+        {
+          "url": "https://dbrs.morningstar.com/research/478180/morningstar-dbrs-assigns-credit-rating-of-a-low-with-a-stable-trend-to-coreweave-compute-acquisition-co-viii-llc",
+          "finding": "Read the primary April 3 DBRS action identifying CCAC VIII and its existing $8.5B DDTL. No verified legal mapping connects that rating to the proposed $4.5B Dalton package. No Dalton-specific rating action was located in bounded DBRS, Moody’s and S&P searches."
+        },
+        {
+          "url": "https://ratings.moodys.com/ratings-news/467127",
+          "finding": "Existing CoreWeave rating page opened with no readable body. Its title/search context does not verify an assigned Dalton rating."
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
+          "finding": "November 25 headline/metadata located in search; full article access failed. Used accessible syndication for detailed claims. Dated November 27–28 secondary follow-ups still describe an unpriced proposed package, not new primary closing evidence."
+        },
+        {
+          "url": "https://news.bloomberglaw.com/bankruptcy-law/launch-coreweave-4-3b-tlb-for-gpu-financing-call-nov-30",
+          "finding": "December 1 review found Bloomberg’s November 30 lender notice with named borrower, marketing terms and December 3 deadline."
+        },
+        {
+          "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
+          "finding": "LCD corroborates the launch and identifies an estimated launch yield and collateral. Its rating language remains prospective."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+          "finding": "Read the completed November 30 daily index on December 1. It contained no CoreWeave CIK 1769628 entry. The issuer submissions feed at the time showed a November 24 Form 4 as the latest entry."
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+          "finding": "December 1 CFO comments corroborate the November 30 marketing launch and SOFR + 325 pricing discussion. He expresses confidence in closing rather than reporting a completed close or draw. The $4.3B amount is sourced to the older launch reports, not attributed to this CFO passage."
+        },
+        {
+          "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+          "finding": "Issuer event page verifies December 1 at 11:35 a.m. Eastern. Webcast playback was inaccessible after the public redirect; no audio verification is claimed. Management wording is sourced separately to the secondary-hosted transcript."
+        },
+        {
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+          "finding": "On December 2, the latest entry was the December 1 Form 144 (accession 0001950047-26-011717); the next entry was a November 24 Form 4. The retrieved feed contained no intervening debt-agreement filing."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261201.idx",
+          "finding": "December 1 daily index was inaccessible through the web review tool. The issuer Atom check above supplies a separately scoped primary filing review."
+        },
+        {
+          "url": "https://www.ajupress.com/view/20261201075900691",
+          "finding": "December 1, 08:00 Korea report, citing Bloomberg, repeats the $4.3B six-year loan sale and reports early demand above the offer size. This remains secondary market demand reporting, not signed allocations, final pricing or cash settlement."
+        }
+      ],
+      "gap": "Reviewed December 2 after the December 1 US session. The November 30 syndication and pricing discussion are corroborated by December 1 CFO remarks in a secondary-hosted transcript; issuer event timing is verified but webcast audio could not be inspected. The public SEC Atom feed check is scoped to its returned entries; the December 1 daily-index URL was inaccessible in the review client. No matching signed agreement, final allocation, agency rating assignment, funded escrow or actual withdrawal was verified. Preserve $4.3B as the November 30 marketed amount and the separate December 3 indication deadline. Review freshness changes no debt or cash; only separately documented economic events can do so."
+    },
+    "pricing_observations": [
+      {
+        "kind": "indicative_yield_range",
+        "as_of": "2026-11-26",
+        "low": 7,
+        "high": 7.5,
+        "unit": "percent",
+        "source_ids": [
+          "bloomberg-syndication"
+        ],
+        "description": "Initial yield discussion reported by Bloomberg. No executed coupon or secondary trade was identified."
+      },
+      {
+        "kind": "fixed_coupon",
+        "as_of": "2026-11-30",
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "source_ids": [
+          "bloomberg-syndication"
+        ],
+        "description": "No executed fixed coupon established."
+      },
+      {
+        "kind": "floating_spread",
+        "as_of": "2026-11-30",
+        "low": null,
+        "high": null,
+        "unit": "bp",
+        "source_ids": [
+          "bloomberg-syndication"
+        ],
+        "description": "No contractual benchmark spread established."
+      },
+      {
+        "kind": "market_yield",
+        "as_of": "2026-11-30",
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "source_ids": [
+          "bloomberg-syndication"
+        ],
+        "description": "No timestamped secondary yield for a uniquely identified Dalton instrument."
+      },
+      {
+        "kind": "indicative_spread",
+        "as_of": "2026-11-30",
+        "low": 325,
+        "high": 325,
+        "unit": "bp",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "description": "Launch spread over SOFR, with a 0% floor. Contractual spread remains unverified."
+      },
+      {
+        "kind": "indicative_issue_price",
+        "as_of": "2026-11-30",
+        "low": 98.5,
+        "high": 99,
+        "unit": "percent of par",
+        "source_ids": [
+          "bloomberg-launch",
+          "lcd-launch"
+        ],
+        "description": "Price offered to lenders in syndication."
+      },
+      {
+        "kind": "indicative_yield_range",
+        "as_of": "2026-11-30",
+        "low": 7.91,
+        "high": 8.03,
+        "unit": "percent",
+        "source_ids": [
+          "lcd-launch"
+        ],
+        "description": "LCD estimated yield to maturity at the launch price and spread. No closing yield or secondary trade was observed."
+      }
+    ],
+    "projection": {
+      "status": "in_syndication",
+      "has_documented_draw": false,
+      "proposed_usd_m": 4500,
+      "marketed_usd_m": 4300,
+      "committed_usd_m": null,
+      "drawn_usd_m": null,
+      "seller_claim_usd_m": null,
+      "event_history": [
+        {
+          "id": "crwv-dalton-market-proposal-20261125",
+          "kind": "proposal",
+          "date": "2026-11-25",
+          "amount_usd_m": 4500,
+          "source_ids": [
+            "bloomberg-original"
+          ],
+          "description": "Bloomberg reported banks preparing a possible $4.5B Meta-linked loan sale. The original dated headline was located; details were checked in its November 26 syndication. This is a reported proposal, not signed funding.",
+          "scope_id": "crwv-dalton",
+          "economic_id": "crwv-dalton-market-proposal-20261125",
+          "available_date": "2026-11-25"
+        },
+        {
+          "id": "crwv-dalton-proposal-detail-20261126",
+          "kind": "proposal",
+          "date": "2026-11-26",
+          "amount_usd_m": 4500,
+          "source_ids": [
+            "bloomberg-syndication"
+          ],
+          "description": "Accessible Bloomberg syndication describes initial 7%–7.5% yield discussion, an expected investment-grade rating and GPU-purpose escrow. It says terms and timing remain unfinished. This repeats the same proposed $4.5B financing; it is not a second facility or additional proceeds.",
+          "scope_id": "crwv-dalton",
+          "economic_id": "crwv-dalton-proposal-detail-20261126",
+          "available_date": "2026-11-26"
+        },
+        {
+          "id": "crwv-dalton-syndication-20261130",
+          "kind": "syndication",
+          "date": "2026-11-30",
+          "amount_usd_m": 4300,
+          "source_ids": [
+            "bloomberg-launch",
+            "lcd-launch"
+          ],
+          "description": "Banks launched the six-year TLB 4.5 at a revised $4.3B marketed size. Binding commitments, escrow funding and any draw remain unverified. The launch posts zero cash and zero debt.",
+          "scope_id": "crwv-dalton",
+          "economic_id": "crwv-dalton-syndication-20261130",
+          "available_date": "2026-11-30"
+        }
+      ],
+      "replay": {
+        "schema_version": "1.0",
+        "scope_id": "crwv-dalton",
+        "as_of": "2026-12-02",
+        "balance_as_of": null,
+        "included_event_ids": [],
+        "balances": {
+          "unrestricted_cash_usd_m": null,
+          "restricted_cash_usd_m": null,
+          "debt_usd_m": null,
+          "customer_advance_liability_usd_m": null
+        },
+        "known_net_movements": {
+          "unrestricted_cash_usd_m": 0.0,
+          "restricted_cash_usd_m": 0.0,
+          "debt_usd_m": 0.0,
+          "customer_advance_liability_usd_m": 0.0
+        },
+        "gross_cash_inflows": {
+          "unrestricted_cash_usd_m": 0.0,
+          "restricted_cash_usd_m": 0.0
+        },
+        "applied_event_ids": [],
+        "already_in_opening_event_ids": [],
+        "duplicate_observation_ids": [],
+        "unknown_event_ids": [],
+        "history": [
+          {
+            "event_id": "crwv-dalton-market-proposal-20261125",
+            "economic_id": "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal",
+            "date": "2026-11-25",
+            "available_date": "2026-11-25",
+            "kind": "proposal",
+            "treatment": "evidence_only_no_cash_or_debt",
+            "before": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "after": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            }
+          },
+          {
+            "event_id": "crwv-dalton-proposal-detail-20261126",
+            "economic_id": "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal",
+            "date": "2026-11-26",
+            "available_date": "2026-11-26",
+            "kind": "proposal",
+            "treatment": "evidence_only_no_cash_or_debt",
+            "before": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "after": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            }
+          },
+          {
+            "event_id": "crwv-dalton-syndication-20261130",
+            "economic_id": "crwv-dalton/crwv-dalton-syndication-20261130/syndication",
+            "date": "2026-11-30",
+            "available_date": "2026-11-30",
+            "kind": "syndication",
+            "treatment": "evidence_only_no_cash_or_debt",
+            "before": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            },
+            "after": {
+              "unrestricted_cash_usd_m": null,
+              "restricted_cash_usd_m": null,
+              "debt_usd_m": null,
+              "customer_advance_liability_usd_m": null
+            }
+          }
+        ],
+        "observations": {
+          "crwv-dalton/crwv-dalton-market-proposal-20261125": "4a0d6a892f105df93d31980feb04e06a12b2a54362af32e66955abf8a1590a7d",
+          "crwv-dalton/crwv-dalton-proposal-detail-20261126": "29b7402bfa77b823678b375a89ac56f6d53f9cf598f7e9f2321c4ca3bba2dbbb",
+          "crwv-dalton/crwv-dalton-syndication-20261130": "6263b8b554151b0aa51ce88a14800fe66963a42efc9316c6bae5afce2061b8d3"
+        },
+        "economic_events": {
+          "crwv-dalton/crwv-dalton-market-proposal-20261125/proposal": "6b2cd97c1c430536d2b32ea81317c108e610b30e50ec830fd64f277c204ad985",
+          "crwv-dalton/crwv-dalton-proposal-detail-20261126/proposal": "c81b83fa5e27cce3798a67dd21d59b909e86ba74a844ecd360775b6703818945",
+          "crwv-dalton/crwv-dalton-syndication-20261130/syndication": "d9124f0d5eb98cca53b05b0fc2472f8ffedb0c32c376a38bf78eedd956da60e7"
+        },
+        "balance_basis": "Unknown openings stay unknown. Known movements are not current balances; gross receipts exclude unverified fees and are not unrestricted net liquidity."
+      },
+      "scope_note": "Instrument-specific evidence. Proposed, marketed, committed, seller-claimed and drawn amounts are separate stages, never additive funding or a company-wide debt total."
+    }
+  }
+}
