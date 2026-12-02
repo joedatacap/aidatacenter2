@@ -75,3 +75,18 @@ def test_filed_draw_through_real_api_and_financing_sources(site):
     assert set(carried["already_in_opening_event_ids"]) >= set(drawn["applied_event_ids"])
     assert replay["sources"]["v2-crwv-q"]["url"].endswith("/crwv-20260930.htm")
     assert all(s in replay["sources"] for step in replay["steps"] for s in step["source_ids"])
+
+
+def test_decision_review_is_identical_in_public_exports(site):
+    bridge_name = "companies/CRWV/decision-bridge"
+    bridge = resource(site, bridge_name)
+    company = resource(site, "companies/CRWV")["data"]
+    snapshot = resource(site, "snapshot")["data"]
+    assert bridge["data"] == company["decision_bridge"] == snapshot["companies"]["CRWV"]["decision_bridge"]
+    assert bridge["edition"] == bridge["data"]["review_date"] == "2026-12-02"
+    assert company["report"]["as_of"] == "2026-11-27"
+    assert resource(site, "index")["data"][bridge_name] == "/watch/api/v1/" + bridge_name + ".json"
+    page = BeautifulSoup((site / "research/crwv/index.html").read_text(), "html.parser")
+    assert page.find("a", href="/watch/api/v1/" + bridge_name + ".json")
+    assert all("decision_bridge" not in other for ticker, other in snapshot["companies"].items() if ticker != "CRWV")
+    assert company["underwriting"]["reference"]["price"] is None

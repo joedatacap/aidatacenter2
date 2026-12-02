@@ -15,8 +15,20 @@ test('research comparison opens the two sourced underwriting decisions', async (
     if (info.project.name === 'mobile') {
       const answers = decision.locator('[data-decision-answer]');
       await expect(answers).toHaveCount(3);
-      for (const answer of await answers.all()) {
-        await expect(answer).toBeInViewport({ratio: 1});
+      if (ticker === 'CRWV' && await page.locator('[data-decision-bridge="CRWV"]').count()) {
+        const current = page.locator('[data-decision-opening]');
+        await expect(current.locator('[data-decision-change]')).toBeInViewport({ratio: 1});
+        for (const answer of await current.locator('[data-decision-action]').all()) {
+          await expect(answer).toBeInViewport({ratio: 1});
+        }
+        for (const answer of await answers.all()) {
+          await answer.scrollIntoViewIfNeeded();
+          await expect(answer).toBeInViewport({ratio: 1});
+        }
+      } else {
+        for (const answer of await answers.all()) {
+          await expect(answer).toBeInViewport({ratio: 1});
+        }
       }
     }
     await expect(page.locator('.uw-source')).toHaveCount(Object.keys(model.sources).length);

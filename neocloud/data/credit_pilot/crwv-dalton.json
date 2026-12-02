@@ -3,7 +3,7 @@
   "id": "crwv-dalton",
   "issuer": "CRWV",
   "name": "Dalton, Georgia · Meta-linked GPU term loan B 4.5",
-  "review_date": "2026-12-01",
+  "review_date": "2026-12-02",
   "terms": {
     "borrower": {
       "value": "CoreWeave Financing DDTL IV-V, LLC (marketed borrower)",
@@ -88,7 +88,7 @@
       "source_ids": [
         "lcd-launch"
       ],
-      "note": "No matching agency assignment for this specific borrower and TLB was located by December 1, before the US session. The existing DDTL 4.0 rating belongs to a separate facility."
+      "note": "Investment-grade treatment remains market guidance. No matching agency assignment for this specific borrower and TLB was verified in the bounded December 2 review; the existing DDTL 4.0 rating is not evidence of a rating for this package."
     },
     "launch_timing": {
       "value": "November 30 lender launch; indications due December 3 at 5 p.m. New York",
@@ -130,6 +130,16 @@
         "crwv-q3-10q"
       ],
       "note": "DBRS explicitly names Meta in that existing facility’s MSA. This is a comparator, not legal evidence that Dalton is the same instrument, shares its borrower or has the same recourse, price or rating."
+    },
+    "financing_status": {
+      "value": "In syndication: November 30 launch corroborated by the CFO on December 1; closing and funding remain unverified",
+      "source_ids": [
+        "bloomberg-launch",
+        "lcd-launch",
+        "ubs-cfo-20261201",
+        "sec-dec1-atom"
+      ],
+      "note": "At UBS, the CFO called the prior-day launch a marketing launch and described SOFR + 325 as current marketing pricing. This does not establish a signed commitment, assigned rating, settled escrow funding or a cash draw. The $4.3B marketed amount remains the November 30 market-report observation, not a CFO-supplied amount."
     }
   },
   "events": [
@@ -227,6 +237,31 @@
       "published": "2026-11-30",
       "locator": "Daily dissemination table, issuer CIK 1769628. No entry for this issuer.",
       "source_kind": "primary_filing_index"
+    },
+    "ubs-cfo-20261201": {
+      "title": "CoreWeave CFO at UBS, December 1 — secondary-hosted conference transcript",
+      "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+      "published": "2026-12-01",
+      "locator": "CFO Nitin Agrawal, first credit-access question, transcript lines 168–176; later funding question, lines 277–281. Event December 1 at 11:35 a.m. Eastern.",
+      "source_kind": "secondary_hosted_management_remarks",
+      "excerpt": "we launched it publicly, from a marketing perspective, yesterday.",
+      "note": "Reviewed December 2. This is attributed management commentary reproduced by a secondary transcript provider, not an issuer-certified transcript or independently checked webcast audio. It corroborates marketing, not final pricing, commitments, closing or a draw. The CFO passage does not supply the $4.3B amount."
+    },
+    "ubs-issuer-event-20261201": {
+      "title": "CoreWeave investor relations — December 1 UBS conference event",
+      "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+      "published": "2026-12-01",
+      "locator": "Issuer event page: December 1, 2026 at 11:35 a.m. Eastern, with webcast link.",
+      "source_kind": "primary_issuer_event_listing",
+      "note": "Confirms event identity and timing only. The linked webcast redirects to cc.webcasts.com/ubsx001/113026a_js/?entity=146_NLNQVPY and could not be played in the review client. The issuer page is not evidence of particular spoken financing terms."
+    },
+    "sec-dec1-atom": {
+      "title": "SEC CoreWeave issuer Atom feed — December 1 entries checked December 2",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+      "published": "2026-12-01",
+      "locator": "CIK 1769628, 20 most recent entries. Form 144, accession 0001950047-26-011717, December 1 at 16:34 ET, followed by November 24 Forms 4.",
+      "source_kind": "primary_filing_index",
+      "note": "The December 1 entry reports a proposed sale of securities. The retrieved feed showed no new corporate debt agreement. The December 1 daily index could not be accessed."
     }
   },
   "review": {
@@ -274,9 +309,29 @@
       {
         "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
         "finding": "Read the completed November 30 daily index on December 1. It contained no CoreWeave CIK 1769628 entry. The issuer submissions feed at the time showed a November 24 Form 4 as the latest entry."
+      },
+      {
+        "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+        "finding": "December 1 CFO comments corroborate the November 30 marketing launch and SOFR + 325 pricing discussion. He expresses confidence in closing rather than reporting a completed close or draw. The $4.3B amount is sourced to the older launch reports, not attributed to this CFO passage."
+      },
+      {
+        "url": "https://investors.coreweave.com/events-and-presentations/event-details/2026/2026-UBS-Global-Technology-and-AI-Conference-2026-bYhEc3jZoP/default.aspx",
+        "finding": "Issuer event page verifies December 1 at 11:35 a.m. Eastern. Webcast playback was inaccessible after the public redirect; no audio verification is claimed. Management wording is sourced separately to the secondary-hosted transcript."
+      },
+      {
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&count=20&output=atom",
+        "finding": "On December 2, the latest entry was the December 1 Form 144 (accession 0001950047-26-011717); the next entry was a November 24 Form 4. The retrieved feed contained no intervening debt-agreement filing."
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261201.idx",
+        "finding": "December 1 daily index was inaccessible through the web review tool. The issuer Atom check above supplies a separately scoped primary filing review."
+      },
+      {
+        "url": "https://www.ajupress.com/view/20261201075900691",
+        "finding": "December 1, 08:00 Korea report, citing Bloomberg, repeats the $4.3B six-year loan sale and reports early demand above the offer size. This remains secondary market demand reporting, not signed allocations, final pricing or cash settlement."
       }
     ],
-    "gap": "Reviewed December 1 before the US session. The November 30 launch is supported by two market reports. No public signed credit agreement, final pricing, instrument-specific rating action, funding into escrow, escrow withdrawal or parent-recourse terms were verified. Check the December 3 lender deadline and subsequent issuer filings. Cash and debt enter the bridge only on a documented economic event."
+    "gap": "Reviewed December 2 after the December 1 US session. The November 30 syndication and pricing discussion are corroborated by December 1 CFO remarks in a secondary-hosted transcript; issuer event timing is verified but webcast audio could not be inspected. The public SEC Atom feed check is scoped to its returned entries; the December 1 daily-index URL was inaccessible in the review client. No matching signed agreement, final allocation, agency rating assignment, funded escrow or actual withdrawal was verified. Preserve $4.3B as the November 30 marketed amount and the separate December 3 indication deadline. Review freshness changes no debt or cash; only separately documented economic events can do so."
   },
   "pricing_observations": [
     {
