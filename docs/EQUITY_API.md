@@ -57,3 +57,13 @@ Each credit resource uses the existing JSON envelope. Each instrument has its ow
 Bridge results distinguish posted movements from balance levels. The replay uses separate IDs for the observation and its underlying economic event. Applying the same draw to the previous replay result preserves the first posting. A reported principal balance already includes earlier events. For a project draw before fees, the gross proceeds and principal can be known while remaining cash and the net proceeds stay unknown.
 
 Reproduce with `PYTHONPATH=. python scripts/build_neocloud_watch.py` and `python -m pytest -q tests/test_credit_pilot.py tests/test_credit_api.py`. Run the browser checks with `npx playwright test --config playwright.watch.config.cjs credit-pilot` after building.
+
+## CoreWeave decision review
+
+The CoreWeave issuer page and `/api/v1/companies/CRWV/decision-bridge.json` trace two financing disclosures to the published investment call. The company package contains the same object under `decision_bridge`. Its edition dates the evidence review. The published call, reference session, model opening and target date retain their original dates.
+
+For a refresh, check the latest Dalton instrument and replay DDTL 5.5 against the opening balance before rerunning the dated underwriting case. Separate cash at the project from cash available to the parent. A change to launch terms can be reported before it qualifies as a source of funds. If a future disclosure supports a new bridge input, reconcile the affected quarter and uses of proceeds, then compare modeled financing shares, dilution and value with the archived call.
+
+The CoreWeave decision resource includes `price_comparison`. Its `original` return and session date come from the archived call. The attributed original close is display-only. The public JSON leaves the reader’s comparison date, price, return and price-hurdle result null. Entering a later dated USD price fills the same fields in the browser’s local JSON view.
+
+The return is the potential gain to the fixed model target, calculated as `100 * (base_value_usd / price_usd - 1)`. The threshold divides the full-precision base value by `1 + hurdle_pct / 100`. The maximum qualifying whole-cent price rounds **down**. A price-only comparison leaves the financing assumptions and holder/new-money call intact. The target and thresholds are withheld when underwriting is pending.

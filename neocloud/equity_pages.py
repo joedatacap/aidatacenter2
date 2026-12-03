@@ -9,12 +9,14 @@ from neocloud.underwriting_pages import (
     call_audit as underwriting_audit,
 )
 from neocloud import credit_pilot_pages
+from neocloud import coreweave_decision_pages
 
 CSS = """
 :root{color-scheme:light;--ink:#112e33;--muted:#52666a;--line:#cad4d0;--green:#006858;--bg:#f5f6f1}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 'Inter',system-ui,sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}.top,main,footer{max-width:1140px;margin:auto;padding:18px clamp(16px,4vw,54px)}.top{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);align-items:center}.top b,.byline,th,.eyebrow{font-weight:700;letter-spacing:.065em}.eyebrow,.byline,th{font-size:.88rem}.mast{margin:26px 0 24px}.mast h1{font:500 clamp(2.15rem,5vw,4rem)/1.08 Georgia,serif;letter-spacing:-.045em;max-width:850px;margin:12px 0}.mast p,.lead{max-width:80ch}.mast p,.meta,.muted{color:var(--muted)}h2{font:500 2.15rem/1.15 Georgia,serif;margin:16px 0}h3{margin-bottom:6px}.strip,.tiles,.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.strip>*,.tiles>*,.facts>*{background:white;padding:16px}.strip b,.facts strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}.strip small,.facts small{color:var(--muted);font-size:.9rem}.tiles a{text-decoration:none;font-weight:700}.tiles p{margin:4px 0}.call{padding:16px 20px;background:#deefea;border-left:4px solid #087562}.call b{display:block}.scroll{overflow-x:auto}.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabbar a,.pill{background:white;border:1px solid var(--line);border-radius:3px;padding:7px 11px;font-size:.95rem;text-decoration:none}.tabbar a[aria-current=page]{background:var(--ink);color:white}.section{margin:32px 0}table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);text-align:left}th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e6ece8;white-space:nowrap;letter-spacing:.015em}td.number{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.kicker{color:var(--green);font-weight:650}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--green);font-weight:650}.source{font-size:.9rem}.pane{scroll-margin-top:12px;border-top:2px solid var(--ink);padding-top:24px}.printonly{display:none}dl{margin:0}dt{font-weight:650;color:var(--ink)}dd{margin:0 0 10px 0}li{margin:4px 0}ul{padding-left:22px}.data dd{overflow-wrap:anywhere}.data{padding:12px;background:white;border:1px solid var(--line)}.source a{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted)}@media(max-width:700px){.strip,.tiles,.facts{grid-template-columns:1fr}.top{font-size:.9rem}td,th{padding:8px}h2{font-size:1.7rem}}@media print{.top,.tabbar{display:none}.scroll{overflow:visible}}
 """
 CSS += UNDERWRITING_CSS
 CSS += credit_pilot_pages.CSS
+CSS += coreweave_decision_pages.CSS
 LABELS = {"revenue":"Revenue","gross_profit":"Gross profit","ebitda":"EBITDA","net_income":"Net income","capex":"Capex","fcf":"FCF"}
 FEATURES = [
     ("NBIS", "Funding the ramp", "Compare 2027 revenue with the cash required to deploy capacity."),
@@ -172,6 +174,12 @@ def company_view(t,c,research,href,base,offline):
         label, path = supplements[t]
         evidence_link = f'<p><a href="https://github.com/joedatacap/aidatacenter2/blob/main/docs/{path}">{label}</a></p>'
     if underwriting:
+        if c.get("decision_bridge"):
+            reference=underwriting.get("reference",{})
+            reference_source=underwriting.get("sources",{}).get(reference.get("source"),{})
+            human_reference={**reference,"source_url":reference_source.get("url")}
+            doc+=coreweave_decision_pages.render(c["decision_bridge"],base,offline,original_reference=human_reference)
+            doc+='<p class="cdb-prior-boundary">Earlier underwriting context follows. Its financial-model cutoff is '+e(underwriting["cutoff"])+'. The evidence-to-decision review above records the newer judgment without rewriting this model or the preserved historical calls.</p>'
         doc+=underwriting_report(underwriting)
         doc+=evidence_link
         doc+='<details class="uw-historical"><summary>Historical call and original operating model · information cutoff '+e(historical_as_of)+'</summary>'
@@ -222,6 +230,8 @@ def company_view(t,c,research,href,base,offline):
 def render(research,target,base,offline_path):
     folder=target/"research";folder.mkdir(parents=True,exist_ok=True)
     (folder/"research.css").write_text(CSS)
+    if any(c.get("decision_bridge",{}).get("price_comparison") for c in research["companies"].values()):
+        (folder/"coreweave-price-comparison.js").write_text(coreweave_decision_pages.comparison_script())
     href=lambda t:base+"research/"+t.lower()+"/"
     (folder/"index.html").write_text(shell("Justin’s equity research",overview(research,href,base,False),base,False))
     for t,c in research["companies"].items():

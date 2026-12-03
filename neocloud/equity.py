@@ -4,6 +4,7 @@ from __future__ import annotations
 import calendar
 import json
 import math
+from neocloud.coreweave_decision import build_coreweave_decision
 from neocloud.credit_pilot import load_credit_pilot
 from neocloud.credit_replay_example import build_credit_replay
 from neocloud.equity_edition import investment_revision
@@ -273,6 +274,7 @@ def build_research(watch):
     mappings = {c["ticker"]:c for c in audit["companies"]}
     watch_sources = {s["id"]:s for s in watch["sources"]}
     credit = load_credit_pilot()
+    credit_replay = build_credit_replay(watch)
     companies = {}
     original = {}
     for ticker in watch["focus_tickers"]:
@@ -303,6 +305,8 @@ def build_research(watch):
         if facilities:
             company["credit_instruments"] = facilities
             company["financing"]["credit_instrument_ids"] = [row["id"] for row in facilities]
+        if ticker == "CRWV":
+            company["decision_bridge"] = build_coreweave_decision(company, credit, credit_replay)
         companies[ticker] = company
         path = DATA / "justin" / (ticker.lower()+".json")
         if path.exists():
@@ -310,7 +314,7 @@ def build_research(watch):
     benchmark_citations = [{"ticker":b["ticker"],"return_pct":b["price_audit"]["return_pct"],
                             "source":audit["sources"][b["price_audit"]["sources"][0]]["url"]}
                            for b in audit["benchmarks"]]
-    return {"credit_pilot": credit, "credit_replay": build_credit_replay(watch),
+    return {"credit_pilot": credit, "credit_replay": credit_replay,
             "call_audit":read(DATA / "underwriting/audit.json"), "benchmark_citations":benchmark_citations, "edition":max(c["as_of"] for c in companies.values()), "companies":companies, "tactical":original,
             "quotes":quotes, "quote_date":rows["as_of"], "market":market_history(load_market_snapshot(DATA/"market_snapshot.json"), audit)}
 
@@ -410,6 +414,9 @@ def make_api(research, target, base="/", history_dir=None):
         reports[ticker] = {"investment":c["report"],"tactical":research["tactical"].get(ticker),
                            "tactical_status":"published" if ticker in research["tactical"] else "no_published_tactical_call",
                            "sources":c["sources"],"conflict_disclosure":c.get("conflict_disclosure")}
+        if "decision_bridge" in c:
+            decision = c["decision_bridge"]
+            emit(root + "/decision-bridge", decision, decision["review_date"])
         if "underwriting" in c:
             emit(root+"/underwriting", c["underwriting"])
     emit("justin/call-audit", research["call_audit"])
