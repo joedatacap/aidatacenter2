@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import date
+from decimal import Decimal, ROUND_FLOOR
 import hashlib
 import json
 import math
@@ -88,6 +89,8 @@ def _prior_call(data_dir, current, legacy):
             "Prior CRWV call failed immutable edition identity verification"
         )
     report = version["content"]["report"]
+    archived_model = version["content"]["underwriting"]
+    reference = archived_model["reference"]
     # The old authored investment edition is recoverable without copying its
     # licensed reference price or treating the older tactical call as this call.
     selected = {
@@ -123,6 +126,8 @@ def _prior_call(data_dir, current, legacy):
         **selected,
         "version_id": PRIOR_VERSION,
         "recorded_at": version["recorded_at"],
+        "reference_date": reference["as_of"],
+        "reference_source_url": archived_model["sources"][reference["source"]]["url"],
         "source_path": "neocloud/data/" + relative,
         "reproducible": True,
         "content_sha256": calculated,
@@ -235,6 +240,37 @@ def _cash_reconciliation(model, case):
             row["prepayments_embedded"] for row in periods
         ),
         "note": "Embedded customer receipts are memorandum only, never an additional funding source. Gross equity less issuance fees equals the remaining net funding gap.",
+    }
+
+
+def _price_comparison(prior, base_value, hurdle, target_date):
+    """Keep the published return independent of later prices and model revisions."""
+    threshold = None
+    max_cent_price = None
+    if base_value is not None and base_value > 0 and hurdle is not None:
+        threshold = Decimal(str(base_value)) / (1 + Decimal(str(hurdle)) / 100)
+        # Nearest-cent rounding could put the displayed price above the hurdle.
+        max_cent_price = threshold.quantize(Decimal("0.01"), rounding=ROUND_FLOOR)
+    return {
+        "original": {
+            "date": prior["reference_date"],
+            "price_usd": None,  # The attributed historical close is for report display.
+            "source_url": prior["reference_source_url"],
+            "return_pct": prior["expected_return_pct"],
+        },
+        "comparison": {
+            "basis": "reader_entered",
+            "date": None,
+            "price_usd": None,
+            "return_pct": None,
+            "meets_price_hurdle": None,
+        },
+        "base_value_usd": base_value,
+        "target_date": target_date,
+        "hurdle_pct": hurdle,
+        "threshold_usd": float(threshold) if threshold is not None else None,
+        "max_whole_cent_price_usd": float(max_cent_price) if max_cent_price is not None else None,
+        "return_formula": "100 * (base_value_usd / price_usd - 1)",
     }
 
 
@@ -458,6 +494,16 @@ def build_coreweave_decision(
     hurdle_text = call.get("rating_hurdle", "")
     match = re.search(r"at least ([0-9]+(?:\.[0-9]+)?)%", hurdle_text)
     hurdle = float(match.group(1)) if match else None
+    comparison = _price_comparison(prior, after["value_per_share"], hurdle, model["target_date"])
+    required_value_at_reference = model["reference"]["price"] * (1 + hurdle / 100) if hurdle is not None else None
+    if comparison["max_whole_cent_price_usd"] is not None:
+        hurdle_text = (
+            f"The {hurdle:g}% price hurdle is met at whole-cent prices up to "
+            f"${comparison['max_whole_cent_price_usd']:.2f} using the fixed base value. "
+            f"At the dated reference close, the same hurdle requires a base value of about ${required_value_at_reference:.2f}. "
+            "A new fundamental Buy also requires verified financing and credible fleet replacement economics."
+        )
+        call["rating_hurdle"] = hurdle_text
     triggers = [
         {
             "id": "customer-receipts",
@@ -484,16 +530,8 @@ def build_coreweave_decision(
             "label": "Require the existing risk margin and financing evidence",
             "threshold": hurdle_text,
             "upside_hurdle_pct": hurdle,
-            "modeled_entry_price_for_hurdle": (
-                before["value_per_share"] / (1 + hurdle / 100)
-                if hurdle is not None
-                else None
-            ),
-            "required_modeled_value_for_hurdle": (
-                model["reference"]["price"] * (1 + hurdle / 100)
-                if hurdle is not None
-                else None
-            ),
+            "modeled_entry_price_for_hurdle": comparison["threshold_usd"],
+            "required_modeled_value_for_hurdle": required_value_at_reference,
             "status": "Authored investment criterion, not a trading instruction",
             "rationale": "Meeting the price/value hurdle alone does not establish executable funding or replacement economics.",
             "source_ids": ["underwriting-call"],
@@ -521,9 +559,10 @@ def build_coreweave_decision(
         "new_money": {
             "label": "New fundamental money",
             "assessment": "Wait",
-            "rationale": model["call"].get("rating_hurdle", model["call"]["falsifier"]),
+            "rationale": call.get("rating_hurdle", call["falsifier"]),
         },
         "prior_call": prior,
+        "price_comparison": comparison,
         "instruments": instruments,
         "funding": {
             "as_of": opening_date,

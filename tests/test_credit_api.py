@@ -88,5 +88,6 @@ def test_decision_review_is_identical_in_public_exports(site):
     assert resource(site, "index")["data"][bridge_name] == "/watch/api/v1/" + bridge_name + ".json"
     page = BeautifulSoup((site / "research/crwv/index.html").read_text(), "html.parser")
     assert page.find("a", href="/watch/api/v1/" + bridge_name + ".json")
+    assert json.loads(page.select_one("#cdb-comparison-json").get_text()) == bridge["data"]["price_comparison"]
     assert all("decision_bridge" not in other for ticker, other in snapshot["companies"].items() if ticker != "CRWV")
     assert company["underwriting"]["reference"]["price"] is None

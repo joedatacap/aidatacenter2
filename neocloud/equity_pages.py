@@ -175,7 +175,10 @@ def company_view(t,c,research,href,base,offline):
         evidence_link = f'<p><a href="https://github.com/joedatacap/aidatacenter2/blob/main/docs/{path}">{label}</a></p>'
     if underwriting:
         if c.get("decision_bridge"):
-            doc+=coreweave_decision_pages.render(c["decision_bridge"],base,offline)
+            reference=underwriting.get("reference",{})
+            reference_source=underwriting.get("sources",{}).get(reference.get("source"),{})
+            human_reference={**reference,"source_url":reference_source.get("url")}
+            doc+=coreweave_decision_pages.render(c["decision_bridge"],base,offline,original_reference=human_reference)
             doc+='<p class="cdb-prior-boundary">Earlier underwriting context follows. Its financial-model cutoff is '+e(underwriting["cutoff"])+'. The evidence-to-decision review above records the newer judgment without rewriting this model or the preserved historical calls.</p>'
         doc+=underwriting_report(underwriting)
         doc+=evidence_link
@@ -227,6 +230,8 @@ def company_view(t,c,research,href,base,offline):
 def render(research,target,base,offline_path):
     folder=target/"research";folder.mkdir(parents=True,exist_ok=True)
     (folder/"research.css").write_text(CSS)
+    if any(c.get("decision_bridge",{}).get("price_comparison") for c in research["companies"].values()):
+        (folder/"coreweave-price-comparison.js").write_text(coreweave_decision_pages.comparison_script())
     href=lambda t:base+"research/"+t.lower()+"/"
     (folder/"index.html").write_text(shell("Justin’s equity research",overview(research,href,base,False),base,False))
     for t,c in research["companies"].items():

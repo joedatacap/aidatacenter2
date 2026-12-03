@@ -190,6 +190,8 @@ def test_zero_deltas_reuse_actual_inputs_instead_of_hardcoded_7741_funding_or_ta
     )
     assert all(value == 0 for value in out["funding"]["delta"].values())
     assert not out["prior_call"]["unchanged"]
+    assert out["price_comparison"]["original"] == original["price_comparison"]["original"]
+    assert out["price_comparison"]["threshold_usd"] < original["price_comparison"]["threshold_usd"]
 
 
 def test_stale_displayed_base_is_rejected_instead_of_publishing_a_false_reconciliation(
@@ -263,6 +265,9 @@ def test_unknown_new_draw_amount_is_not_zero_or_an_invented_target(inputs):
     assert movement["actual_incremental_debt_usd_m"] is None
     assert out["funding"]["status"] == "model_update_required"
     assert out["funding"]["delta"]["funding_gap"] is None
+    comparison = out["price_comparison"]
+    assert comparison["original"]["return_pct"] == out["prior_call"]["expected_return_pct"]
+    assert comparison["base_value_usd"] is comparison["threshold_usd"] is comparison["max_whole_cent_price_usd"] is None
 
 
 def test_signed_commitment_has_precedence_over_old_marketed_size_without_cash(inputs):
@@ -349,3 +354,23 @@ def test_historical_draw_is_explicit_but_cannot_disagree_with_opening_model(inpu
     changed[2]["steps"][-1]["principal_balance_usd_m"] += 1
     with pytest.raises(ValueError, match="disagrees"):
         build(changed)
+
+
+def test_reader_price_threshold_preserves_the_published_reference(inputs):
+    decision = build(inputs)
+    prices = decision["price_comparison"]
+    original = prices["original"]
+    assert original["date"] == "2026-11-25"
+    assert original["price_usd"] is None
+    assert original["return_pct"] == pytest.approx(14.168748155099053)
+    assert original["source_url"] == inputs[0]["underwriting"]["sources"]["quote"]["url"]
+    assert prices["comparison"] == {
+        "basis": "reader_entered", "date": None, "price_usd": None,
+        "return_pct": None, "meets_price_hurdle": None,
+    }
+    base_value = decision["funding"]["after_evidenced_events"]["value_per_share"]
+    assert prices["base_value_usd"] == base_value
+    assert prices["threshold_usd"] == pytest.approx(base_value / 1.3)
+    assert prices["max_whole_cent_price_usd"] == 37.38
+    assert (base_value / 37.39 - 1) * 100 < prices["hurdle_pct"] <= (base_value / 37.38 - 1) * 100
+    assert "$37.38" in decision["call"]["rating_hurdle"]

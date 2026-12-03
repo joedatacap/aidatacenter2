@@ -1,6 +1,8 @@
 """Presentation-only CoreWeave evidence-to-decision bridge, shared with the API."""
 from html import escape
-from math import isfinite
+from math import isfinite, isclose
+from pathlib import Path
+import json
 import re
 from urllib.parse import urlsplit
 
@@ -55,6 +57,25 @@ CSS = """
 .cdb-data dd{overflow-wrap:anywhere}
 .cdb .scroll:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}
 .cdb-prior-boundary{font-size:.9rem;border-top:2px solid #879b8c;padding-top:15px;color:var(--muted)}
+.cdb-comparison{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:5px;background:white}
+.cdb-comparison h2{font:500 1.6rem/1.2 Georgia,serif;margin:0 0 10px}
+.cdb-comparison-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:start}
+.cdb-comparison-card{min-width:0;padding:15px;background:#f0f4ec;border:1px solid var(--line);border-radius:4px}
+.cdb-comparison-card h3{font-size:.9rem;margin:0 0 8px}
+.cdb-comparison-card strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums}
+.cdb-comparison-card p{margin:7px 0;font-size:.86rem}
+.cdb-comparison-card label{display:block;font-size:.82rem;margin-top:9px}
+.cdb-comparison-card input{display:block;box-sizing:border-box;min-width:0;width:100%;padding:9px;margin-top:4px;font:inherit;color:var(--ink);background:white;border:1px solid #adc1ad;border-radius:3px}
+.cdb-comparison-card input[aria-invalid=true]{border-color:#a54435}
+.cdb-comparison-buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.cdb-comparison button{font:inherit;font-size:.84rem;padding:8px 10px;border:1px solid #adc1ad;border-radius:3px;background:white;color:var(--green);cursor:pointer}
+.cdb-comparison input:focus-visible,.cdb-comparison button:focus-visible,.cdb-comparison pre:focus-visible{outline:3px solid #ec9c2f;outline-offset:3px}
+.cdb-comparison-result{padding:13px;margin-top:14px;border-left:3px solid #6b9272;background:#edf3e9;font-size:.92rem}
+.cdb-comparison-error{color:#923629;font-size:.86rem}
+.cdb-comparison-json{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78rem;padding:12px;background:#f0f3ed;max-height:420px;overflow-y:auto}
+.cdb-comparison [hidden]{display:none!important}
+@media(max-width:700px){.cdb-comparison{padding:13px}.cdb-comparison-grid{gap:9px}.cdb-comparison-card{padding:10px}.cdb-comparison-card h3{font-size:.83rem}.cdb-comparison-card strong{font-size:1.19rem}}
+@media(max-width:380px){.cdb-comparison-grid{grid-template-columns:1fr}}
 @media(max-width:700px){
  .pane-underwriting>.cdb,.pane-underwriting>.cdb-prior-boundary{order:1}
  .cdb{margin:8px 0 18px}
@@ -194,7 +215,9 @@ def opening(data):
     body += '<div class="cdb-actions">'
     for key, title, action in (("holder", "Existing holder", holder), ("new-money", "New money", new_money)):
         body += '<section data-decision-action="' + key + '"><h3>' + show(action.get("label") or title) + "</h3><strong>" + show(action.get("assessment")) + "</strong></section>"
-    body += '</div><div class="cdb-metrics"><div><small>Model reference date</small><strong>' + show(reference.get("as_of")) + '</strong><small>Original reference context retained below</small></div>'
+    body += '</div><div class="cdb-metrics"><div><small>Model reference date</small><strong>' + show(reference.get("as_of")) + '</strong><small>'
+    body += '<a href="#crwv-price-comparison">Compare another price</a>' if data.get("price_comparison") else "Original reference context retained below"
+    body += '</small></div>'
     body += "<div><small>After-evidence modeled value</small><strong>" + formatted(after.get("value_per_share"), "price") + ' <span class="cdb-return">' + formatted(after.get("return_pct"), "percent") + "</span></strong></div>"
     body += "<div><small>Modeled net equity gap</small><strong>" + compact_gap + "</strong></div><div><small>Total modeled dilution</small><strong>" + formatted(after.get("dilution_pct"), "percent") + "</strong></div></div>"
     body += '<p class="cdb-prior" data-decision-prior>Prior call · ' + show(prior.get("as_of")) + ": " + show(prior.get("rating")) + "</p>"
@@ -276,13 +299,65 @@ def sensitivity_view(data):
     return body + "</section>"
 
 
-def render(data, base="/", offline=False):
+def comparison_script():
+    """Read from the existing wheel-packaged static directory."""
+    return (Path(__file__).parent / "static" / "coreweave-price-comparison.js").read_text()
+
+
+def price_comparison(data, original_reference=None):
+    config = data.get("price_comparison")
+    if not config:
+        return ""
+    original = config.get("original") or {}
+    reference = original_reference or {}
+    prior_value = data.get("prior_call", {}).get("target_12m")
+    price = reference.get("price")
+    display_original = (
+        number(price) and price > 0
+        and reference.get("as_of") == original.get("date")
+        and reference.get("source_url") == original.get("source_url")
+        and number(prior_value) and number(original.get("return_pct"))
+        and isclose(100 * (prior_value / price - 1), original["return_pct"], rel_tol=1e-9, abs_tol=1e-8)
+    )
+    human_price = ('<strong data-original-reference-price>' + formatted(price, "price") + "</strong>") if display_original else '<p class="cdb-note">Original close is not displayed: attribution or archived-return match could not be established.</p>'
+    archived_return = original.get("return_pct")
+    signed_return = ("+" if number(archived_return) and archived_return >= 0 else "") + formatted(archived_return, "percent")
+    source = safe_url(original.get("source_url"))
+    body = '<section class="cdb-comparison" id="crwv-price-comparison" data-price-comparison><h2>Compare independently dated prices</h2>'
+    body += '<p class="cdb-note">Keep the original dated call beside a later reader-entered observation. Entries stay in this browser.</p>'
+    body += '<div class="cdb-comparison-grid"><section class="cdb-comparison-card"><h3>Original published reference</h3><p><time data-original-reference-date datetime="' + e(original.get("date", "")) + '">' + show(original.get("date")) + "</time></p>"
+    body += human_price + '<p>Published modeled return <strong data-original-reference-return>' + signed_return + "</strong></p>"
+    if source:
+        body += '<p><a data-original-reference-source href="' + e(source) + '">Dated reference source</a></p>'
+    body += '<p class="cdb-note">The original quote is attributed display context. It is not copied into the comparison JSON.</p></section>'
+    body += '<form class="cdb-comparison-card" data-price-comparison-form novalidate><h3>Later reader-entered observation</h3>'
+    body += '<div class="cdb-comparison-result" id="cdb-comparison-result" role="status" aria-live="polite">Enter both date and price.</div>'
+    body += '<label for="cdb-comparison-date">Observation date<input id="cdb-comparison-date" type="date" required aria-describedby="cdb-comparison-help"></label>'
+    body += '<label for="cdb-comparison-price">Observed price (USD per share)<input id="cdb-comparison-price" type="text" inputmode="decimal" required autocomplete="off" aria-describedby="cdb-comparison-help"></label>'
+    body += '<p class="cdb-note" id="cdb-comparison-help">Use a later date, up to today (UTC), and a positive price in USD per share. This need not be a market close.</p>'
+    body += '<div class="cdb-comparison-buttons"><button type="submit">Compare price</button><button type="button" data-comparison-reset>Clear</button></div>'
+    body += '<p class="cdb-comparison-error" id="cdb-comparison-error" role="alert" hidden></p>'
+    body += '</form></div>'
+    body += '<p class="cdb-note">Fixed modeled value: <span data-comparison-base>' + formatted(config.get("base_value_usd"), "price") + "</span> · target " + show(config.get("target_date")) + ".</p>"
+    body += '<p class="cdb-note">Price hurdle: ' + formatted(config.get("hurdle_pct"), "percent") + ". Highest qualifying whole-cent price: <strong data-comparison-cent-threshold>" + formatted(config.get("max_whole_cent_price_usd"), "price") + "</strong> (inclusive). The calculation uses the full-precision threshold. Meeting the price test alone does not satisfy the financing and replacement-economics requirements.</p>"
+    encoded = json.dumps(config, ensure_ascii=False, allow_nan=False, indent=2)
+    body += '<details data-comparison-json-details><summary>Local comparison JSON and calculation basis</summary><p class="cdb-note">Same comparison schema as the public decision bridge. The original price remains null; only your later entry is filled locally.</p>'
+    body += '<pre class="cdb-comparison-json" id="cdb-comparison-json" tabindex="0" aria-label="Local price comparison JSON">' + e(encoded) + "</pre></details>"
+    body += '<noscript><p class="cdb-note">Enable JavaScript for the local price comparison. The original dated report remains readable.</p></noscript></section>'
+    return body
+
+
+def render(data, base="/", offline=False, original_reference=None):
     if not data:
         return ""
     body = '<section class="cdb" id="crwv-decision-bridge" data-decision-bridge="CRWV">' + opening(data)
+    body += price_comparison(data, original_reference)
     body += '<nav class="cdb-nav" aria-label="Evidence-to-decision sections"><a href="#crwv-decision-evidence">Financing evidence</a><a href="#crwv-decision-funding">Before / after model</a><a href="#crwv-decision-triggers">Decision triggers</a><a href="#crwv-decision-sensitivity">Sensitivity</a><a href="' + e("#" if offline else base + "research/") + '">Research overview</a></nav>'
     body += evidence_bridge(data) + before_after(data) + trigger_view(data) + sensitivity_view(data)
     body += '<details class="cdb-data"><summary>Limitations and remaining evidence gaps</summary>' + raw(data.get("limitations", [])) + "</details>"
     endpoint = ("/" if offline else base) + "api/v1/companies/CRWV/decision-bridge.json"
     body += '<p class="cdb-note">' + ("Hosted JSON: <code>" + e(endpoint) + "</code>" if offline else '<a data-decision-json href="' + e(endpoint) + '">Decision bridge JSON</a>') + "</p>"
-    return body + "</section>"
+    body += "</section>"
+    if data.get("price_comparison"):
+        body += "<script>" + comparison_script() + "</script>" if offline else '<script src="' + e(base + "research/coreweave-price-comparison.js") + '" defer></script>'
+    return body
