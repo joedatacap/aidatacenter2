@@ -32,6 +32,28 @@ async function verify() {
         assert(await item.locator("a").count() > 0);
       }
       assert(await page.evaluate(()=> document.documentElement.scrollWidth <= window.innerWidth));
+      const comparison = page.locator("#crwv-price-comparison");
+      const snapshot = async () => JSON.parse(await comparison.locator("#cdb-comparison-json").textContent());
+      const spec = data.price_comparison;
+      assert.deepEqual(await snapshot(), spec);
+      assert.equal(spec.original.date, "2026-11-25");
+      assert.equal(spec.max_whole_cent_price_usd, 37.38);
+      await comparison.locator("#cdb-comparison-date").fill("2026-12-01");
+      for (const [entered, qualifies] of [["37.38", true], ["37.39", false]]) {
+        await comparison.locator("#cdb-comparison-price").fill(entered);
+        const submit = comparison.locator('button[type="submit"]');
+        if (await submit.count()) await submit.click();
+        const readout = await snapshot();
+        assert.deepEqual(readout.original, spec.original);
+        assert.equal(readout.comparison.date, "2026-12-01");
+        assert.equal(readout.comparison.price_usd, Number(entered));
+        assert.equal(readout.comparison.meets_price_hurdle, qualifies);
+        const exactReturn = 100 * (spec.base_value_usd / Number(entered) - 1);
+        assert(Math.abs(readout.comparison.return_pct - exactReturn) < 1e-8);
+        assert((await comparison.locator("#cdb-comparison-result").innerText()).includes(exactReturn.toFixed(2)));
+      }
+      assert(await page.evaluate(()=> document.documentElement.scrollWidth <= window.innerWidth));
+      await comparison.scrollIntoViewIfNeeded();
       await page.screenshot({path:"screenshots/"+label+".png"});
       console.log(label, "matched issuer decisions, financing records and target to public JSON", edition);
       await page.close();

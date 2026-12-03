@@ -4,10 +4,10 @@
   "data": {
     "freshness": {
       "statement_period_end": "2026-09-30",
-      "statement_age_days_at_build": 63,
+      "statement_age_days_at_build": 64,
       "research_reviewed": "2026-11-27",
       "last_filing_check": "2026-11-24T05:39:21.965245+00:00",
-      "evaluated_on": "2026-12-02",
+      "evaluated_on": "2026-12-03",
       "scope": "A newer retrieval or market session does not refresh a statement.",
       "underwriting_cutoff": "2026-11-27T09:00:00Z"
     },
@@ -7635,7 +7635,7 @@
         "driver": "Collect the stated customer deposits, finance installed equipment with actually closed project facilities, and retain attractive renewal pricing. The base requires $7.74 billion net hypothetical equity and 206.19 million financing shares, far beyond the 35 million-share September 30 ATM capacity.",
         "strongest_objection": "Management says project loans, prepayments and operating cash can cover the significant majority of capital needs; new contracts and paid-off GPUs may make this model too conservative. Conversely even 6.8 x EBITDA assumes 60% normalized unlevered cash conversion after maintenance replacement and tax, which is not established by disclosures.",
         "falsifier": "A Buy case needs confirmed collection of the approximately $9 billion deposits expected by roughly February 2027, sufficient closed project financing to replace the hypothetical debt draws, and a credible replacement-capex burden. Failure to obtain that funding or cash conversion invalidates the base rather than creating an automatic equity rescue.",
-        "rating_hurdle": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified."
+        "rating_hurdle": "The 30% price hurdle is met at whole-cent prices up to $37.38 using the fixed base value. At the dated reference close, the same hurdle requires a base value of about $55.34. A new fundamental Buy also requires verified financing and credible fleet replacement economics."
       },
       "holder": {
         "label": "Existing holder",
@@ -7645,7 +7645,7 @@
       "new_money": {
         "label": "New fundamental money",
         "assessment": "Wait",
-        "rationale": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified."
+        "rationale": "The 30% price hurdle is met at whole-cent prices up to $37.38 using the fixed base value. At the dated reference close, the same hurdle requires a base value of about $55.34. A new fundamental Buy also requires verified financing and credible fleet replacement economics."
       },
       "prior_call": {
         "as_of": "2026-11-27",
@@ -7658,6 +7658,8 @@
         "conviction": "Conditional on modeled funding",
         "version_id": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd",
         "recorded_at": "2026-11-27T09:21:04.048194+00:00",
+        "reference_date": "2026-11-25",
+        "reference_source_url": "https://stockanalysis.com/stocks/crwv/history/",
         "source_path": "neocloud/data/equity-history/versions/crwv/12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd.json",
         "reproducible": true,
         "content_sha256": "12143fba931baf7120827bf2c859714d84c771d9972e8b10704a3869356cdefd",
@@ -7675,6 +7677,27 @@
           "conviction": "Low on fair value; moderate on identified financing and delivery risks. Six explicit cases are decision sensitivities, not consensus estimates.",
           "as_of": "2026-11-26"
         }
+      },
+      "price_comparison": {
+        "original": {
+          "date": "2026-11-25",
+          "price_usd": null,
+          "source_url": "https://stockanalysis.com/stocks/crwv/history/",
+          "return_pct": 14.168748155099053
+        },
+        "comparison": {
+          "basis": "reader_entered",
+          "date": null,
+          "price_usd": null,
+          "return_pct": null,
+          "meets_price_hurdle": null
+        },
+        "base_value_usd": 48.601636089625664,
+        "target_date": "2027-11-27",
+        "hurdle_pct": 30.0,
+        "threshold_usd": 37.38587391509667,
+        "max_whole_cent_price_usd": 37.38,
+        "return_formula": "100 * (base_value_usd / price_usd - 1)"
       },
       "instruments": [
         {
@@ -8661,7 +8684,7 @@
         {
           "id": "valuation-and-risk-margin",
           "label": "Require the existing risk margin and financing evidence",
-          "threshold": "A new fundamental Buy requires financing evidence and at least 30% base-case upside: at the current base cash path, a price no higher than about $37.39, or a defensible base value above $55.34 at the dated reference price. Neither alone is sufficient while debt availability and mature-fleet replacement capex remain unverified.",
+          "threshold": "The 30% price hurdle is met at whole-cent prices up to $37.38 using the fixed base value. At the dated reference close, the same hurdle requires a base value of about $55.34. A new fundamental Buy also requires verified financing and credible fleet replacement economics.",
           "upside_hurdle_pct": 30.0,
           "modeled_entry_price_for_hurdle": 37.38587391509667,
           "required_modeled_value_for_hurdle": 55.341,
